@@ -509,7 +509,7 @@ def cmd_rebuild(args):
 # -------------------------------------------------------------------- bank --
 # Battle royale title bank: titles built ahead of time with the same build_title the daily
 # puzzles use, minus reviews. One file per title in data/bank/titles/, so a run can stop at
-# any point and the next run carries on. Never prints titles, so building it spoils nothing.
+# any point and the next run carries on. Prints counts only, never titles.
 BANK_POOLS = {"normal": "possible", "hard": "not_possible", "all": None}
 
 
@@ -554,13 +554,8 @@ def cmd_bank(args):
         raise SystemExit("data/snapshot.json not found; run scripts/anilist_snapshot.py --out data first")
     raw_by_id = {m["id"]: m for m in build_day.load_json(os.path.join(args.data, "raw_anilist.json"), [])}
 
-    # Never bank a title from today's or an upcoming daily puzzle.
-    history = build_day.load_json(os.path.join(args.data, "history.json"), [])
-    upcoming = set()
-    for h in history:
-        if h["date"] >= today().isoformat():
-            upcoming.update(h["anilist_ids"])
-    exclude = set(have) | skipped | upcoming
+    # Samples from everything, daily puzzle titles included (spoilers are fine here).
+    exclude = set(have) | skipped
 
     rng = random.Random()
     def pool_ids(tier):
