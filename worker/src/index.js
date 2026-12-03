@@ -6,8 +6,19 @@
 //   GET  /suggestions       (Authorization: Bearer ADMIN_TOKEN) unused suggestions, oldest first
 //   POST /suggestions/used  (Authorization: Bearer ADMIN_TOKEN) { ids: [int] }   mark suggestions as used
 //   POST /results/reset     (Authorization: Bearer ADMIN_TOKEN) { date }         clear a day's stats (after a rebuild)
+//
+// Battle royale:
+//   POST /room              make a new room, returns { code }
+//   GET  /room/CODE/info    { active, players } (is anyone in that room?)
+//   GET  /room/CODE         WebSocket into the room (handled by the Room Durable Object)
+//   POST /bank/upload       (Authorization: Bearer ADMIN_TOKEN) { titles: [...] }  add or replace banked titles
+//   GET  /bank/status       (Authorization: Bearer ADMIN_TOKEN) titles per pool
+
+export { Room } from "./room.js";
 
 const MAX_TITLES = 20;
+const ROOM_LETTERS = "ABCDEFGHJKLMNPQRSTUVWXYZ";   // no I or O, which look like 1 and 0
+const BANK_POOLS = ["normal", "hard", "all"];
 const POINTS_PER_TITLE = 1000;
 const BIN_SIZE = 500;
 
@@ -17,6 +28,14 @@ export default {
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: cors });
 
     const url = new URL(request.url);
+    const roomMatch = url.pathname.match(/^\/room\/([A-Za-z]{4})(\/info)?$/);
+    if (roomMatch && !roomMatch[2]) {
+      // WebSocket into a room. Browsers send their page's address as Origin; only ours may connect.
+      const origin = request.headers.get("Origin") || "";
+      const allowed = (env.ALLOWED_ORIGIN || "*").split(",").map((x) => x.trim());
+      if (!allowed.includes("*") && origin && !allowed.includes(origin)) return new Response("forbidden", { status: 403 });
+      return roomStub(env, roomMatch[1]).fetch(request);
+    }
     try {
       let res;
       if (url.pathname === "/result" && request.method === "POST") res = await postResult(request, env);
@@ -25,6 +44,10 @@ export default {
       else if (url.pathname === "/suggestions" && request.method === "GET") res = await getSuggestions(request, env);
       else if (url.pathname === "/suggestions/used" && request.method === "POST") res = await markUsed(request, env);
       else if (url.pathname === "/results/reset" && request.method === "POST") res = await resetResults(request, env);
+      else if (url.pathname === "/room" && request.method === "POST") res = await createRoom(env);
+      else if (roomMatch && roomMatch[2] && request.method === "GET") res = await roomStub(env, roomMatch[1]).fetch(request);
+      else if (url.pathname === "/bank/upload" && request.method === "POST") res = await uploadBank(request, env);
+      else if (url.pathname === "/bank/status" && request.method === "GET") res = await bankStatus(request, env);
       else res = json({ error: "not found" }, 404);
       for (const [k, v] of Object.entries(cors)) res.headers.set(k, v);
       return res;
@@ -232,4 +255,49 @@ async function resetResults(request, env) {
   const date = checkDate(body.date);
   const result = await env.DB.prepare("DELETE FROM results WHERE date = ?").bind(date).run();
   return json({ ok: true, date, deleted: (result.meta && result.meta.changes) || 0 });
+}
+
+// ----------------------------------------------------------- battle royale --
+function roomStub(env, code) {
+  const upper = code.toUpperCase();
+  return { fetch: (request) => {
+    const url = new URL(request.url);
+    url.searchParams.set("code", upper);
+    return env.ROOMS.get(env.ROOMS.idFromName(upper)).fetch(new Request(url, request));
+  } };
+}
+
+async function createRoom(env) {
+  for (let attempt = 0; attempt < 8; attempt++) {
+    let code = "";
+    for (let i = 0; i < 4; i++) code += ROOM_LETTERS[Math.floor(Math.random() * ROOM_LETTERS.length)];
+    const info = await (await roomStub(env, code).fetch(new Request(`https://room/room/${code}/info`))).json();
+    if (!info.active) return json({ code });
+  }
+  throw new Error("couldn't find a free room code, try again");
+}
+
+async function uploadBank(request, env) {
+  requireAdmin(request, env);
+  const body = await readJson(request);
+  const titles = Array.isArray(body.titles) ? body.titles : [];
+  if (titles.length > 100) throw bad("upload at most 100 titles at a time");
+  const stmts = [];
+  for (const t of titles) {
+    const id = Number(t && t.anilist_id);
+    if (!Number.isInteger(id) || !BANK_POOLS.includes(t.pool)) throw bad("each title needs anilist_id and pool");
+    stmts.push(env.DB.prepare(
+      "INSERT OR REPLACE INTO bank (anilist_id, pool, data, banked_at) VALUES (?, ?, ?, ?)"
+    ).bind(id, t.pool, JSON.stringify(t), String(t.banked_at || new Date().toISOString().slice(0, 10))));
+  }
+  if (stmts.length) await env.DB.batch(stmts);
+  return json({ ok: true, uploaded: stmts.length });
+}
+
+async function bankStatus(request, env) {
+  requireAdmin(request, env);
+  const { results } = await env.DB.prepare("SELECT pool, COUNT(*) AS n FROM bank GROUP BY pool").all();
+  const counts = Object.fromEntries(BANK_POOLS.map((p) => [p, 0]));
+  for (const r of results) counts[r.pool] = r.n;
+  return json({ counts });
 }

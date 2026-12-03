@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mangadle battle royale</title>
+  <meta name="description" content="Guess manga, manhwa, and manhua against your friends in real time.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/royale.css">
+</head>
+<body data-view="landing">
+  <header class="topbar">
+    <div class="brand">
+      <a class="logo" href="./" title="Today's puzzle">manga<span class="accent">dle</span></a>
+      <span class="puzzle-meta">Battle royale</span>
+    </div>
+    <div class="topbar-right">
+      <a class="text-btn" href="./">Daily puzzle</a>
+      <button class="icon-btn" id="help-btn" aria-label="How to play" onclick="document.getElementById('help').showModal()">?</button>
+    </div>
+  </header>
+
+  <main id="app">
+    <p class="loading">Loading...</p>
+  </main>
+
+  <footer class="footer muted small">
+    Data from <a href="https://anilist.co" target="_blank" rel="noopener">AniList</a> and
+    <a href="https://mangadex.org" target="_blank" rel="noopener">MangaDex</a>.
+  </footer>
+
+  <dialog id="help">
+    <h2>Battle royale</h2>
+    <ul>
+      <li>Everyone gets the same title at the same time. Basic facts show right away, and a new hint appears every few seconds.</li>
+      <li>Type part of the title and pick it from the list. Wrong guesses show up for everyone and lock you out for a second.</li>
+      <li>A correct guess scores more the faster you are: 1,000 points at the start of a round down to 500 at the end (the host can change this).</li>
+      <li>Every few rounds, whoever scored the least since the last elimination loses a life. While 6 or more players are left, the bottom 2 do. Last one standing wins.</li>
+      <li>Everyone still guessing can vote to skip a round. Eliminated players can keep guessing for fun.</li>
+    </ul>
+    <form method="dialog"><button class="btn">Got it</button></form>
+  </dialog>
+
+  <script type="module" src="js/royale.js"></script>
+</body>
+</html>

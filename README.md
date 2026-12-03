@@ -75,6 +75,39 @@ npx wrangler d1 execute mangadle --remote --file=migrations-2026-12-03-suggestio
 npx wrangler deploy
 ```
 
+## 6. Battle royale
+
+A live mode for up to 12 players at `royale.html`: everyone guesses the same title while hints appear, faster correct guesses score more, and the lowest scorers since the last elimination lose a life. The full design is in the "Mangadle Battle Royale Design" doc.
+
+How it fits together:
+- `worker/src/game.js` holds every rule (rounds, scoring, eliminations, host and disconnect handling).
+- `worker/src/room.js` is the Room Durable Object: one per room code, holding the game in memory and talking to players over WebSockets.
+- `docs/royale.html` and `docs/js/royale.js` are the page. It only shows what the room sends; answers never reach the browser before a round ends (hard and all-pool rounds send the answer's dropdown entry so it can be guessed).
+- Titles come from a bank in D1, built ahead of time on your computer.
+
+Setting it up (once):
+
+```
+cd worker
+npx wrangler d1 execute mangadle --remote --file=migrations-2026-12-03-battle-royale.sql
+npx wrangler deploy
+cd ..
+```
+
+Building and uploading the bank (from the repo folder, with `MANGADLE_WORKER` and `MANGADLE_TOKEN` set):
+
+```
+python3 scripts/dev.py bank --normal 350 --hard 200 --all 60   # a ~30 minute sample
+python3 scripts/dev.py bank --hard 500 --all 300                # later: add more
+python3 scripts/dev.py bank                                     # every normal title still missing
+python3 scripts/dev.py bank --status                            # counts per pool
+python3 scripts/dev.py bank --upload                            # send new titles to the worker
+```
+
+Titles are saved in `data/bank/` (gitignored, since the hints give the answers away) and the build can be stopped with Ctrl+C and resumed. `--upload` only sends titles it hasn't sent before.
+
+Room state lives in memory, so deploying the worker ends any game in progress. Test with two tabs in one browser: each tab is its own player.
+
 ## Re-processing the snapshot
 
 After changing tiers or the filtering rules in `scripts/anilist_snapshot.py`, re-process the raw data you already have (no new download) and check the days you've already built:

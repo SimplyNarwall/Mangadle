@@ -17,6 +17,7 @@ mangadle dev tools. Run from anywhere; paths default to this repo.
   python3 scripts/dev.py index                  rebuild the past days list
   python3 scripts/dev.py bank --normal 350 --hard 200 --all 60   add battle royale titles to data/bank/
   python3 scripts/dev.py bank --status          how many titles each bank pool has
+  python3 scripts/dev.py bank --upload          send new banked titles to the worker
 
 Browser helpers (add to the URL while serving):
   ?date=2026-11-11       play any date
@@ -536,6 +537,38 @@ def bank_load(data_dir):
     return have, skipped
 
 
+def bank_upload(data_dir, titles_dir, have, reupload=False, batch=50):
+    """Send banked titles to the worker's D1 bank. Only new ones, unless reupload."""
+    import urllib.request
+    worker = os.environ.get("MANGADLE_WORKER", "").rstrip("/")
+    token = os.environ.get("MANGADLE_TOKEN", "")
+    if not worker or not token:
+        raise SystemExit("set MANGADLE_WORKER and MANGADLE_TOKEN first (same as for sync_suggestions.py)")
+    done_path = os.path.join(os.path.dirname(titles_dir), "uploaded.json")
+    done = set() if reupload or not os.path.exists(done_path) else set(json.load(open(done_path, encoding="utf-8")))
+    todo = sorted(i for i in have if i not in done)
+    print(f"uploading {len(todo)} title(s) ({len(done)} already uploaded)")
+
+    def post(path, body=None):
+        req = urllib.request.Request(worker + path, data=json.dumps(body).encode() if body is not None else None,
+                                     headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
+                                              "User-Agent": "mangadle-dev/1.0"},
+                                     method="POST" if body is not None else "GET")
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode())
+
+    for start in range(0, len(todo), batch):
+        ids = todo[start:start + batch]
+        titles = [json.load(open(os.path.join(titles_dir, f"{i}.json"), encoding="utf-8")) for i in ids]
+        post("/bank/upload", {"titles": titles})
+        done.update(ids)
+        with open(done_path, "w", encoding="utf-8") as f:
+            json.dump(sorted(done), f)
+        print(f"  {min(start + batch, len(todo))}/{len(todo)}")
+    counts = post("/bank/status")["counts"]
+    print("worker bank: " + ", ".join(f"{p} {n}" for p, n in counts.items()))
+
+
 def cmd_bank(args):
     import random
     import time
@@ -545,6 +578,8 @@ def cmd_bank(args):
     root, titles_dir, skipped_path = bank_paths(args.data)
     have, skipped = bank_load(args.data)
     counts = {p: sum(1 for v in have.values() if v == p) for p in BANK_POOLS}
+    if args.upload:
+        return bank_upload(args.data, titles_dir, have, reupload=args.reupload)
     if args.status:
         print("bank: " + ", ".join(f"{p} {counts[p]}" for p in BANK_POOLS) + f" (total {len(have)}, {len(skipped)} skipped)")
         return
@@ -679,6 +714,8 @@ def main():
     s.add_argument("--hard", type=int, help="new hard titles to add (default: 0)")
     s.add_argument("--all", type=int, help="new all-pool (no popularity floor) titles to add (default: 0)")
     s.add_argument("--status", action="store_true", help="just print how many titles each pool has")
+    s.add_argument("--upload", action="store_true", help="send banked titles to the worker (needs MANGADLE_WORKER and MANGADLE_TOKEN)")
+    s.add_argument("--reupload", action="store_true", help="with --upload: send every title again, not just new ones")
     s.add_argument("--data", default=DATA)
     s.set_defaults(func=cmd_bank)
 

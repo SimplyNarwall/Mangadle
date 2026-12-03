@@ -22,3 +22,12 @@ CREATE TABLE IF NOT EXISTS suggestions (
 CREATE INDEX IF NOT EXISTS suggestions_unused ON suggestions (used, id);
 CREATE INDEX IF NOT EXISTS suggestions_by_title ON suggestions (anilist_id);
 CREATE INDEX IF NOT EXISTS suggestions_by_day ON suggestions (day, player_id);
+
+-- Battle royale title bank, filled by: python3 scripts/dev.py bank --upload
+CREATE TABLE IF NOT EXISTS bank (
+  anilist_id INTEGER PRIMARY KEY,
+  pool TEXT NOT NULL,        -- normal | hard | all
+  data TEXT NOT NULL,        -- the full title, hints and answer, as JSON
+  banked_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS bank_by_pool ON bank (pool);

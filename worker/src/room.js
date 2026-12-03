@@ -1,0 +1,80 @@
+// One battle royale room = one Durable Object, named by its 4-letter code.
+// The game rules live in game.js; this file only connects them to WebSockets, timers and D1.
+
+import { RoomGame } from "./game.js";
+
+export class Room {
+  constructor(ctx, env) {
+    this.ctx = ctx;
+    this.env = env;
+    this.game = null;
+    this.sockets = new Map();   // connection id -> WebSocket
+    this.nextConn = 1;
+  }
+
+  async fetch(request) {
+    const url = new URL(request.url);
+    const code = url.searchParams.get("code") || "";
+
+    if (url.pathname.endsWith("/info")) {
+      const players = this.game && !this.game.closed ? [...this.game.players.values()].filter((p) => p.connected).length : 0;
+      return Response.json({ active: players > 0, players, phase: this.game?.phase || null });
+    }
+
+    if (request.headers.get("Upgrade") !== "websocket") {
+      return new Response("expected a WebSocket", { status: 426 });
+    }
+    const pair = new WebSocketPair();
+    const [client, server] = Object.values(pair);
+    server.accept();
+
+    if (!this.game || this.game.closed) this.game = this.makeGame(code);
+    const id = this.nextConn++;
+    this.sockets.set(id, server);
+    this.game.connect(id);
+
+    server.addEventListener("message", (e) => {
+      try { this.game?.message(id, e.data); } catch (err) { console.error("message failed", err); }
+    });
+    const gone = () => {
+      if (this.sockets.delete(id)) {
+        try { this.game?.disconnect(id); } catch (err) { console.error("disconnect failed", err); }
+      }
+    };
+    server.addEventListener("close", gone);
+    server.addEventListener("error", gone);
+    return new Response(null, { status: 101, webSocket: client });
+  }
+
+  makeGame(code) {
+    return new RoomGame(code, {
+      send: (id, msg) => {
+        const ws = this.sockets.get(id);
+        if (!ws) return;
+        try { ws.send(JSON.stringify(msg)); } catch { /* socket already closing */ }
+      },
+      now: () => Date.now(),
+      setTimer: (fn, ms) => setTimeout(() => {
+        try { fn(); } catch (err) { console.error("timer failed", err); }
+      }, ms),
+      clearTimer: (handle) => clearTimeout(handle),
+      loadTitle: (pool, exclude) => loadTitle(this.env, pool, exclude),
+      onClose: () => {
+        const open = [...this.sockets.values()];
+        this.sockets.clear();
+        this.game = null;
+        for (const ws of open) { try { ws.close(1000, "room closed"); } catch { /* already closed */ } }
+      },
+    });
+  }
+}
+
+// One random banked title from a pool, skipping titles this room has already played.
+// (D1 allows 100 parameters per query, so only the most recent 90 are excluded.)
+async function loadTitle(env, pool, exclude) {
+  const ids = exclude.slice(-90);
+  const notIn = ids.length ? ` AND anilist_id NOT IN (${ids.map(() => "?").join(",")})` : "";
+  const row = await env.DB.prepare(`SELECT data FROM bank WHERE pool = ?${notIn} ORDER BY RANDOM() LIMIT 1`)
+    .bind(pool, ...ids).first();
+  return row ? JSON.parse(row.data) : null;
+}

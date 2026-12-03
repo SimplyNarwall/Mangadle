@@ -14,3 +14,12 @@ database_name = "mangadle"
 database_id = "d1e67bf7-f020-435e-9024-2f29c4a3986e"
 
 # ADMIN_TOKEN is a secret, not a var: npx wrangler secret put ADMIN_TOKEN
+
+# Battle royale rooms: one Durable Object per room code (SQLite-backed, which the free plan requires)
+[[durable_objects.bindings]]
+name = "ROOMS"
+class_name = "Room"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Room"]
