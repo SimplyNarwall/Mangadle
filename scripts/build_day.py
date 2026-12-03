@@ -598,6 +598,11 @@ def build_day(date, data_dir, force=False, fetch=anilist, mangadex=mangadex_alia
     save_json(hist_path, history)
     save_json(sugg_path, remaining)
 
+    # Battle royale: the day's titles go into the bank too, replacing older copies (fresh AniList data).
+    import bank
+    counts = bank.add_day(data_dir, day, dt.date.today().isoformat())
+    print(f"{date}: bank {counts['added']} added, {counts['updated']} updated (send with: dev.py bank --upload)")
+
     flagged = sum(1 for t in titles if t["review_notes"])
     print(f"{date}: wrote {out_path} (#{number}); {flagged} title(s) have review notes")
     return out_path

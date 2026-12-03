@@ -97,14 +97,17 @@ cd ..
 Building and uploading the bank (from the repo folder, with `MANGADLE_WORKER` and `MANGADLE_TOKEN` set):
 
 ```
-python3 scripts/dev.py bank --normal 350 --hard 200 --all 60   # a ~30 minute sample
-python3 scripts/dev.py bank --hard 500 --all 300                # later: add more
-python3 scripts/dev.py bank                                     # every normal title still missing
-python3 scripts/dev.py bank --status                            # counts per pool
-python3 scripts/dev.py bank --upload                            # send new titles to the worker
+python3 scripts/dev.py bank --hard 1800 --all 440   # add titles: every missing normal one, plus this many hard and all-pool
+python3 scripts/dev.py bank --from-days             # copy every built daily puzzle's titles in (no AniList calls)
+python3 scripts/dev.py bank --status                # counts per pool
+python3 scripts/dev.py bank --upload                # send new and changed titles to the worker
 ```
 
-Titles are saved in `data/bank/` (gitignored, since the hints give the answers away) and the build can be stopped with Ctrl+C and resumed. `--upload` only sends titles it hasn't sent before.
+- The numbers after `--normal`, `--hard` and `--all` mean "add this many more", not a total. Leaving out `--normal` adds every normal title still missing.
+- Titles are saved in `data/bank/` (gitignored, since the hints give the answers away). A build can be stopped with Ctrl+C and resumed by running the same command; if you stop partway, check `--status` and lower the numbers first, since they count from the start of each run.
+- Every day `build_day.py` builds (or `dev.py rebuild` rebuilds) also copies its titles into the bank, replacing older copies, so titles that appear in daily puzzles keep fresh AniList data for free. `--from-days` does the same for days built before this existed.
+- `--upload` sends only titles that are new or have changed since they were last sent.
+- Banked titles are a snapshot of AniList from when they were built. That's fine: an outdated "ongoing" or summary barely matters, and guesses are checked by AniList ID, so they always work.
 
 Room state lives in memory, so deploying the worker ends any game in progress. Test with two tabs in one browser: each tab is its own player.
 
@@ -258,14 +261,37 @@ In one terminal: `cd worker && npx wrangler dev`. Then open `http://localhost:80
 - Titles unlock in order: the next one opens once the current one is answered or given up.
 - Redaction treats romanization variants of a character's name as the same name ("Yuuri", "Yuri", "Yūri"; "Hae-In", "Haein").
 
-## Daily routine
+## Upkeep
+
+**Whenever you build puzzles** (weekly is plenty with `--ahead 7`):
 
 ```
+git pull
 python3 scripts/sync_suggestions.py --data data
 python3 scripts/build_day.py --data data --days-dir docs/days --ahead 7
 python3 scripts/dev.py check --blind --fix
+python3 scripts/dev.py bank --upload
 git add docs/days data && git commit -m "puzzles" && git push
 ```
+
+`bank --upload` sends the new days' titles (added to the bank automatically by `build_day.py`) to battle royale. Skip it if you're not using battle royale. `git add data` doesn't include `data/bank/`, which stays on your computer.
+
+**About once a month:** refresh the AniList snapshot so new popular titles show up in the daily dropdown and the battle royale bank.
+
+```
+python3 scripts/anilist_snapshot.py --out data
+python3 scripts/dev.py audit
+python3 scripts/dev.py choices
+python3 scripts/dev.py bank
+python3 scripts/dev.py bank --upload
+git add docs && git commit -m "refresh title list" && git push
+```
+
+`audit` lists any upcoming day with a title the new snapshot no longer allows and prints the `rebuild` command for it. `bank` with no numbers only adds newly popular normal titles, so it takes minutes.
+
+**Whenever you like:** grow the battle royale samples with `python3 scripts/dev.py bank --hard 500 --all 300`, then `--upload`.
+
+**After changing anything in `worker/`:** `cd worker && npx wrangler deploy`. This ends any battle royale game in progress, so do it when nobody's playing.
 
 ## Notes
 

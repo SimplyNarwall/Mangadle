@@ -17,7 +17,8 @@ mangadle dev tools. Run from anywhere; paths default to this repo.
   python3 scripts/dev.py index                  rebuild the past days list
   python3 scripts/dev.py bank --normal 350 --hard 200 --all 60   add battle royale titles to data/bank/
   python3 scripts/dev.py bank --status          how many titles each bank pool has
-  python3 scripts/dev.py bank --upload          send new banked titles to the worker
+  python3 scripts/dev.py bank --upload          send new and changed banked titles to the worker
+  python3 scripts/dev.py bank --from-days       copy every built daily puzzle's titles into the bank
 
 Browser helpers (add to the URL while serving):
   ?date=2026-11-11       play any date
@@ -514,59 +515,24 @@ def cmd_rebuild(args):
 BANK_POOLS = {"normal": "possible", "hard": "not_possible", "all": None}
 
 
-def bank_paths(data_dir):
-    root = os.path.join(data_dir, "bank")
-    return root, os.path.join(root, "titles"), os.path.join(root, "skipped.json")
-
-
-def bank_load(data_dir):
-    _, titles_dir, skipped_path = bank_paths(data_dir)
-    have = {}
-    if os.path.isdir(titles_dir):
-        for name in os.listdir(titles_dir):
-            if name.endswith(".json"):
-                try:
-                    with open(os.path.join(titles_dir, name), encoding="utf-8") as f:
-                        have[int(name[:-5])] = json.load(f).get("pool")
-                except (ValueError, OSError):
-                    pass
-    skipped = set()
-    if os.path.exists(skipped_path):
-        with open(skipped_path, encoding="utf-8") as f:
-            skipped = set(json.load(f))
-    return have, skipped
-
-
-def bank_upload(data_dir, titles_dir, have, reupload=False, batch=50):
-    """Send banked titles to the worker's D1 bank. Only new ones, unless reupload."""
-    import urllib.request
-    worker = os.environ.get("MANGADLE_WORKER", "").rstrip("/")
-    token = os.environ.get("MANGADLE_TOKEN", "")
-    if not worker or not token:
-        raise SystemExit("set MANGADLE_WORKER and MANGADLE_TOKEN first (same as for sync_suggestions.py)")
-    done_path = os.path.join(os.path.dirname(titles_dir), "uploaded.json")
-    done = set() if reupload or not os.path.exists(done_path) else set(json.load(open(done_path, encoding="utf-8")))
-    todo = sorted(i for i in have if i not in done)
-    print(f"uploading {len(todo)} title(s) ({len(done)} already uploaded)")
-
-    def post(path, body=None):
-        req = urllib.request.Request(worker + path, data=json.dumps(body).encode() if body is not None else None,
-                                     headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json",
-                                              "User-Agent": "mangadle-dev/1.0"},
-                                     method="POST" if body is not None else "GET")
-        with urllib.request.urlopen(req, timeout=60) as r:
-            return json.loads(r.read().decode())
-
-    for start in range(0, len(todo), batch):
-        ids = todo[start:start + batch]
-        titles = [json.load(open(os.path.join(titles_dir, f"{i}.json"), encoding="utf-8")) for i in ids]
-        post("/bank/upload", {"titles": titles})
-        done.update(ids)
-        with open(done_path, "w", encoding="utf-8") as f:
-            json.dump(sorted(done), f)
-        print(f"  {min(start + batch, len(todo))}/{len(todo)}")
-    counts = post("/bank/status")["counts"]
-    print("worker bank: " + ", ".join(f"{p} {n}" for p, n in counts.items()))
+def bank_from_days(data_dir, dates):
+    """Copy built daily puzzles' titles into the bank (all days, or the given dates)."""
+    import bank
+    files = sorted(f for f in os.listdir(DAYS) if re.match(r"\d{4}-\d{2}-\d{2}\.json$", f))
+    if dates:
+        files = [f for f in files if f[:10] in dates]
+    total = {"added": 0, "updated": 0, "same": 0}
+    for f in files:
+        path = os.path.join(DAYS, f)
+        with open(path, encoding="utf-8") as fh:
+            day = json.load(fh)
+        if day.get("_fake"):
+            continue
+        built_on = dt.date.fromtimestamp(os.path.getmtime(path)).isoformat()
+        for k, n in bank.add_day(data_dir, day, built_on).items():
+            total[k] += n
+    print(f"from {len(files)} day(s): {total['added']} added, {total['updated']} updated, {total['same']} already up to date")
+    print("send them to the worker with: python3 scripts/dev.py bank --upload")
 
 
 def cmd_bank(args):
@@ -575,11 +541,15 @@ def cmd_bank(args):
     import build_day
     import anilist_snapshot as snap
 
-    root, titles_dir, skipped_path = bank_paths(args.data)
-    have, skipped = bank_load(args.data)
-    counts = {p: sum(1 for v in have.values() if v == p) for p in BANK_POOLS}
+    import bank
+    bp = bank.paths(args.data)
+    titles_dir, skipped_path = bp["titles"], bp["skipped"]
+    if args.from_days is not None:
+        return bank_from_days(args.data, args.from_days)
     if args.upload:
-        return bank_upload(args.data, titles_dir, have, reupload=args.reupload)
+        return bank.upload(args.data, reupload=args.reupload)
+    have, skipped = bank.load(args.data)
+    counts = {p: sum(1 for v in have.values() if v == p) for p in BANK_POOLS}
     if args.status:
         print("bank: " + ", ".join(f"{p} {counts[p]}" for p in BANK_POOLS) + f" (total {len(have)}, {len(skipped)} skipped)")
         return
@@ -631,14 +601,7 @@ def cmd_bank(args):
                 except Exception as e:      # network trouble: skip for now, a later run retries it
                     print(f"  {pool}: one title failed ({type(e).__name__}); skipping it for this run", file=sys.stderr)
                     continue
-                t["hints"].pop("reviews", None)       # battle royale doesn't use reviews
-                t.pop("review_notes", None)
-                t["pool"] = pool
-                t["banked_at"] = today().isoformat()
-                tmp = os.path.join(titles_dir, f"{pid}.json.tmp")
-                with open(tmp, "w", encoding="utf-8") as f:
-                    json.dump(t, f, ensure_ascii=False)
-                os.replace(tmp, os.path.join(titles_dir, f"{pid}.json"))
+                bank.save(args.data, bank.for_bank(t, pool, today().isoformat()))
                 built += 1
                 built_total += 1
                 counts[pool] += 1
@@ -715,7 +678,8 @@ def main():
     s.add_argument("--all", type=int, help="new all-pool (no popularity floor) titles to add (default: 0)")
     s.add_argument("--status", action="store_true", help="just print how many titles each pool has")
     s.add_argument("--upload", action="store_true", help="send banked titles to the worker (needs MANGADLE_WORKER and MANGADLE_TOKEN)")
-    s.add_argument("--reupload", action="store_true", help="with --upload: send every title again, not just new ones")
+    s.add_argument("--reupload", action="store_true", help="with --upload: send every title again, not just new or changed ones")
+    s.add_argument("--from-days", nargs="*", metavar="DATE", help="copy built daily puzzles' titles into the bank (every day, or just these dates)")
     s.add_argument("--data", default=DATA)
     s.set_defaults(func=cmd_bank)
 
