@@ -15,6 +15,8 @@ mangadle dev tools. Run from anywhere; paths default to this repo.
   python3 scripts/dev.py choices                (re)write the guess dropdown data for all built days
   python3 scripts/dev.py renumber               after changing LAUNCH_DATE in build_day.py
   python3 scripts/dev.py index                  rebuild the past days list
+  python3 scripts/dev.py bank --normal 350 --hard 200 --all 60   add battle royale titles to data/bank/
+  python3 scripts/dev.py bank --status          how many titles each bank pool has
 
 Browser helpers (add to the URL while serving):
   ?date=2026-11-11       play any date
@@ -504,6 +506,120 @@ def cmd_rebuild(args):
     print(f"play it:  http://localhost:8000/?date={date}&reset" + ("&preview" if date > today() else ""))
 
 
+# -------------------------------------------------------------------- bank --
+# Battle royale title bank: titles built ahead of time with the same build_title the daily
+# puzzles use, minus reviews. One file per title in data/bank/titles/, so a run can stop at
+# any point and the next run carries on. Never prints titles, so building it spoils nothing.
+BANK_POOLS = {"normal": "possible", "hard": "not_possible", "all": None}
+
+
+def bank_paths(data_dir):
+    root = os.path.join(data_dir, "bank")
+    return root, os.path.join(root, "titles"), os.path.join(root, "skipped.json")
+
+
+def bank_load(data_dir):
+    _, titles_dir, skipped_path = bank_paths(data_dir)
+    have = {}
+    if os.path.isdir(titles_dir):
+        for name in os.listdir(titles_dir):
+            if name.endswith(".json"):
+                try:
+                    with open(os.path.join(titles_dir, name), encoding="utf-8") as f:
+                        have[int(name[:-5])] = json.load(f).get("pool")
+                except (ValueError, OSError):
+                    pass
+    skipped = set()
+    if os.path.exists(skipped_path):
+        with open(skipped_path, encoding="utf-8") as f:
+            skipped = set(json.load(f))
+    return have, skipped
+
+
+def cmd_bank(args):
+    import random
+    import time
+    import build_day
+    import anilist_snapshot as snap
+
+    root, titles_dir, skipped_path = bank_paths(args.data)
+    have, skipped = bank_load(args.data)
+    counts = {p: sum(1 for v in have.values() if v == p) for p in BANK_POOLS}
+    if args.status:
+        print("bank: " + ", ".join(f"{p} {counts[p]}" for p in BANK_POOLS) + f" (total {len(have)}, {len(skipped)} skipped)")
+        return
+
+    snapshot = build_day.load_json(os.path.join(args.data, "snapshot.json"), None)
+    if snapshot is None:
+        raise SystemExit("data/snapshot.json not found; run scripts/anilist_snapshot.py --out data first")
+    raw_by_id = {m["id"]: m for m in build_day.load_json(os.path.join(args.data, "raw_anilist.json"), [])}
+
+    # Never bank a title from today's or an upcoming daily puzzle.
+    history = build_day.load_json(os.path.join(args.data, "history.json"), [])
+    upcoming = set()
+    for h in history:
+        if h["date"] >= today().isoformat():
+            upcoming.update(h["anilist_ids"])
+    exclude = set(have) | skipped | upcoming
+
+    rng = random.Random()
+    def pool_ids(tier):
+        ids = [r["anilist_id"] for r in snapshot if r["accepted_aliases"]
+               and snap.tier_for(r.get("popularity") or 0) == tier and r["anilist_id"] not in exclude]
+        rng.shuffle(ids)
+        return ids
+
+    # normal with no count = fill it completely; hard and all default to adding nothing.
+    plan = [("normal", args.normal), ("hard", args.hard or 0), ("all", args.all or 0)]
+    os.makedirs(titles_dir, exist_ok=True)
+    started = time.time()
+    built_total = 0
+    try:
+        for pool, want in plan:
+            if want == 0:
+                continue
+            tier = BANK_POOLS[pool]
+            queue = pool_ids(tier) if tier else None
+            target = len(queue) if (want is None and queue is not None) else want
+            built = 0
+            while built < target:
+                if queue is not None:
+                    if not queue:
+                        print(f"{pool}: no more titles to add")
+                        break
+                    pid = queue.pop()
+                else:
+                    pid = build_day.pick_random_id(rng, exclude)
+                exclude.add(pid)
+                try:
+                    t = build_day.build_title(pid, "bank", pool if pool != "all" else "random", raw_by_id)
+                except ValueError:          # adult, or otherwise not allowed: never try it again
+                    skipped.add(pid)
+                    with open(skipped_path, "w", encoding="utf-8") as f:
+                        json.dump(sorted(skipped), f)
+                    continue
+                except Exception as e:      # network trouble: skip for now, a later run retries it
+                    print(f"  {pool}: one title failed ({type(e).__name__}); skipping it for this run", file=sys.stderr)
+                    continue
+                t["hints"].pop("reviews", None)       # battle royale doesn't use reviews
+                t.pop("review_notes", None)
+                t["pool"] = pool
+                t["banked_at"] = today().isoformat()
+                tmp = os.path.join(titles_dir, f"{pid}.json.tmp")
+                with open(tmp, "w", encoding="utf-8") as f:
+                    json.dump(t, f, ensure_ascii=False)
+                os.replace(tmp, os.path.join(titles_dir, f"{pid}.json"))
+                built += 1
+                built_total += 1
+                counts[pool] += 1
+                if built % 10 == 0 or built == target:
+                    mins = (time.time() - started) / 60
+                    print(f"{pool}: {built}/{target} added ({mins:.0f} min so far)")
+    except KeyboardInterrupt:
+        print("\nstopped; everything built so far is saved. Run the same command again to carry on.")
+    print("bank: " + ", ".join(f"{p} {counts[p]}" for p in BANK_POOLS) + f" ({built_total} added this run)")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -562,6 +678,14 @@ def main():
     s.add_argument("--same-titles", action="store_true", help="keep the same 10 titles")
     s.add_argument("--data", default=DATA)
     s.set_defaults(func=cmd_rebuild)
+
+    s = sub.add_parser("bank", help="add battle royale titles to data/bank/ (spoiler-free)")
+    s.add_argument("--normal", type=int, help="new normal titles to add (default: every one still missing)")
+    s.add_argument("--hard", type=int, help="new hard titles to add (default: 0)")
+    s.add_argument("--all", type=int, help="new all-pool (no popularity floor) titles to add (default: 0)")
+    s.add_argument("--status", action="store_true", help="just print how many titles each pool has")
+    s.add_argument("--data", default=DATA)
+    s.set_defaults(func=cmd_bank)
 
     args = ap.parse_args()
     args.func(args)
