@@ -1,14 +1,17 @@
 # mangadle
 
-A daily guessing game for manga, manhwa, and manhua. 10 titles a day, one guess each, hints cost points.
+A guessing game for manga, manhwa, and manhua, in two modes:
+- **Daily puzzle** (`index.html`): 10 titles a day, 3 guesses each, hints cost points.
+- **Battle royale** (`royale.html`): up to 12 friends guess the same title live while hints appear; the lowest scorers get knocked out. See section 6.
 
 ```
-docs/      the website (GitHub Pages serves this folder)
-  days/    one puzzle file per date, made by scripts/build_day.py
+docs/            the website (GitHub Pages serves this folder)
+  days/          one puzzle file per date, made by scripts/build_day.py
   js/config.js   site settings: worker URL, time zone
-worker/    Cloudflare Worker + D1 database for shared stats and suggestions
-scripts/   Python tools that make the puzzles (standard library only)
-data/      snapshot, history, and the suggestion queue
+worker/          Cloudflare Worker + D1 database: shared stats, suggestions, battle royale rooms and title bank
+scripts/         Python tools that make the puzzles and the bank (standard library only)
+data/            snapshot, history, and the suggestion queue
+  bank/          battle royale titles (stays on your computer, never committed)
 ```
 
 Commands below are meant to be pasted as-is into the terminal (zsh on macOS).
@@ -85,14 +88,19 @@ How it fits together:
 - `docs/royale.html` and `docs/js/royale.js` are the page. It only shows what the room sends; answers never reach the browser before a round ends (hard and all-pool rounds send the answer's dropdown entry so it can be guessed).
 - Titles come from a bank in D1, built ahead of time on your computer.
 
-Setting it up (once):
+Setting it up (once, in this order):
 
 ```
 cd worker
 npx wrangler d1 execute mangadle --remote --file=migrations-2026-12-03-battle-royale.sql
 npx wrangler deploy
 cd ..
+python3 scripts/dev.py bank --normal 350 --hard 200 --all 60   # or the full bank below
+python3 scripts/dev.py bank --from-days
+python3 scripts/dev.py bank --upload
 ```
+
+Then open `royale.html` on the live site (linked as "Battle royale" from the daily page) and create a room.
 
 Building and uploading the bank (from the repo folder, with `MANGADLE_WORKER` and `MANGADLE_TOKEN` set):
 
@@ -109,7 +117,23 @@ python3 scripts/dev.py bank --upload                # send new and changed title
 - `--upload` sends only titles that are new or have changed since they were last sent.
 - Banked titles are a snapshot of AniList from when they were built. That's fine: an outdated "ongoing" or summary barely matters, and guesses are checked by AniList ID, so they always work.
 
-Room state lives in memory, so deploying the worker ends any game in progress. Test with two tabs in one browser: each tab is its own player.
+Room state lives in memory, so deploying the worker ends any game in progress. Test with two tabs in one browser: each tab is its own player, and reloading a tab keeps its seat.
+
+Testing battle royale locally (after changing `worker/` or the royale page): `npx wrangler dev` runs the rooms on your computer too, with a separate local database.
+
+```
+cd worker
+npx wrangler d1 execute mangadle --local --file=schema.sql
+npx wrangler dev
+```
+
+In another terminal, fill the local bank (it needs the same `ADMIN_TOKEN` in `worker/.dev.vars`, e.g. `ADMIN_TOKEN=test`):
+
+```
+MANGADLE_WORKER=http://localhost:8787 MANGADLE_TOKEN=test python3 scripts/dev.py bank --upload --reupload
+```
+
+Then open `http://localhost:8000/royale.html?api=http://localhost:8787` (with `dev.py serve` running) in two tabs. Uploads are tracked per worker address, so filling the local database doesn't affect what the live worker is sent.
 
 ## Re-processing the snapshot
 
@@ -211,8 +235,8 @@ python3 scripts/dev.py serve
 Open `http://localhost:8000/?date=2000-01-01&reset` and check:
 - [ ] Reveal a few hints; the points shown go down by each hint's cost. The cover is blurred.
 - [ ] A spoiler tag stays hidden until clicked.
-- [ ] Guess with a small typo (e.g. "moon rabit swordsman"); it's accepted.
-- [ ] Guess something wrong on another title; it scores 0 and shows the answer.
+- [ ] Type part of a title in the guess box; the dropdown highlights the matching words, and picking the right title is accepted.
+- [ ] Guess wrong 3 times on another title; it scores 0 and shows the answer.
 - [ ] Use "Give up" on one title.
 - [ ] Reload the page; progress is kept.
 - [ ] Finish all 10; the results screen shows, and "Copy results" gives the right share text.
@@ -243,8 +267,8 @@ rm -rf .dev /tmp/mangadle-test-data
 
 In one terminal: `cd worker && npx wrangler dev`. Then open `http://localhost:8000/?date=2000-01-01&reset&api=http://localhost:8787` and:
 - [ ] Finish all 10 titles; the results screen shows the "Everyone today" chart and table.
-- [ ] Submit a suggestion (any AniList manga link); it says it's in the queue.
-- [ ] Submit the same one again; it says it's already queued.
+- [ ] Submit a suggestion (any AniList manga link); it says it's in the queue, and the form greys out for the rest of the day.
+- [ ] In a private window, submit the same link; it says it was suggested recently.
 
 **4. Before pushing**
 

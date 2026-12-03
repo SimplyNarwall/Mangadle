@@ -103,11 +103,21 @@ def upload(data_dir, reupload=False, batch=50):
         raise SystemExit("set MANGADLE_WORKER and MANGADLE_TOKEN first (same as for sync_suggestions.py)")
     p = paths(data_dir)
     have, _ = load(data_dir)
-    sent = {}
-    if not reupload and os.path.exists(p["uploaded"]):
+    # What each worker has, kept per worker address so a local test worker doesn't mix with the live one.
+    record = {}
+    if os.path.exists(p["uploaded"]):
         with open(p["uploaded"], encoding="utf-8") as f:
             raw = json.load(f)
-        sent = {str(i): None for i in raw} if isinstance(raw, list) else raw   # older format: a list of ids
+        if isinstance(raw, list):                                   # oldest format: ids sent to the live worker
+            raw = {"live": {str(i): None for i in raw}}
+        elif raw and not all(isinstance(v, dict) for v in raw.values()):
+            raw = {"live": raw}                                     # older format: one worker's {id: fingerprint}
+        record = raw
+    local = "localhost" in worker or "127.0.0.1" in worker
+    if not local and "live" in record and worker not in record:
+        record[worker] = record.pop("live")                         # older records were for the live worker
+    sent = {} if reupload else record.get(worker, {})
+    record[worker] = sent
     hashes = {i: file_hash(os.path.join(p["titles"], f"{i}.json")) for i in have}
     # An entry goes up if it's new or changed since it was sent. (Ids from the older list format
     # have no fingerprint yet, so they go up once more.)
@@ -132,7 +142,7 @@ def upload(data_dir, reupload=False, batch=50):
         for i in ids:
             sent[str(i)] = hashes[i]
         with open(p["uploaded"], "w", encoding="utf-8") as f:
-            json.dump(sent, f)
+            json.dump(record, f)
         print(f"  {min(start + batch, len(todo))}/{len(todo)}")
     counts = post("/bank/status")["counts"]
     print("worker bank: " + ", ".join(f"{k} {n}" for k, n in counts.items()))
