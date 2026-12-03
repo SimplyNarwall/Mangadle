@@ -25,17 +25,24 @@ export function loadTitleList() {
 export function buildIndex(titleList, day) {
   const byId = new Map();
   for (const e of titleList) byId.set(e.i, e);
-  const extras = day.choices || day.titles
-    .filter((t) => !byId.has(t.anilist_id))
-    .map((t) => ({
-      i: t.anilist_id,
-      n: t.answer.title || t.answer.romaji,
-      r: t.answer.romaji !== (t.answer.title || t.answer.romaji) ? t.answer.romaji : undefined,
-      a: t.answer.accepted_aliases || [],
-      p: (t.revealed && t.revealed.popularity) || 0,
-      o: t.revealed && t.revealed.origin,
-    }));
-  for (const e of extras) if (!byId.has(e.i)) byId.set(e.i, e);
+  for (const e of day.choices || []) if (!byId.has(e.i)) byId.set(e.i, e);
+  // The day's own answers carry the freshest names (the title list can be older and miss
+  // an English title), so each answer's names always win and the answer screen's name is
+  // always searchable.
+  for (const t of day.titles || []) {
+    const a = t.answer || {};
+    const old = byId.get(t.anilist_id) || {};
+    const n = a.title || a.romaji || old.n;
+    const r = a.romaji && a.romaji !== n ? a.romaji : undefined;
+    const others = [old.n, old.r, ...(old.a || []), ...(a.accepted_aliases || [])]
+      .filter((x) => x && x !== n && x !== r);
+    byId.set(t.anilist_id, {
+      ...old,
+      i: t.anilist_id, n, r, a: [...new Set(others)],
+      p: old.p || (t.revealed && t.revealed.popularity) || 0,
+      o: old.o || (t.revealed && t.revealed.origin),
+    });
+  }
   return [...byId.values()].map((e) => {
     const main = [e.n, e.r].filter(Boolean);
     const names = [...main, ...(e.a || [])];
