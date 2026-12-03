@@ -16,7 +16,6 @@ CREATE TABLE IF NOT EXISTS suggestions (
   created_at TEXT NOT NULL,
   used INTEGER NOT NULL DEFAULT 0,
   player_id TEXT,   -- who sent it, for the one-per-day limit
-  network TEXT,     -- salted hash of their IP, never the IP itself
   day TEXT          -- the puzzle day it was sent on (America/Chicago)
 );
 

@@ -142,8 +142,8 @@ async function getStats(url, env) {
   });
 }
 
-const SUGGESTIONS_PER_PLAYER_PER_DAY = 1;
-const SUGGESTIONS_PER_NETWORK_PER_DAY = 5;   // looser, so friends on the same wifi don't block each other
+const SUGGESTIONS_PER_PLAYER_PER_DAY = 1;   // keeps one player from filling whole days; not meant to be cheat-proof
+const SUGGEST_AGAIN_AFTER_DAYS = 50;         // same as the daily no-repeat window (NO_REPEAT_DAYS in build_day.py)
 const ALLOWED_FORMATS = ["MANGA", "ONE_SHOT"];
 
 async function postSuggest(request, env) {
@@ -153,19 +153,19 @@ async function postSuggest(request, env) {
   const playerId = String(body.playerId || "").slice(0, 64);
   if (!playerId) throw bad("playerId is required");
   const day = dayIn(env.DAY_TIMEZONE || "America/Chicago");
-  const network = await hashNetwork(request, env, day);
 
-  // Already suggested, whether or not it has been pulled since: no repeats, and it doesn't use up today's suggestion.
-  const existing = await env.DB.prepare("SELECT id FROM suggestions WHERE anilist_id = ?").bind(id).first();
-  if (existing) return json({ ok: true, queued: false, reason: "already suggested" });
+  // Suggested recently (pulled or not): refuse, without using up today's suggestion.
+  // After SUGGEST_AGAIN_AFTER_DAYS it can be suggested again.
+  const since = new Date(Date.now() - SUGGEST_AGAIN_AFTER_DAYS * 86_400_000).toISOString();
+  const recent = await env.DB.prepare(
+    "SELECT id FROM suggestions WHERE anilist_id = ? AND created_at >= ?"
+  ).bind(id, since).first();
+  if (recent) return json({ ok: true, queued: false, reason: "already suggested" });
 
   const mine = await env.DB.prepare(
     "SELECT COUNT(*) AS n FROM suggestions WHERE day = ? AND player_id = ?"
   ).bind(day, playerId).first();
-  const net = await env.DB.prepare(
-    "SELECT COUNT(*) AS n FROM suggestions WHERE day = ? AND network = ?"
-  ).bind(day, network).first();
-  if ((mine?.n || 0) >= SUGGESTIONS_PER_PLAYER_PER_DAY || (net?.n || 0) >= SUGGESTIONS_PER_NETWORK_PER_DAY) {
+  if ((mine?.n || 0) >= SUGGESTIONS_PER_PLAYER_PER_DAY) {
     return json({ ok: false, queued: false, reason: "daily limit" }, 429);
   }
 
@@ -173,8 +173,8 @@ async function postSuggest(request, env) {
   if (check.reason) return json({ ok: false, queued: false, reason: check.reason }, 400);
 
   await env.DB.prepare(
-    "INSERT INTO suggestions (anilist_id, note, created_at, used, player_id, network, day) VALUES (?, '', ?, 0, ?, ?, ?)"
-  ).bind(id, new Date().toISOString(), playerId, network, day).run();
+    "INSERT INTO suggestions (anilist_id, note, created_at, used, player_id, day) VALUES (?, '', ?, 0, ?, ?)"
+  ).bind(id, new Date().toISOString(), playerId, day).run();
   return json({ ok: true, queued: true, name: check.name || null });
 }
 
@@ -206,14 +206,6 @@ async function checkAniList(id) {
 
 function dayIn(timeZone) {
   return new Intl.DateTimeFormat("en-CA", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
-}
-
-// One-way hash of the caller's IP, salted per day, so raw addresses are never stored.
-async function hashNetwork(request, env, day) {
-  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
-  const data = new TextEncoder().encode(`${day}|${ip}|${env.ADMIN_TOKEN || ""}`);
-  const digest = await crypto.subtle.digest("SHA-256", data);
-  return [...new Uint8Array(digest)].slice(0, 12).map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
 async function getSuggestions(request, env) {

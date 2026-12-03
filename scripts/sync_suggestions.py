@@ -5,15 +5,16 @@ then mark them as used on the worker so they aren't pulled twice.
 
 Each new suggestion is dropped if it:
   - is already in the queue, or was sent twice
-  - has already been played or is in a built day (data/history.json, docs/days)
+  - was played or is built within NO_REPEAT_DAYS (50) of today; older plays can be suggested again
   - isn't a real AniList manga, is adult, or isn't MANGA / ONE_SHOT (e.g. a light novel)
-The existing queue is also cleaned of repeats and of titles that have been played since.
+The existing queue is also cleaned of repeats and of titles played recently.
 
 Usage:
     MANGADLE_WORKER=https://mangadle-api.you.workers.dev MANGADLE_TOKEN=... \
         python scripts/sync_suggestions.py --data data
 """
 import argparse
+import datetime as dt
 import glob
 import json
 import os
@@ -22,6 +23,7 @@ import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import anilist_snapshot as snap  # noqa: E402
+from build_day import NO_REPEAT_DAYS  # noqa: E402
 
 UA = "mangadle-sync/1.0"
 ALLOWED_FORMATS = {"MANGA", "ONE_SHOT"}
@@ -39,16 +41,20 @@ def call(url, token, body=None):
         return json.loads(r.read().decode())
 
 
-def played_ids(data_dir, days_dir):
-    """Every title already played or sitting in a built day."""
+def recently_played_ids(data_dir, days_dir, today=None):
+    """Titles played, or built to play, within NO_REPEAT_DAYS of today. Older plays can be suggested again."""
+    today = today or dt.date.today()
+    near = lambda date: abs((dt.date.fromisoformat(str(date)[:10]) - today).days) <= NO_REPEAT_DAYS
     ids = set()
     hist = os.path.join(data_dir, "history.json")
     if os.path.exists(hist):
         for entry in json.load(open(hist, encoding="utf-8")):
-            ids.update(entry.get("anilist_ids", []))
+            if near(entry["date"]):
+                ids.update(entry.get("anilist_ids", []))
     for path in glob.glob(os.path.join(days_dir, "[0-9]*.json")):
         try:
-            ids.update(t["anilist_id"] for t in json.load(open(path, encoding="utf-8")).get("titles", []))
+            if near(os.path.basename(path)[:10]):
+                ids.update(t["anilist_id"] for t in json.load(open(path, encoding="utf-8")).get("titles", []))
         except (ValueError, KeyError):
             pass
     return ids
@@ -87,9 +93,9 @@ def main():
     new = call(f"{worker}/suggestions", args.token)["suggestions"]
     path = os.path.join(args.data, "suggestions.json")
     queue = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []
-    played = played_ids(args.data, args.days_dir)
+    played = recently_played_ids(args.data, args.days_dir)
 
-    # Clean the existing queue: one entry per title, nothing already played.
+    # Clean the existing queue: one entry per title, nothing played recently.
     cleaned, have = [], set()
     for q in queue:
         if q["anilist_id"] in have or q["anilist_id"] in played:
@@ -106,7 +112,7 @@ def main():
         if sid in have:
             reason = "already queued"
         elif sid in played:
-            reason = "already played or in a built day"
+            reason = "played recently"
         else:
             ok, reason, _ = check(sid)
             if ok:
@@ -130,7 +136,7 @@ def main():
     print(f"pulled {len(new)} suggestion(s): {added} added"
           + "".join(f", {n} skipped ({r})" for r, n in sorted(skipped.items())))
     if removed_old:
-        print(f"removed {removed_old} repeat or already-played entr{'y' if removed_old == 1 else 'ies'} from the queue")
+        print(f"removed {removed_old} repeat or recently played entr{'y' if removed_old == 1 else 'ies'} from the queue")
     print(f"queue now has {len(queue)}")
 
 

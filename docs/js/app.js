@@ -578,7 +578,7 @@ function setupSuggestions() {
         input.value = "";
         doneForToday();
       } else if (out.reason === "already suggested") {
-        status.textContent = `“${name}” has already been suggested. Try a different one!`;
+        status.textContent = `“${name}” was suggested recently. Try a different one, or suggest it again in a couple of months!`;
       } else if (out.reason === "daily limit") {
         localStorage.setItem(SUGGESTED_ON, today);
         status.textContent = "You've already suggested a title today. Come back tomorrow!";
