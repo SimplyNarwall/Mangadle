@@ -33,6 +33,7 @@ const LOBBY_GHOST_MS = 30_000;     // closed tabs drop off the lobby list
 const EMPTY_CLOSE_MS = 60_000;     // no living player connected: close after a minute
 const DOUBLE_ELIMINATION_AT = 6;   // while this many are alive, the bottom 2 lose a life
 const CHAT_KEEP = 80;
+const OVER_TO_LOBBY_MS = 15_000;   // the final leaderboard returns to the lobby on its own if the host doesn't
 
 const clean = (s, n) => String(s ?? "").replace(/\s+/g, " ").trim().slice(0, n);
 
@@ -185,7 +186,7 @@ export class RoomGame {
     if (seated.length < 2) return this.io.send(this.connOf(p.id), { t: "error", error: "need at least 2 players" });
     for (const [id, q] of this.players) {
       if (!q.connected) { this.players.delete(id); continue; }
-      Object.assign(q, { role: "player", alive: true, lives: this.settings.lives, stage: 0, total: 0, place: null, r: null });
+      Object.assign(q, { role: "player", alive: true, lives: this.settings.lives, stage: 0, total: 0, place: null, r: null, correctCount: 0, fastest: null, outRound: null });
     }
     this.roundNumber = 0;
     this.roundsSinceElimination = 0;
@@ -194,14 +195,22 @@ export class RoomGame {
     this.startRound();
   }
 
+  // The host takes the room back to the lobby after a game; it also happens on its own.
   onBackToLobby(p) {
     if (p.id !== this.hostId || this.phase !== "over") return;
+    this.backToLobby();
+  }
+
+  backToLobby() {
+    if (this.phase !== "over") return;
+    this.clearTimer("toLobby");
     this.phase = "lobby";
     this.round = null;
     for (const [id, q] of this.players) {
       if (!q.connected) { this.players.delete(id); continue; }
-      Object.assign(q, { role: "player", alive: true, lives: this.settings.lives, stage: 0, total: 0, place: null, r: null });
+      Object.assign(q, { role: "player", alive: true, lives: this.settings.lives, stage: 0, total: 0, place: null, r: null, correctCount: 0, fastest: null, outRound: null });
     }
+    if (!this.players.size) this.closeSoon();
     this.broadcast();
   }
 
@@ -300,6 +309,9 @@ export class RoomGame {
       if (p.alive) {
         r.correct = true;
         r.points = this.pointsNow();
+        p.correctCount = (p.correctCount || 0) + 1;
+        const took = now - this.round.startedAt;
+        if (p.fastest === null || p.fastest === undefined || took < p.fastest) p.fastest = took;
         p.stage += r.points;
         p.total += r.points;
         this.system(`${p.name} guessed correctly! (+${r.points})`, "correct");
@@ -317,10 +329,25 @@ export class RoomGame {
   }
 
   onSkip(p) {
+    if (this.phase === "break") return this.onSkipBreak(p);
     if (this.phase !== "round" || !this.stillGuessing(p)) return;
     p.r.skip = !p.r.skip;
     if (p.r.skip) this.system(`${p.name} voted to skip`);
     if (!this.checkRoundOver()) this.broadcast();
+  }
+
+  // During the answer screen: once every living, connected player is ready, the next round starts.
+  onSkipBreak(p) {
+    if (!(p.role === "player" && p.alive && p.connected)) return;
+    p.ready = !p.ready;
+    const living = [...this.players.values()].filter((q) => q.role === "player" && q.alive && q.connected);
+    if (living.length && living.every((q) => q.ready)) {
+      this.clearTimer("break");
+      this.system("Everyone's ready, next round!");
+      this.startRound();
+      return;
+    }
+    this.broadcast();
   }
 
   // A living, connected player who could still get this round.
@@ -345,6 +372,7 @@ export class RoomGame {
     if (why === "skip") this.system("Round skipped");
     this.round.revealed = [...this.round.order];
     this.round.answerShown = true;
+    for (const q of this.players.values()) q.ready = false;
     this.round.endedBy = why;
     this.roundsSinceElimination += 1;
     this.lastEliminated = [];
@@ -356,6 +384,8 @@ export class RoomGame {
     if (alive.length <= 1) {
       if (alive[0]) { alive[0].place = 1; this.system(`${alive[0].name} wins!`); }
       this.phase = "over";
+      this.round.lobbyAt = this.io.now() + OVER_TO_LOBBY_MS;
+      this.timer("toLobby", OVER_TO_LOBBY_MS, () => this.backToLobby());
       return this.broadcast();
     }
     this.phase = "break";
@@ -382,7 +412,7 @@ export class RoomGame {
         else this.system(`${p.name} loses a life (${p.lives} left)`, "elim");
       }
       const place = alive.length - out.length + 1;
-      for (const p of out) { p.place = place; this.system(`${p.name} is eliminated (#${place})`, "elim"); }
+      for (const p of out) { p.place = place; p.outRound = this.roundNumber; this.system(`${p.name} is eliminated (#${place})`, "elim"); }
       this.lastEliminated = out.map((p) => p.id);
     }
     for (const p of alive) p.stage = 0;
@@ -419,6 +449,7 @@ export class RoomGame {
       // Restart the paused round from the beginning, undoing any points it gave out.
       for (const p of this.players.values()) {
         if (p.r && p.r.points) { p.stage -= p.r.points; p.total -= p.r.points; }
+        if (p.r && p.r.correct) p.correctCount = Math.max(0, (p.correctCount || 1) - 1);
       }
       this.beginRound(this.round.title, this.round.pool);
     } else {
@@ -458,8 +489,9 @@ export class RoomGame {
     const players = [...this.players.values()].sort((a, b) => a.order - b.order).map((p) => ({
       id: p.id, name: p.name, connected: p.connected, role: p.role, alive: p.alive, lives: p.lives,
       stage: p.stage, total: p.total, place: p.place,
+      correctCount: p.correctCount || 0, fastest: p.fastest ?? null, outRound: p.outRound ?? null,
       correct: !!p.r?.correct, fun: !!p.r?.fun, points: p.r?.points || 0, wrong: p.r?.wrong || [],
-      guesses: p.r?.guesses || 0, lockedUntil: p.r?.lockedUntil || 0, skip: !!p.r?.skip,
+      guesses: p.r?.guesses || 0, lockedUntil: p.r?.lockedUntil || 0, skip: !!p.r?.skip, ready: !!p.ready,
     }));
     let round = null;
     if (r) {
@@ -468,6 +500,7 @@ export class RoomGame {
       for (const k of r.revealed) hints[k] = t.hints[k];
       round = {
         number: r.number, pool: r.pool, startedAt: r.startedAt, endsAt: r.endsAt, nextAt: r.nextAt || null,
+        lobbyAt: this.phase === "over" ? r.lobbyAt || null : null,
         revealed: r.revealed, total: r.order.length, basics: t.revealed, hints,
         // Normal titles are already in everyone's dropdown; only hard and all-pool answers need adding.
         choice: r.pool === "normal" ? null : choiceEntry(t),

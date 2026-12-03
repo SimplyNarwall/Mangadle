@@ -3,6 +3,8 @@ body[data-view="room"] .topbar, body[data-view="room"] main, body[data-view="roo
 
 .landing { max-width: 560px; margin-inline: auto; }
 .landing h2 { margin-bottom: 8px; }
+.form-error { color: var(--wrong); font-weight: 700; font-size: 1rem; margin-top: 12px; }
+input[type="text"].invalid { border-color: var(--wrong); outline: 2px solid var(--wrong); outline-offset: 1px; }
 .field-label { display: block; font-size: 0.8rem; color: var(--muted); margin: 14px 0 6px; }
 .landing-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 16px; }
 .landing-actions form { flex: 1; min-width: 200px; }
@@ -35,19 +37,49 @@ body[data-view="room"] .topbar, body[data-view="room"] main, body[data-view="roo
 .timer { height: 8px; background: var(--panel-2); border-radius: 999px; overflow: hidden; margin: -4px 0 16px; }
 .timer-fill { height: 100%; width: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-2)); transition: width 0.2s linear; }
 /* the guess box stays on screen while hints grow above it; its list opens upward */
-#guess-box { position: sticky; bottom: 10px; z-index: 30; }
-.guess-form { margin-bottom: 18px; box-shadow: 0 -6px 24px rgb(0 0 0 / 0.35); }
-#guess-box .picker-list { top: auto; bottom: calc(100% + 6px); }
+#guess-area { position: sticky; bottom: 10px; z-index: 30; }
+.guess-form { margin-bottom: 10px; box-shadow: 0 -6px 24px rgb(0 0 0 / 0.35); }
+#guess-area .picker-list { top: auto; bottom: calc(100% + 6px); }
+#guess-area .panel { margin-bottom: 10px; }
+#skip-box { margin-bottom: 18px; }
+.skip-btn {
+  width: 100%; padding: 13px 16px; font-size: 1rem; border: 2px solid var(--accent-2); color: var(--accent-2);
+  background: color-mix(in srgb, var(--accent-2) 10%, var(--panel)); box-shadow: 0 -4px 18px rgb(0 0 0 / 0.3);
+}
+.skip-btn:hover { background: color-mix(in srgb, var(--accent-2) 20%, var(--panel)); }
+.skip-btn.voted { background: var(--accent-2); color: #1a0d14; }
+.skip-count { text-align: center; margin: 0; }
 .guess-form p { margin: 8px 0 0; }
 .lockout { color: var(--wrong); font-weight: 700; }
 .got-it { color: var(--right); font-weight: 700; }
-.skip-row { margin-bottom: 18px; }
-.got-list { margin-top: 10px; }
+/* answer reveal between rounds: takes the hint card's place */
+.reveal { border-width: 2px; }
+.reveal.right { border-color: var(--right); }
+.reveal.wrong { border-color: var(--line); }
+.reveal-banner { font-size: 1.5rem; font-weight: 800; margin: 6px 0 16px; }
+.reveal.right .reveal-banner { color: var(--right); }
+.reveal-body { display: flex; gap: 22px; align-items: flex-start; }
+.reveal-cover { width: 220px; max-width: 40%; border-radius: 12px; flex-shrink: 0; }
+.reveal-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.reveal-title { font-size: 1.8rem; font-weight: 800; line-height: 1.2; }
+.got-list { margin-top: 10px; display: grid; gap: 4px; }
+.got-list li { display: flex; justify-content: space-between; background: var(--panel-2); border-radius: 8px; padding: 6px 10px; }
+.got-list b { color: var(--right); }
+
+/* final leaderboard */
+.podium { display: grid; grid-template-columns: 1fr 1.15fr 1fr; gap: 10px; align-items: end; margin: 18px 0; }
+.podium-spot { background: var(--panel-2); border-radius: 12px; padding: 14px 10px; text-align: center; border: 1px solid var(--line); }
+.podium-spot.spot-1 { order: 2; padding-block: 24px; border-color: var(--accent-2); }
+.podium-spot.spot-2 { order: 1; }
+.podium-spot.spot-3 { order: 3; }
+.podium-medal { font-size: 2rem; line-height: 1; }
+.podium-name { font-weight: 800; margin-top: 6px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.podium-points { color: var(--muted); font-size: 0.9rem; }
+.board { width: 100%; border-collapse: collapse; font-size: 0.95rem; margin-bottom: 10px; }
+.board th { text-align: left; font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; }
+.board th, .board td { padding: 7px 8px; border-bottom: 1px solid var(--line); }
+.board tr.me td { color: var(--accent); font-weight: 700; }
 .elim-note { color: var(--wrong); font-weight: 700; }
-.final { margin-top: 16px; }
-.final-list { padding-left: 0; list-style: none; display: grid; gap: 4px; margin: 8px 0 14px; }
-.final-list li { display: flex; justify-content: space-between; background: var(--panel-2); border-radius: 8px; padding: 6px 10px; }
-.final-list li.winner { outline: 1px solid var(--accent-2); font-weight: 800; }
 ul.plain { list-style: none; padding: 0; margin: 0; }
 
 /* scoreboard */
@@ -60,6 +92,7 @@ ul.plain { list-style: none; padding: 0; margin: 0; }
 .sb-name .host, .sb-name .you, .sb-name .away { margin-left: 6px; font-size: 0.75rem; font-weight: 400; }
 .sb-name .you { color: var(--accent); }
 .sb-name .away { color: var(--muted); }
+.lives { color: var(--accent); font-size: 1.05rem; letter-spacing: 1px; }
 .sb-score { font-weight: 800; font-variant-numeric: tabular-nums; color: var(--accent-2); }
 .sb-sub { display: flex; gap: 8px; justify-content: space-between; }
 .sb-wrong { color: var(--wrong); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 60%; }
@@ -81,5 +114,9 @@ ul.plain { list-style: none; padding: 0; margin: 0; }
 }
 @media (max-width: 560px) {
   .room-code { font-size: 1.8rem; }
+  .reveal-body { flex-direction: column; }
+  .reveal-cover { width: 160px; max-width: 60%; }
+  .reveal-title { font-size: 1.4rem; }
+  .board th:nth-child(5), .board td:nth-child(5), .board th:nth-child(6), .board td:nth-child(6) { display: none; }
   .settings-grid { grid-template-columns: 1fr 1fr; }
 }

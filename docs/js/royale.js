@@ -73,36 +73,38 @@ function showLanding(message = "") {
   const name = h("input", { type: "text", id: "name-input", maxlength: 20, placeholder: "Your name", value: savedName(), autocomplete: "off" });
   const codeInput = h("input", { type: "text", id: "code-input", maxlength: 4, placeholder: "Room code", value: code, autocomplete: "off", style: "text-transform: uppercase" });
   const status = h("p", { class: "muted small", role: "status" }, message);
+  const say = (text, error = false) => { status.textContent = text; status.className = error ? "form-error" : "muted small"; };
+  name.addEventListener("input", () => name.classList.remove("invalid"));
   const needName = () => {
     const n = name.value.trim();
-    if (!n) { status.textContent = "Pick a name first."; name.focus(); return null; }
+    if (!n) { say("Pick a name first!", true); name.classList.add("invalid"); name.focus(); return null; }
     localStorage.setItem("mangadle:royale:name", n);
     return n;
   };
   const create = async () => {
     if (!needName()) return;
-    if (!WORKER_URL) { status.textContent = "The server isn't set up yet (workerUrl in config.js)."; return; }
-    status.textContent = "Making a room...";
+    if (!WORKER_URL) { say("The server isn't set up yet (workerUrl in config.js).", true); return; }
+    say("Making a room...");
     try {
       const res = await fetch(`${WORKER_URL}/room`, { method: "POST" });
       const out = await res.json();
       if (!out.code) throw new Error(out.error || "no code");
       enterRoom(out.code);
     } catch (e) {
-      status.textContent = `Couldn't make a room (${e.message}). Try again in a moment.`;
+      say(`Couldn't make a room (${e.message}). Try again in a moment.`, true);
     }
   };
   const join = async () => {
     if (!needName()) return;
     const c = codeInput.value.trim().toUpperCase();
-    if (!/^[A-Z]{4}$/.test(c)) { status.textContent = "Room codes are 4 letters."; return; }
-    status.textContent = "Looking for the room...";
+    if (!/^[A-Z]{4}$/.test(c)) { say("Room codes are 4 letters.", true); return; }
+    say("Looking for the room...");
     try {
       const info = await (await fetch(`${WORKER_URL}/room/${c}/info`)).json();
-      if (!info.active) { status.textContent = `There's no room called ${c} right now.`; return; }
+      if (!info.active) { say(`There's no room called ${c} right now.`, true); return; }
       enterRoom(c);
     } catch {
-      status.textContent = "Couldn't reach the server. Try again in a moment.";
+      say("Couldn't reach the server. Try again in a moment.", true);
     }
   };
   $("#app").replaceChildren(h("section", { class: "panel landing" },
@@ -178,8 +180,7 @@ function buildRoomShell() {
     h("div", { class: "royale" },
       h("section", { class: "stage" },
         h("div", { id: "stage-top" }),
-        h("div", { id: "guess-box" }),
-        h("div", { id: "stage-bottom" })),
+        h("div", { id: "guess-area" }, h("div", { id: "guess-box" }), h("div", { id: "skip-box" }))),
       h("aside", { class: "side" },
         h("div", { class: "panel", id: "scoreboard" }),
         h("div", { class: "panel chat" },
@@ -234,11 +235,12 @@ function renderScoreboard() {
       h("div", { class: "sb-main" },
         h("span", { class: "sb-name" }, p.name, ...tags),
         status,
+        lobby || !p.alive ? null : h("span", { class: "lives", title: `${p.lives} ${p.lives === 1 ? "life" : "lives"}` }, "♥".repeat(Math.max(0, p.lives))),
         lobby || !p.alive ? null : state.phase === "over"
           ? h("span", { class: "sb-score", title: "Total points" }, fmt(p.total))
           : h("span", { class: "sb-score", title: "Points since the last elimination" }, fmt(p.stage))),
       lobby ? null : h("div", { class: "sb-sub muted small" },
-        p.alive ? `${"♥".repeat(Math.max(0, p.lives))} · ${fmt(p.total)} total` : `#${p.place ?? "?"}`,
+        p.alive ? `${fmt(p.total)} total` : `#${p.place ?? "?"}`,
         p.wrong.length && state.phase === "round" ? h("span", { class: "sb-wrong", title: p.wrong.join(", ") }, `✗ ${p.wrong[p.wrong.length - 1]}`) : null),
     );
   };
@@ -268,7 +270,7 @@ const SETTING_FIELDS = [
 function renderLobby() {
   const top = $("#stage-top");
   $("#guess-box").replaceChildren();
-  $("#stage-bottom").replaceChildren();
+  $("#skip-box").replaceChildren();
   roundKey = null;
   const link = `${location.origin}${location.pathname}?room=${state.code}`;
   if (!lobbyBuilt) {
@@ -333,22 +335,32 @@ function lengthEstimate(n) {
 function renderGame() {
   const r = state.round;
   const top = $("#stage-top");
-  const bottom = $("#stage-bottom");
   if (!r) { top.replaceChildren(h("p", { class: "loading" }, "Loading the first title...")); return; }
-  const showAnswer = state.phase === "break" || state.phase === "over";
+  if (state.phase === "break") top.replaceChildren(renderReveal());
+  else if (state.phase === "over") top.replaceChildren(renderFinal());
+  else top.replaceChildren(renderRoundCard());
+  renderGuessBox();
+  renderSkipBox();
+  tick();
+}
 
-  const elimNote = state.phase === "over" ? "Game over"
-    : state.roundsUntilElimination === 1 && state.phase === "round" ? "Elimination after this round"
-      : `Elimination in ${state.roundsUntilElimination - (state.phase === "round" ? 1 : 0)} rounds`;
+function roundLine() {
+  const r = state.round;
+  const elim = state.phase === "over" ? "Game over"
+    : state.phase === "round" && state.roundsUntilElimination === 1 ? "Elimination after this round"
+      : state.phase === "break" && state.lastEliminated.length ? "Elimination round"
+        : `Elimination in ${state.roundsUntilElimination - (state.phase === "round" ? 1 : 0)} rounds`;
+  return h("div", { class: "muted small" }, `Round ${r.number} · `, h("span", { class: `pool pool-${r.pool}` }, POOL_LABEL[r.pool]), ` · ${elim}`);
+}
+
+function renderRoundCard() {
+  const r = state.round;
   const header = h("div", { class: "card-head" },
-    h("div", {},
-      h("div", { class: "muted small" }, `Round ${r.number} · `, h("span", { class: `pool pool-${r.pool}` }, POOL_LABEL[r.pool]), ` · ${elimNote}`),
-      h("h2", { class: "card-title" }, showAnswer ? (r.answer.title || r.answer.romaji) : "Which series is this?")),
+    h("div", {}, roundLine(), h("h2", { class: "card-title" }, "Which series is this?")),
     state.phase === "round"
       ? h("div", { class: "worth" }, h("span", { class: "worth-num", id: "points-now" }, fmt(r.pointsNow)), h("span", { class: "muted small" }, "points if you get it now"))
       : null);
   const bar = state.phase === "round" ? h("div", { class: "timer" }, h("div", { class: "timer-fill", id: "timer-fill" })) : null;
-
   const b = r.basics || {};
   const info = h("div", { class: "info-grid" },
     infoItem("Origin", ORIGIN_LABEL[b.origin] || b.origin),
@@ -358,21 +370,12 @@ function renderGame() {
     infoItem("Score", b.average_score ? `${b.average_score}%` : null),
     infoItem("Demographic", b.demographic),
     infoItem("Genres", b.genres));
-
-  const hints = h("div", { class: "hint-panels" }, r.revealed.filter((k) => !(showAnswer && k === "cover")).map((k) => renderHint(k, r.hints[k], showAnswer)));
+  const hints = h("div", { class: "hint-panels" }, r.revealed.map((k) => renderHint(k, r.hints[k], false)));
   const progress = state.phase === "round"
     ? h("p", { class: "muted small" }, r.revealed.length < r.total ? `${r.revealed.length} of ${r.total} hints shown · next one soon` : `All ${r.total} hints shown`)
     : null;
-
   const paused = state.phase === "paused" ? h("div", { class: "banner" }, "Paused: everyone still in the game disconnected. The room closes in a minute unless someone comes back.") : null;
-  top.replaceChildren(h("article", { class: "card" }, paused, header, bar, info, hints, progress));
-
-  renderGuessBox();
-
-  if (showAnswer) bottom.replaceChildren(renderRoundResult());
-  else if (state.phase === "round") bottom.replaceChildren(renderSkip());
-  else bottom.replaceChildren();
-  tick();
+  return h("article", { class: "card" }, paused, header, bar, info, hints, progress);
 }
 
 function infoItem(label, value) {
@@ -405,45 +408,79 @@ function renderHint(key, data, showAnswer) {
   return box();
 }
 
-function renderRoundResult() {
+// Between rounds the answer takes the hint card's place, so it's the first thing on screen.
+function renderReveal() {
   const r = state.round;
   const a = r.answer;
   const got = state.players.filter((p) => p.correct).sort((x, y) => y.points - x.points);
   const outNow = state.players.filter((p) => state.lastEliminated.includes(p.id));
-  const parts = [
-    h("div", { class: "answer-banner" }, r.endedBy === "skip" ? "Skipped" : got.length ? `${got.length} got it` : "Nobody got it"),
-    h("div", { class: "answer-body" },
-      a.cover ? h("img", { class: "answer-cover", src: a.cover, alt: "" }) : null,
-      h("div", {},
-        h("div", { class: "answer-title" }, a.title || a.romaji),
+  const mine = me();
+  const iGotIt = got.some((p) => p.id === myId());
+  return h("article", { class: `card reveal ${iGotIt ? "right" : "wrong"}` },
+    roundLine(),
+    h("div", { class: "reveal-banner" }, r.endedBy === "skip" ? "Skipped!" : got.length ? (iGotIt ? `You got it! +${fmt(mine.points)}` : `${got.length} got it`) : "Nobody got it"),
+    h("div", { class: "reveal-body" },
+      a.cover ? h("img", { class: "reveal-cover", src: a.cover, alt: "" }) : null,
+      h("div", { class: "reveal-info" },
+        h("div", { class: "reveal-title" }, a.title || a.romaji),
         a.romaji && a.romaji !== a.title ? h("div", { class: "muted" }, a.romaji) : null,
         a.url ? h("a", { href: a.url, target: "_blank", rel: "noopener", class: "small" }, "View on AniList") : null,
-        got.length ? h("ul", { class: "plain got-list" }, got.map((p) => h("li", {}, `${p.name} `, h("b", {}, `+${fmt(p.points)}`)))) : null)),
-  ];
-  if (outNow.length) parts.push(h("p", { class: "elim-note" }, `Eliminated: ${outNow.map((p) => `${p.name} (#${p.place})`).join(", ")}`));
-  if (state.phase === "break") parts.push(h("p", { class: "muted", id: "next-in" }));
-  if (state.phase === "over") parts.push(renderFinal());
-  return h("section", { class: `answer ${got.some((p) => p.id === myId()) ? "right" : "wrong"}` }, parts);
+        got.length ? h("ul", { class: "plain got-list" }, got.map((p) => h("li", {}, h("span", {}, p.name), h("b", {}, `+${fmt(p.points)}`)))) : null)),
+    outNow.length ? h("p", { class: "elim-note" }, `Eliminated: ${outNow.map((p) => `${p.name} (#${p.place})`).join(", ")}`) : null,
+    h("p", { class: "muted", id: "next-in" }));
 }
 
 function renderFinal() {
-  const ranked = state.players.filter((p) => p.role === "player").sort((a, b) => (a.place || 99) - (b.place || 99) || b.total - a.total);
-  return h("div", { class: "final" },
-    h("h3", { class: "section-label" }, "Final standings"),
-    h("ol", { class: "final-list" }, ranked.map((p) => h("li", { class: p.place === 1 ? "winner" : "" },
-      h("span", {}, `#${p.place ?? "?"} ${p.name}`), h("span", { class: "muted" }, `${fmt(p.total)} points`)))),
-    isHost() ? h("button", { class: "btn primary", onclick: () => send({ t: "lobby" }) }, "Back to the lobby") : h("p", { class: "muted" }, "The host can start another game."));
+  const r = state.round;
+  const ranked = state.players.filter((p) => p.role === "player")
+    .sort((a, b) => (a.place || 99) - (b.place || 99) || b.total - a.total);
+  const secs = (ms) => (ms === null || ms === undefined ? "–" : `${(ms / 1000).toFixed(1)}s`);
+  const podium = ranked.slice(0, 3);
+  const medal = ["🥇", "🥈", "🥉"];
+  return h("article", { class: "card final" },
+    h("div", { class: "muted small" }, `Game over after ${r.number} round${r.number === 1 ? "" : "s"}`),
+    h("h2", { class: "card-title" }, ranked[0] ? `${ranked[0].name} wins!` : "Game over"),
+    h("div", { class: "podium" }, podium.map((p, k) => h("div", { class: `podium-spot spot-${k + 1}` },
+      h("div", { class: "podium-medal" }, medal[Math.min(2, (p.place || k + 1) - 1)]),
+      h("div", { class: "podium-name" }, p.name),
+      h("div", { class: "podium-points" }, `${fmt(p.total)} points`)))),
+    h("table", { class: "board" },
+      h("thead", {}, h("tr", {}, h("th", {}, "Place"), h("th", {}, "Player"), h("th", {}, "Points"), h("th", {}, "Guessed"), h("th", {}, "Fastest"), h("th", {}, "Out in"))),
+      h("tbody", {}, ranked.map((p) => h("tr", { class: p.id === myId() ? "me" : "" },
+        h("td", {}, `#${p.place ?? "?"}`),
+        h("td", {}, p.name),
+        h("td", {}, fmt(p.total)),
+        h("td", {}, String(p.correctCount)),
+        h("td", {}, secs(p.fastest)),
+        h("td", {}, p.outRound ? `Round ${p.outRound}` : p.place === 1 ? "Winner" : "–"))))),
+    h("p", { class: "muted small" }, `Last title: ${r.answer.title || r.answer.romaji}`),
+    h("div", { class: "row spread" },
+      h("span", { class: "muted", id: "lobby-in" }),
+      isHost() ? h("button", { class: "btn primary", onclick: () => send({ t: "lobby" }) }, "Back to the lobby") : null));
 }
 
-function renderSkip() {
+function renderSkipBox() {
+  const box = $("#skip-box");
   const mine = me();
-  const guessing = state.players.filter((p) => p.role === "player" && p.alive && p.connected && !p.correct
-    && !(state.settings.guessLimit && p.guesses >= state.settings.guessLimit));
-  const votes = guessing.filter((p) => p.skip).length;
-  const canVote = mine && guessing.some((p) => p.id === mine.id);
-  return h("div", { class: "row spread skip-row" },
-    h("span", { class: "muted small" }, guessing.length ? `Skip votes: ${votes} of ${guessing.length}` : ""),
-    canVote ? h("button", { class: `btn ${mine.skip ? "primary" : ""}`, onclick: () => send({ t: "skip" }) }, mine.skip ? "Voted to skip (undo)" : "Vote to skip") : null);
+  const living = state.players.filter((p) => p.role === "player" && p.alive && p.connected);
+  if (state.phase === "round") {
+    const guessing = living.filter((p) => !p.correct && !(state.settings.guessLimit && p.guesses >= state.settings.guessLimit));
+    const votes = guessing.filter((p) => p.skip).length;
+    const canVote = mine && guessing.some((p) => p.id === mine.id);
+    box.replaceChildren(canVote
+      ? h("button", { class: `btn skip-btn ${mine.skip ? "voted" : ""}`, onclick: () => send({ t: "skip" }) },
+        mine.skip ? `Voted to skip (${votes} of ${guessing.length}) · tap to undo` : `Vote to skip this round (${votes} of ${guessing.length})`)
+      : guessing.length ? h("p", { class: "muted small skip-count" }, `Skip votes: ${votes} of ${guessing.length}`) : "");
+  } else if (state.phase === "break") {
+    const ready = living.filter((p) => p.ready).length;
+    const canVote = mine && living.some((p) => p.id === mine.id);
+    box.replaceChildren(canVote
+      ? h("button", { class: `btn skip-btn ${mine.ready ? "voted" : ""}`, onclick: () => send({ t: "skip" }) },
+        mine.ready ? `Ready (${ready} of ${living.length}) · tap to undo` : `Ready for the next round (${ready} of ${living.length})`)
+      : h("p", { class: "muted small skip-count" }, `Ready: ${ready} of ${living.length}`));
+  } else {
+    box.replaceChildren();
+  }
 }
 
 // ---------------------------------------------------------------- guessing --
@@ -544,6 +581,8 @@ function tick() {
   }
   const next = $("#next-in");
   if (next && r.nextAt) next.textContent = `Next round in ${Math.max(0, Math.ceil((r.nextAt - now) / 1000))}...`;
+  const lobby = $("#lobby-in");
+  if (lobby && r.lobbyAt) lobby.textContent = `Back to the lobby in ${Math.max(0, Math.ceil((r.lobbyAt - now) / 1000))}...`;
 }
 setInterval(tick, 200);
 
