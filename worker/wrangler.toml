@@ -5,6 +5,8 @@ compatibility_date = "2025-06-01"
 [vars]
 # Comma-separated list of origins allowed to call the API, e.g. "https://simplynarwall.github.io"
   ALLOWED_ORIGIN = "https://simplynarwall.github.io,http://localhost:8000"
+# Time zone for the one-suggestion-per-day limit; keep it the same as timezone in docs/js/config.js
+  DAY_TIMEZONE = "America/Chicago"
 
 [[d1_databases]]
 binding = "DB"

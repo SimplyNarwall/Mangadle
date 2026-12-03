@@ -66,6 +66,15 @@ python3 scripts/sync_suggestions.py --data data
 
 Run this before `build_day.py`. Suggested titles fill a day's slots first; random picks cover whatever tiers are missing. Each title is queued once (no repeats), the date it was sent is kept as `suggested_at`, and a suggestion only plays on days at least a week after it was sent (`MIN_SUGGESTION_AGE_DAYS` in `build_day.py`), so new suggestions don't all land at once.
 
+Suggestion rules: each player can send one suggestion per day (Chicago time), with a looser cap of 5 per network so friends on the same wifi don't block each other. Only `anilist.co/manga/<number>` links are accepted. The worker rejects adult titles, light novels and titles that don't exist, and refuses anything already suggested. `sync_suggestions.py` checks every new suggestion against AniList again, drops repeats and titles already played or in a built day, and cleans the existing queue the same way. It prints counts only, never titles, so syncing doesn't spoil upcoming days.
+
+If your database was created before December 2026, run the migration once before deploying the new worker (from `worker/`):
+
+```
+npx wrangler d1 execute mangadle --remote --file=migrations-2026-12-03-suggestion-limits.sql
+npx wrangler deploy
+```
+
 ## Re-processing the snapshot
 
 After changing tiers or the filtering rules in `scripts/anilist_snapshot.py`, re-process the raw data you already have (no new download) and check the days you've already built:

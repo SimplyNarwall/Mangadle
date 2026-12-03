@@ -536,31 +536,66 @@ function countdownText() {
 }
 
 // -------------------------------------------------------------- suggestions --
+// Only a real AniList manga link: anilist.co/manga/<number>, optionally followed by the title slug.
+const ANILIST_LINK = /^(?:https?:\/\/)?(?:www\.)?anilist\.co\/manga\/(\d+)(?:[\/?#]\S*)?$/i;
+const SUGGESTED_ON = "mangadle:suggested-on";
+
 function setupSuggestions() {
   const form = $("#suggest-form");
   const status = $("#suggest-status");
+  const input = $("#suggest-input");
+  const button = form.querySelector("button");
+  const today = todayIn(CONFIG.timezone);
+  const doneForToday = () => {
+    input.disabled = true;
+    button.disabled = true;
+    input.placeholder = "One suggestion a day. Come back tomorrow!";
+  };
+  if (localStorage.getItem(SUGGESTED_ON) === today) doneForToday();
+
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const raw = $("#suggest-input").value.trim();
-    const m = raw.match(/anilist\.co\/manga\/(\d+)/) || raw.match(/^(\d+)$/);
-    if (!m) { status.textContent = "Paste an AniList manga link (anilist.co/manga/...) or its number."; return; }
+    if (localStorage.getItem(SUGGESTED_ON) === today) { doneForToday(); return; }
+    const m = input.value.trim().match(ANILIST_LINK);
+    if (!m) { status.textContent = "That isn't an AniList manga link. It should look like anilist.co/manga/30013."; return; }
     if (!WORKER_URL) { status.textContent = "Suggestions aren't set up yet."; return; }
     const id = Number(m[1]);
     status.textContent = "Checking AniList...";
+    button.disabled = true;
     try {
       const q = `query($id:Int){Media(id:$id,type:MANGA){id isAdult format title{english romaji}}}`;
       const res = await fetch("https://graphql.anilist.co", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify({ query: q, variables: { id } }) });
       const media = (await res.json()).data?.Media;
       if (!media) { status.textContent = "Couldn't find that manga on AniList."; return; }
       if (media.isAdult) { status.textContent = "Adult titles aren't included in mangadle."; return; }
-      if (media.format === "NOVEL") { status.textContent = "Light novels aren't included, only manga, manhwa, and manhua."; return; }
+      if (!["MANGA", "ONE_SHOT"].includes(media.format)) { status.textContent = "Only manga, manhwa, and manhua are included, not light novels."; return; }
       const name = media.title.english || media.title.romaji;
-      const sres = await fetch(`${WORKER_URL}/suggest`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ anilistId: id }) });
+      const sres = await fetch(`${WORKER_URL}/suggest`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ anilistId: id, playerId: playerId() }) });
       const out = await sres.json();
-      status.textContent = out.queued ? `Thanks! “${name}” is in the queue. Suggestions show up a week or more after they're sent.` : `“${name}” is already in the queue.`;
-      $("#suggest-input").value = "";
+      if (out.queued) {
+        localStorage.setItem(SUGGESTED_ON, today);
+        status.textContent = `Thanks! “${name}” is in the queue. Suggestions show up a week or more after they're sent.`;
+        input.value = "";
+        doneForToday();
+      } else if (out.reason === "already suggested") {
+        status.textContent = `“${name}” has already been suggested. Try a different one!`;
+      } else if (out.reason === "daily limit") {
+        localStorage.setItem(SUGGESTED_ON, today);
+        status.textContent = "You've already suggested a title today. Come back tomorrow!";
+        doneForToday();
+      } else if (out.reason === "adult") {
+        status.textContent = "Adult titles aren't included in mangadle.";
+      } else if (out.reason === "format") {
+        status.textContent = "Only manga, manhwa, and manhua are included, not light novels.";
+      } else if (out.reason === "not found") {
+        status.textContent = "Couldn't find that manga on AniList.";
+      } else {
+        status.textContent = "Something went wrong. Try again later.";
+      }
     } catch {
       status.textContent = "Something went wrong. Try again later.";
+    } finally {
+      if (localStorage.getItem(SUGGESTED_ON) !== today) button.disabled = false;
     }
   });
 }

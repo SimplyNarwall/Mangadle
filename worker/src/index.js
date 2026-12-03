@@ -2,7 +2,7 @@
 //
 //   POST /result            { date, playerId, scores: [int], correct: [bool] }   one result per player per day (resubmits replace)
 //   GET  /stats?date=...    per-title % correct and average points, plus a histogram of day totals
-//   POST /suggest           { anilistId, note? }                                 queue a title suggestion
+//   POST /suggest           { anilistId, playerId }                              queue a title suggestion (one per player per day)
 //   GET  /suggestions       (Authorization: Bearer ADMIN_TOKEN) unused suggestions, oldest first
 //   POST /suggestions/used  (Authorization: Bearer ADMIN_TOKEN) { ids: [int] }   mark suggestions as used
 //   POST /results/reset     (Authorization: Bearer ADMIN_TOKEN) { date }         clear a day's stats (after a rebuild)
@@ -142,21 +142,78 @@ async function getStats(url, env) {
   });
 }
 
+const SUGGESTIONS_PER_PLAYER_PER_DAY = 1;
+const SUGGESTIONS_PER_NETWORK_PER_DAY = 5;   // looser, so friends on the same wifi don't block each other
+const ALLOWED_FORMATS = ["MANGA", "ONE_SHOT"];
+
 async function postSuggest(request, env) {
   const body = await readJson(request);
   const id = Number(body.anilistId);
   if (!Number.isInteger(id) || id < 1 || id > 10_000_000) throw bad("anilistId must be a positive integer");
-  const note = String(body.note || "").slice(0, 200);
+  const playerId = String(body.playerId || "").slice(0, 64);
+  if (!playerId) throw bad("playerId is required");
+  const day = dayIn(env.DAY_TIMEZONE || "America/Chicago");
+  const network = await hashNetwork(request, env, day);
 
-  const existing = await env.DB.prepare(
-    "SELECT id FROM suggestions WHERE anilist_id = ? AND used = 0"
-  ).bind(id).first();
+  // Already suggested, whether or not it has been pulled since: no repeats, and it doesn't use up today's suggestion.
+  const existing = await env.DB.prepare("SELECT id FROM suggestions WHERE anilist_id = ?").bind(id).first();
   if (existing) return json({ ok: true, queued: false, reason: "already suggested" });
 
+  const mine = await env.DB.prepare(
+    "SELECT COUNT(*) AS n FROM suggestions WHERE day = ? AND player_id = ?"
+  ).bind(day, playerId).first();
+  const net = await env.DB.prepare(
+    "SELECT COUNT(*) AS n FROM suggestions WHERE day = ? AND network = ?"
+  ).bind(day, network).first();
+  if ((mine?.n || 0) >= SUGGESTIONS_PER_PLAYER_PER_DAY || (net?.n || 0) >= SUGGESTIONS_PER_NETWORK_PER_DAY) {
+    return json({ ok: false, queued: false, reason: "daily limit" }, 429);
+  }
+
+  const check = await checkAniList(id);
+  if (check.reason) return json({ ok: false, queued: false, reason: check.reason }, 400);
+
   await env.DB.prepare(
-    "INSERT INTO suggestions (anilist_id, note, created_at, used) VALUES (?, ?, ?, 0)"
-  ).bind(id, note, new Date().toISOString()).run();
-  return json({ ok: true, queued: true });
+    "INSERT INTO suggestions (anilist_id, note, created_at, used, player_id, network, day) VALUES (?, '', ?, 0, ?, ?, ?)"
+  ).bind(id, new Date().toISOString(), playerId, network, day).run();
+  return json({ ok: true, queued: true, name: check.name || null });
+}
+
+// Is this a real, non-adult manga/manhwa/manhua on AniList? If AniList can't be reached,
+// let it through: sync_suggestions.py checks again before anything is built.
+async function checkAniList(id) {
+  const query = "query($id:Int){Media(id:$id,type:MANGA){id isAdult format title{english romaji}}}";
+  let res;
+  try {
+    res = await fetch("https://graphql.anilist.co", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json", "User-Agent": "mangadle-api/1.0" },
+      body: JSON.stringify({ query, variables: { id } }),
+    });
+  } catch {
+    return {};
+  }
+  let out;
+  try { out = await res.json(); } catch { return {}; }
+  const media = out && out.data && out.data.Media;
+  if (!media) {
+    const notFound = (out && out.errors || []).some((e) => e.status === 404 || /not found/i.test(e.message || ""));
+    return notFound ? { reason: "not found" } : {};
+  }
+  if (media.isAdult) return { reason: "adult" };
+  if (!ALLOWED_FORMATS.includes(media.format)) return { reason: "format" };
+  return { name: media.title.english || media.title.romaji };
+}
+
+function dayIn(timeZone) {
+  return new Intl.DateTimeFormat("en-CA", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+}
+
+// One-way hash of the caller's IP, salted per day, so raw addresses are never stored.
+async function hashNetwork(request, env, day) {
+  const ip = request.headers.get("CF-Connecting-IP") || "unknown";
+  const data = new TextEncoder().encode(`${day}|${ip}|${env.ADMIN_TOKEN || ""}`);
+  const digest = await crypto.subtle.digest("SHA-256", data);
+  return [...new Uint8Array(digest)].slice(0, 12).map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
 async function getSuggestions(request, env) {
