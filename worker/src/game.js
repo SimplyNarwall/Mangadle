@@ -186,7 +186,7 @@ export class RoomGame {
     if (seated.length < 2) return this.io.send(this.connOf(p.id), { t: "error", error: "need at least 2 players" });
     for (const [id, q] of this.players) {
       if (!q.connected) { this.players.delete(id); continue; }
-      Object.assign(q, { role: "player", alive: true, lives: this.settings.lives, stage: 0, total: 0, place: null, r: null, correctCount: 0, fastest: null, outRound: null });
+      Object.assign(q, { role: "player", alive: true, lives: this.settings.lives, stage: 0, total: 0, place: null, r: null, correctCount: 0, outRound: null });
     }
     this.roundNumber = 0;
     this.roundsSinceElimination = 0;
@@ -208,7 +208,7 @@ export class RoomGame {
     this.round = null;
     for (const [id, q] of this.players) {
       if (!q.connected) { this.players.delete(id); continue; }
-      Object.assign(q, { role: "player", alive: true, lives: this.settings.lives, stage: 0, total: 0, place: null, r: null, correctCount: 0, fastest: null, outRound: null });
+      Object.assign(q, { role: "player", alive: true, lives: this.settings.lives, stage: 0, total: 0, place: null, r: null, correctCount: 0, outRound: null });
     }
     if (!this.players.size) this.closeSoon();
     this.broadcast();
@@ -310,8 +310,6 @@ export class RoomGame {
         r.correct = true;
         r.points = this.pointsNow();
         p.correctCount = (p.correctCount || 0) + 1;
-        const took = now - this.round.startedAt;
-        if (p.fastest === null || p.fastest === undefined || took < p.fastest) p.fastest = took;
         p.stage += r.points;
         p.total += r.points;
         this.system(`${p.name} guessed correctly! (+${r.points})`, "correct");
@@ -489,7 +487,7 @@ export class RoomGame {
     const players = [...this.players.values()].sort((a, b) => a.order - b.order).map((p) => ({
       id: p.id, name: p.name, connected: p.connected, role: p.role, alive: p.alive, lives: p.lives,
       stage: p.stage, total: p.total, place: p.place,
-      correctCount: p.correctCount || 0, fastest: p.fastest ?? null, outRound: p.outRound ?? null,
+      correctCount: p.correctCount || 0, outRound: p.outRound ?? null,
       correct: !!p.r?.correct, fun: !!p.r?.fun, points: p.r?.points || 0, wrong: p.r?.wrong || [],
       guesses: p.r?.guesses || 0, lockedUntil: p.r?.lockedUntil || 0, skip: !!p.r?.skip, ready: !!p.ready,
     }));

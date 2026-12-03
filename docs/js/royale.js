@@ -434,7 +434,6 @@ function renderFinal() {
   const r = state.round;
   const ranked = state.players.filter((p) => p.role === "player")
     .sort((a, b) => (a.place || 99) - (b.place || 99) || b.total - a.total);
-  const secs = (ms) => (ms === null || ms === undefined ? "–" : `${(ms / 1000).toFixed(1)}s`);
   const podium = ranked.slice(0, 3);
   const medal = ["🥇", "🥈", "🥉"];
   return h("article", { class: "card final" },
@@ -443,15 +442,14 @@ function renderFinal() {
     h("div", { class: "podium" }, podium.map((p, k) => h("div", { class: `podium-spot spot-${k + 1}` },
       h("div", { class: "podium-medal" }, medal[Math.min(2, (p.place || k + 1) - 1)]),
       h("div", { class: "podium-name" }, p.name),
-      h("div", { class: "podium-points" }, `${fmt(p.total)} points`)))),
+      h("div", { class: "podium-points" }, `${fmt(p.total)} total points`)))),
     h("table", { class: "board" },
-      h("thead", {}, h("tr", {}, h("th", {}, "Place"), h("th", {}, "Player"), h("th", {}, "Points"), h("th", {}, "Guessed"), h("th", {}, "Fastest"), h("th", {}, "Out in"))),
+      h("thead", {}, h("tr", {}, h("th", {}, "Place"), h("th", {}, "Player"), h("th", {}, "Total points"), h("th", {}, "Guessed"), h("th", {}, "Out in"))),
       h("tbody", {}, ranked.map((p) => h("tr", { class: p.id === myId() ? "me" : "" },
         h("td", {}, `#${p.place ?? "?"}`),
         h("td", {}, p.name),
         h("td", {}, fmt(p.total)),
         h("td", {}, String(p.correctCount)),
-        h("td", {}, secs(p.fastest)),
         h("td", {}, p.outRound ? `Round ${p.outRound}` : p.place === 1 ? "Winner" : "–"))))),
     h("p", { class: "muted small" }, `Last title: ${r.answer.title || r.answer.romaji}`),
     h("div", { class: "row spread" },

@@ -117,6 +117,6 @@ ul.plain { list-style: none; padding: 0; margin: 0; }
   .reveal-body { flex-direction: column; }
   .reveal-cover { width: 160px; max-width: 60%; }
   .reveal-title { font-size: 1.4rem; }
-  .board th:nth-child(5), .board td:nth-child(5), .board th:nth-child(6), .board td:nth-child(6) { display: none; }
+  .board th:nth-child(5), .board td:nth-child(5) { display: none; }
   .settings-grid { grid-template-columns: 1fr 1fr; }
 }
