@@ -528,7 +528,10 @@ def bank_from_days(data_dir, dates):
             day = json.load(fh)
         if day.get("_fake"):
             continue
-        built_on = dt.date.fromtimestamp(os.path.getmtime(path)).isoformat()
+        # When the day's AniList data was fetched. Days built before this was recorded count as
+        # oldest, so they only fill in missing titles. (File dates aren't used: rewriting a day,
+        # e.g. with dev.py choices or shuffle, changes them without fetching anything new.)
+        built_on = day.get("built_at") or "0000-00-00"
         for k, n in bank.add_day(data_dir, day, built_on, only_if_newer=True).items():
             total[k] += n
     print(f"from {len(files)} day(s): {total['added']} added, {total['updated']} updated, "

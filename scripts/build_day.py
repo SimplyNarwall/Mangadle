@@ -587,7 +587,7 @@ def build_day(date, data_dir, force=False, fetch=anilist, mangadex=mangadex_alia
     number = puzzle_number(date)
     rebuilds = old_day.get("rebuilds", 0) if old_day else (reroll if previous else 0)
     day = {"date": date.isoformat(), "number": number, "reviewed": False, "rebuilds": rebuilds,
-           "start_points": 1000, "titles": titles}
+           "start_points": 1000, "built_at": dt.date.today().isoformat(), "titles": titles}
 
     day["choices"] = day_choices(day, snapshot)
     save_json(out_path, day)
@@ -600,7 +600,7 @@ def build_day(date, data_dir, force=False, fetch=anilist, mangadex=mangadex_alia
 
     # Battle royale: the day's titles go into the bank too, replacing older copies (fresh AniList data).
     import bank
-    counts = bank.add_day(data_dir, day, dt.date.today().isoformat())
+    counts = bank.add_day(data_dir, day, day["built_at"])
     print(f"{date}: bank {counts['added']} added, {counts['updated']} updated (send with: dev.py bank --upload)")
 
     flagged = sum(1 for t in titles if t["review_notes"])
