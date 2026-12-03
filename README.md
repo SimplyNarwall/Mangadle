@@ -105,7 +105,7 @@ python3 scripts/dev.py bank --upload                # send new and changed title
 
 - The numbers after `--normal`, `--hard` and `--all` mean "add this many more", not a total. Leaving out `--normal` adds every normal title still missing.
 - Titles are saved in `data/bank/` (gitignored, since the hints give the answers away). A build can be stopped with Ctrl+C and resumed by running the same command; if you stop partway, check `--status` and lower the numbers first, since they count from the start of each run.
-- Every day `build_day.py` builds (or `dev.py rebuild` rebuilds) also copies its titles into the bank, replacing older copies, so titles that appear in daily puzzles keep fresh AniList data for free. `--from-days` does the same for days built before this existed.
+- Every day `build_day.py` builds (or `dev.py rebuild` rebuilds) also copies its titles into the bank, replacing older copies, so titles that appear in daily puzzles keep fresh AniList data for free. `--from-days` (optional) fills in titles from days built before this existed; it never replaces a bank entry built more recently than the day.
 - `--upload` sends only titles that are new or have changed since they were last sent.
 - Banked titles are a snapshot of AniList from when they were built. That's fine: an outdated "ongoing" or summary barely matters, and guesses are checked by AniList ID, so they always work.
 

@@ -55,8 +55,9 @@ def for_bank(title, pool, built_on):
     return t
 
 
-def save(data_dir, entry):
-    """Write one entry. Returns "added", "updated" or "same"."""
+def save(data_dir, entry, only_if_newer=False):
+    """Write one entry. Returns "added", "updated", "same" or "older" (with only_if_newer,
+    an existing entry built more recently than this one is kept)."""
     titles_dir = paths(data_dir)["titles"]
     os.makedirs(titles_dir, exist_ok=True)
     path = os.path.join(titles_dir, f"{entry['anilist_id']}.json")
@@ -66,6 +67,8 @@ def save(data_dir, entry):
             old = json.load(f)
         if strip_date(old) == strip_date(entry):
             return "same"
+        if only_if_newer and str(old.get("banked_at") or "") > str(entry.get("banked_at") or ""):
+            return "older"
     tmp = path + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(entry, f, ensure_ascii=False)
@@ -77,12 +80,13 @@ def strip_date(entry):
     return {k: v for k, v in entry.items() if k != "banked_at"}
 
 
-def add_day(data_dir, day, built_on):
-    """Copy a built day's titles into the bank, replacing older copies. Returns counts."""
-    counts = {"added": 0, "updated": 0, "same": 0}
+def add_day(data_dir, day, built_on, only_if_newer=False):
+    """Copy a built day's titles into the bank. A freshly built day replaces older copies;
+    with only_if_newer (old days), a bank entry built more recently than the day is kept."""
+    counts = {"added": 0, "updated": 0, "same": 0, "older": 0}
     for t in day.get("titles", []):
         pool = POOL_BY_TIER.get(t.get("tier"), "normal")
-        counts[save(data_dir, for_bank(t, pool, built_on))] += 1
+        counts[save(data_dir, for_bank(t, pool, built_on), only_if_newer)] += 1
     return counts
 
 

@@ -521,7 +521,7 @@ def bank_from_days(data_dir, dates):
     files = sorted(f for f in os.listdir(DAYS) if re.match(r"\d{4}-\d{2}-\d{2}\.json$", f))
     if dates:
         files = [f for f in files if f[:10] in dates]
-    total = {"added": 0, "updated": 0, "same": 0}
+    total = {"added": 0, "updated": 0, "same": 0, "older": 0}
     for f in files:
         path = os.path.join(DAYS, f)
         with open(path, encoding="utf-8") as fh:
@@ -529,9 +529,10 @@ def bank_from_days(data_dir, dates):
         if day.get("_fake"):
             continue
         built_on = dt.date.fromtimestamp(os.path.getmtime(path)).isoformat()
-        for k, n in bank.add_day(data_dir, day, built_on).items():
+        for k, n in bank.add_day(data_dir, day, built_on, only_if_newer=True).items():
             total[k] += n
-    print(f"from {len(files)} day(s): {total['added']} added, {total['updated']} updated, {total['same']} already up to date")
+    print(f"from {len(files)} day(s): {total['added']} added, {total['updated']} updated, "
+          f"{total['same']} already up to date, {total['older']} kept (the bank's copy is newer)")
     print("send them to the worker with: python3 scripts/dev.py bank --upload")
 
 
