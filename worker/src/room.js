@@ -58,7 +58,7 @@ export class Room {
         try { fn(); } catch (err) { console.error("timer failed", err); }
       }, ms),
       clearTimer: (handle) => clearTimeout(handle),
-      loadTitle: (pool, exclude) => loadTitle(this.env, pool, exclude),
+      loadTitle: (pool, exclude, origins) => loadTitle(this.env, pool, exclude, origins),
       onClose: () => {
         const open = [...this.sockets.values()];
         this.sockets.clear();
@@ -69,12 +69,25 @@ export class Room {
   }
 }
 
-// One random banked title from a pool, skipping titles this room has already played.
-// (D1 allows 100 parameters per query, so only the most recent 90 are excluded.)
-async function loadTitle(env, pool, exclude) {
+// One random banked title from a pool, of an allowed type, skipping titles this room has already
+// played. "easy" is the normal pool's EASY_RANK most popular titles. (D1 allows 100 parameters
+// per query, so only the most recent 90 played titles are excluded.)
+const EASY_RANK = 300;
+const ALL_ORIGINS = ["manga", "manhwa", "manhua"];
+
+async function loadTitle(env, pool, exclude, origins = ALL_ORIGINS) {
+  const where = [];
+  const args = [];
+  if (pool === "easy") { where.push("pool = 'normal' AND rank IS NOT NULL AND rank <= ?"); args.push(EASY_RANK); }
+  else { where.push("pool = ?"); args.push(pool); }
+  const allowed = origins.filter((o) => ALL_ORIGINS.includes(o));
+  if (allowed.length && allowed.length < ALL_ORIGINS.length) {
+    where.push(`origin IN (${allowed.map(() => "?").join(",")})`);
+    args.push(...allowed);
+  }
   const ids = exclude.slice(-90);
-  const notIn = ids.length ? ` AND anilist_id NOT IN (${ids.map(() => "?").join(",")})` : "";
-  const row = await env.DB.prepare(`SELECT data FROM bank WHERE pool = ?${notIn} ORDER BY RANDOM() LIMIT 1`)
-    .bind(pool, ...ids).first();
+  if (ids.length) { where.push(`anilist_id NOT IN (${ids.map(() => "?").join(",")})`); args.push(...ids); }
+  const row = await env.DB.prepare(`SELECT data FROM bank WHERE ${where.join(" AND ")} ORDER BY RANDOM() LIMIT 1`)
+    .bind(...args).first();
   return row ? JSON.parse(row.data) : null;
 }

@@ -13,7 +13,8 @@ const HINTS = {
   tags: { label: "Tags", emoji: "🏷️" },
   creators: { label: "Author & artist", emoji: "✏️" },
 };
-const POOL_LABEL = { normal: "Normal", hard: "Hard", all: "Anything" };
+const POOL_LABEL = { easy: "Easy", normal: "Normal", hard: "Hard", all: "Anything" };
+const TYPES = [["manga", "Manga"], ["manhwa", "Manhwa"], ["manhua", "Manhua"]];
 const ORIGIN_LABEL = { manga: "Manga (Japan)", manhwa: "Manhwa (Korea)", manhua: "Manhua (China)" };
 
 const $ = (sel) => document.querySelector(sel);
@@ -286,7 +287,13 @@ function renderLobby() {
           try { await navigator.clipboard.writeText(link); toast("Invite link copied"); } catch { prompt("Copy this link:", link); }
         } }, "Copy invite link")),
       h("h3", { class: "section-label" }, host ? "Settings" : "Settings (the host picks these)"),
+      h("div", { class: "type-row", id: "types" },
+        h("span", { class: "muted small" }, "Types:"),
+        TYPES.map(([k, label]) => h("label", { class: "type-check" },
+          h("input", { type: "checkbox", "data-origin": k, checked: state.settings.origins[k], disabled: !host,
+            onchange: () => isHost() && sendSettings() }), ` ${label}`))),
       h("div", { class: "settings-grid", id: "settings" },
+        field("odds.easy", "Easy pool odds (%): top 300", state.settings.odds.easy ?? 0, { min: 0, max: 100 }),
         field("odds.normal", "Normal pool odds (%)", state.settings.odds.normal, { min: 0, max: 100 }),
         field("odds.hard", "Hard pool odds (%)", state.settings.odds.hard, { min: 0, max: 100 }),
         field("odds.all", "Anything pool odds (%)", state.settings.odds.all, { min: 0, max: 100 }),
@@ -300,8 +307,12 @@ function renderLobby() {
   for (const input of document.querySelectorAll("#settings input")) {
     if (document.activeElement === input) continue;
     const [a, b] = input.dataset.key.split(".");
-    input.value = b ? state.settings[a][b] : state.settings[a];
+    input.value = (b ? state.settings[a][b] : state.settings[a]) ?? 0;
     input.disabled = !isHost();
+  }
+  for (const box of document.querySelectorAll("#types input")) {
+    box.checked = !!state.settings.origins[box.dataset.origin];
+    box.disabled = !isHost();
   }
   const seated = state.players.filter((p) => p.role === "player" && p.connected).length;
   $("#length-estimate").textContent = lengthEstimate(Math.max(seated, 2));
@@ -312,7 +323,9 @@ function renderLobby() {
 }
 
 function sendSettings() {
-  const s = { odds: {} };
+  const s = { odds: {}, origins: {} };
+  for (const box of document.querySelectorAll("#types input")) s.origins[box.dataset.origin] = box.checked;
+  if (!Object.values(s.origins).some(Boolean)) { toast("Keep at least one type"); render(); return; }
   for (const input of document.querySelectorAll("#settings input")) {
     const [a, b] = input.dataset.key.split(".");
     if (b) s[a][b] = Number(input.value); else s[a] = Number(input.value);
@@ -497,7 +510,10 @@ function renderGuessBox() {
   if (roundKey !== key) {
     roundKey = key;
     if (indexRound !== key) {
-      index = buildIndex(titleList, { titles: [], choices: r.choice ? [r.choice] : [] });
+      // Only the allowed types can come up, so only they are in the list.
+      const allowed = state.settings.origins;
+      const list = titleList.filter((e) => !e.o || allowed[e.o]);
+      index = buildIndex(list, { titles: [], choices: r.choice ? [r.choice] : [] });
       indexRound = key;
     }
     box.replaceChildren(makePicker());

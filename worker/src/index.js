@@ -286,9 +286,11 @@ async function uploadBank(request, env) {
   for (const t of titles) {
     const id = Number(t && t.anilist_id);
     if (!Number.isInteger(id) || !BANK_POOLS.includes(t.pool)) throw bad("each title needs anilist_id and pool");
+    const rank = Number.isInteger(t.rank) ? t.rank : null;              // popularity rank, for the easy pool
+    const origin = ["manga", "manhwa", "manhua"].includes(t.revealed && t.revealed.origin) ? t.revealed.origin : null;
     stmts.push(env.DB.prepare(
-      "INSERT OR REPLACE INTO bank (anilist_id, pool, data, banked_at) VALUES (?, ?, ?, ?)"
-    ).bind(id, t.pool, JSON.stringify(t), String(t.banked_at || new Date().toISOString().slice(0, 10))));
+      "INSERT OR REPLACE INTO bank (anilist_id, pool, data, banked_at, rank, origin) VALUES (?, ?, ?, ?, ?, ?)"
+    ).bind(id, t.pool, JSON.stringify(t), String(t.banked_at || new Date().toISOString().slice(0, 10)), rank, origin));
   }
   if (stmts.length) await env.DB.batch(stmts);
   return json({ ok: true, uploaded: stmts.length });
@@ -299,5 +301,7 @@ async function bankStatus(request, env) {
   const { results } = await env.DB.prepare("SELECT pool, COUNT(*) AS n FROM bank GROUP BY pool").all();
   const counts = Object.fromEntries(BANK_POOLS.map((p) => [p, 0]));
   for (const r of results) counts[r.pool] = r.n;
+  const easy = await env.DB.prepare("SELECT COUNT(*) AS n FROM bank WHERE pool = 'normal' AND rank <= 300").first();
+  counts.easy = easy ? easy.n : 0;
   return json({ counts });
 }

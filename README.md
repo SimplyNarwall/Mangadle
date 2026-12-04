@@ -88,11 +88,17 @@ How it fits together:
 - `docs/royale.html` and `docs/js/royale.js` are the page. It only shows what the room sends; answers never reach the browser before a round ends (hard and all-pool rounds send the answer's dropdown entry so it can be guessed).
 - Titles come from a bank in D1, built ahead of time on your computer.
 
+Room settings (the host picks these in the lobby) include odds for four pools and which types can come up:
+- **Easy:** the 300 most popular titles (0% by default; good for casual groups). Each bank entry records its popularity rank, refreshed from your snapshot on every `--upload`.
+- **Normal:** possible titles (10,000+ popularity). **Hard:** 1,000 to 10,000. **Anything:** no popularity floor.
+- **Types:** manga, manhwa and manhua checkboxes. Only ticked types come up, and the dropdown only lists them.
+
 Setting it up (once, in this order):
 
 ```
 cd worker
 npx wrangler d1 execute mangadle --remote --file=migrations-2026-12-03-battle-royale.sql
+npx wrangler d1 execute mangadle --remote --file=migrations-2026-12-04-easy-pool-and-types.sql
 npx wrangler deploy
 cd ..
 python3 scripts/dev.py bank --normal 350 --hard 200 --all 60   # or the full bank below
@@ -114,7 +120,8 @@ python3 scripts/dev.py bank --upload                # send new and changed title
 - The numbers after `--normal`, `--hard` and `--all` mean "add this many more", not a total. Leaving out `--normal` adds every normal title still missing.
 - Titles are saved in `data/bank/` (gitignored, since the hints give the answers away). A build can be stopped with Ctrl+C and resumed by running the same command; if you stop partway, check `--status` and lower the numbers first, since they count from the start of each run.
 - Every day `build_day.py` builds (or `dev.py rebuild` rebuilds) also copies its titles into the bank, replacing older copies, so titles that appear in daily puzzles keep fresh AniList data for free. `--from-days` copies titles from days you've already built: it adds titles the bank doesn't have, and only replaces an entry when the day's data is newer. Days built before December 2026 don't record when they were built, so they only fill in missing titles.
-- `--upload` sends only titles that are new or have changed since they were last sent.
+- `--upload` sends only titles that are new or have changed since they were last sent (including popularity ranks that moved after a snapshot refresh).
+- With a `--normal` limit, the top 300 titles are added first, so even a small sample has a full easy pool. `--status` shows how many of them are banked.
 - Banked titles are a snapshot of AniList from when they were built. That's fine: an outdated "ongoing" or summary barely matters, and guesses are checked by AniList ID, so they always work.
 
 Room state lives in memory, so deploying the worker ends any game in progress. Test with two tabs in one browser: each tab is its own player, and reloading a tab keeps its seat.

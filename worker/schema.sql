@@ -28,6 +28,8 @@ CREATE TABLE IF NOT EXISTS bank (
   anilist_id INTEGER PRIMARY KEY,
   pool TEXT NOT NULL,        -- normal | hard | all
   data TEXT NOT NULL,        -- the full title, hints and answer, as JSON
-  banked_at TEXT NOT NULL
+  banked_at TEXT NOT NULL,
+  rank INTEGER,              -- popularity rank among possible titles (easy pool = top 300)
+  origin TEXT                -- manga | manhwa | manhua
 );
-CREATE INDEX IF NOT EXISTS bank_by_pool ON bank (pool);
+CREATE INDEX IF NOT EXISTS bank_by_pool ON bank (pool, origin);

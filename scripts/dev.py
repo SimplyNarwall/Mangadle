@@ -556,6 +556,7 @@ def cmd_bank(args):
     counts = {p: sum(1 for v in have.values() if v == p) for p in BANK_POOLS}
     if args.status:
         print("bank: " + ", ".join(f"{p} {counts[p]}" for p in BANK_POOLS) + f" (total {len(have)}, {len(skipped)} skipped)")
+        print(f"easy pool (top {bank.EASY_RANK} by popularity): {bank.easy_count(args.data, have)} of {bank.EASY_RANK} banked")
         return
 
     snapshot = build_day.load_json(os.path.join(args.data, "snapshot.json"), None)
@@ -571,6 +572,9 @@ def cmd_bank(args):
         ids = [r["anilist_id"] for r in snapshot if r["accepted_aliases"]
                and snap.tier_for(r.get("popularity") or 0) == tier and r["anilist_id"] not in exclude]
         rng.shuffle(ids)
+        # The most popular titles (battle royale's easy pool) go first, so even a small sample has them.
+        top = bank.ranks(args.data)
+        ids.sort(key=lambda i: (top.get(i) or 10**9) <= bank.EASY_RANK)   # stable; easy ones end up last = popped first
         return ids
 
     # normal with no count = fill it completely; hard and all default to adding nothing.

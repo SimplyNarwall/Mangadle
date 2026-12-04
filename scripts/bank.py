@@ -14,6 +14,28 @@ import urllib.request
 
 POOLS = ("normal", "hard", "all")
 POOL_BY_TIER = {"possible": "normal", "not_possible": "hard", "random": "all"}
+EASY_RANK = 300          # battle royale's easy pool: the normal pool's 300 most popular titles (worker/src/room.js)
+_ranks = {}
+
+
+def ranks(data_dir):
+    """{anilist id: popularity rank} over the snapshot's playable titles, most popular = 1."""
+    if data_dir not in _ranks:
+        path = os.path.join(data_dir, "snapshot.json")
+        table = {}
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                snap = [r for r in json.load(f) if r.get("accepted_aliases")]
+            snap.sort(key=lambda r: -(r.get("popularity") or 0))
+            table = {r["anilist_id"]: n for n, r in enumerate(snap, 1)}
+        _ranks[data_dir] = table
+    return _ranks[data_dir]
+
+
+def stamp(data_dir, entry):
+    """Set the entry's popularity rank from the current snapshot (None if it isn't in it)."""
+    entry["rank"] = ranks(data_dir).get(entry["anilist_id"])
+    return entry
 
 
 def paths(data_dir):
@@ -60,6 +82,7 @@ def save(data_dir, entry, only_if_newer=False):
     an existing entry built more recently than this one is kept)."""
     titles_dir = paths(data_dir)["titles"]
     os.makedirs(titles_dir, exist_ok=True)
+    stamp(data_dir, entry)
     path = os.path.join(titles_dir, f"{entry['anilist_id']}.json")
     old = None
     if os.path.exists(path):
@@ -90,6 +113,30 @@ def add_day(data_dir, day, built_on, only_if_newer=False):
     return counts
 
 
+def restamp(data_dir, have):
+    """Refresh every entry's rank from the snapshot (after a snapshot refresh, ranks shift)."""
+    titles_dir = paths(data_dir)["titles"]
+    changed = 0
+    for i in have:
+        path = os.path.join(titles_dir, f"{i}.json")
+        with open(path, encoding="utf-8") as f:
+            entry = json.load(f)
+        old = entry.get("rank", "missing")
+        stamp(data_dir, entry)
+        if entry["rank"] != old:
+            tmp = path + ".tmp"
+            with open(tmp, "w", encoding="utf-8") as f:
+                json.dump(entry, f, ensure_ascii=False)
+            os.replace(tmp, path)
+            changed += 1
+    return changed
+
+
+def easy_count(data_dir, have):
+    table = ranks(data_dir)
+    return sum(1 for i, pool in have.items() if pool == "normal" and (table.get(i) or EASY_RANK + 1) <= EASY_RANK)
+
+
 def file_hash(path):
     with open(path, "rb") as f:
         return hashlib.sha1(f.read()).hexdigest()
@@ -103,6 +150,9 @@ def upload(data_dir, reupload=False, batch=50):
         raise SystemExit("set MANGADLE_WORKER and MANGADLE_TOKEN first (same as for sync_suggestions.py)")
     p = paths(data_dir)
     have, _ = load(data_dir)
+    restamped = restamp(data_dir, have)
+    if restamped:
+        print(f"updated the popularity rank of {restamped} title(s) from the current snapshot")
     # What each worker has, kept per worker address so a local test worker doesn't mix with the live one.
     record = {}
     if os.path.exists(p["uploaded"]):

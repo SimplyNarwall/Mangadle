@@ -2,13 +2,15 @@
 //
 // The Durable Object in room.js (and the local test server) gives a RoomGame:
 //   send(connId, message)          deliver one message to one connection
-//   loadTitle(pool, excludeIds)    a promise of one banked title from that pool, or null
+//   loadTitle(pool, excludeIds, origins)   a promise of one banked title from that pool whose
+//                                  origin is in origins (manga / manhwa / manhua), or null
 //   now(), setTimer(fn, ms), clearTimer(handle)
 // and calls connect / disconnect / message as players come and go.
 // Players' browsers only ever see public state: the answer is sent when a round ends.
 
 export const DEFAULT_SETTINGS = {
-  odds: { normal: 70, hard: 20, all: 10 },
+  odds: { easy: 0, normal: 70, hard: 20, all: 10 },   // easy = the 300 most popular titles
+  origins: { manga: true, manhwa: true, manhua: true },
   roundSeconds: 45,
   revealSeconds: 5,
   maxPoints: 1000,
@@ -27,6 +29,8 @@ const LIMITS = {
   breakSeconds: [5, 60], maxPlayers: [2, 12],
 };
 
+export const POOLS = ["easy", "normal", "hard", "all"];
+export const ORIGINS = ["manga", "manhwa", "manhua"];
 export const HINT_COSTS = { cover: 150, summary: 100, characters: 75, tags: 50, creators: 50 };
 const HOST_GRACE_MS = 15_000;      // a locked phone shouldn't move host
 const LOBBY_GHOST_MS = 30_000;     // closed tabs drop off the lobby list
@@ -172,8 +176,13 @@ export class RoomGame {
     if (next.minPoints > next.maxPoints) next.minPoints = next.maxPoints;
     if (s.odds) {
       const o = {};
-      for (const k of ["normal", "hard", "all"]) o[k] = Math.max(0, Math.min(100, Math.round(Number(s.odds[k]) || 0)));
-      if (o.normal + o.hard + o.all > 0) next.odds = o;
+      for (const k of POOLS) o[k] = Math.max(0, Math.min(100, Math.round(Number(s.odds[k]) || 0)));
+      if (POOLS.some((k) => o[k] > 0)) next.odds = o;
+    }
+    if (s.origins) {
+      const o = {};
+      for (const k of ORIGINS) o[k] = !!s.origins[k];
+      if (ORIGINS.some((k) => o[k])) next.origins = o;     // at least one type stays allowed
     }
     this.settings = next;
     for (const q of this.players.values()) q.lives = next.lives;
@@ -228,23 +237,33 @@ export class RoomGame {
   }
 
   async loadAndBegin(pool) {
-    let title = await this.io.loadTitle(pool, [...this.used]);
-    if (!title && pool !== "normal") title = await this.io.loadTitle("normal", [...this.used]);
+    const origins = ORIGINS.filter((k) => this.settings.origins[k]);
+    // The picked pool first; if it has nothing left (or nothing of the allowed types), the others.
+    const order = [pool, ...["normal", "easy", "hard", "all"].filter((p) => p !== pool)];
+    let title = null;
+    let used = pool;
+    for (const p of order) {
+      title = await this.io.loadTitle(p, [...this.used], origins);
+      if (title) { used = p; break; }
+    }
     if (!title) {
       // Everything has been seen: allow repeats rather than stop the game.
       this.used.clear();
-      title = await this.io.loadTitle(pool, []) || await this.io.loadTitle("normal", []);
+      for (const p of order) {
+        title = await this.io.loadTitle(p, [], origins);
+        if (title) { used = p; break; }
+      }
     }
     if (this.closed) return;
     if (this.phase === "paused") { this.pausedFrom = "break"; return; }   // resume() will load another
     if (!title) {
       this.phase = "lobby";
-      this.system("The title bank is empty, so the game can't start. Run dev.py bank --upload first.");
+      this.system("No banked titles match these settings (check the allowed types), so the game can't start.");
       return this.broadcast();
     }
     this.used.add(title.anilist_id);
     this.roundNumber += 1;
-    this.beginRound(title, pool);
+    this.beginRound(title, used);
   }
 
   beginRound(title, pool) {
@@ -270,9 +289,9 @@ export class RoomGame {
 
   pickPool() {
     const o = this.settings.odds;
-    const total = o.normal + o.hard + o.all;
+    const total = POOLS.reduce((a, k) => a + (o[k] || 0), 0);
     let x = Math.random() * total;
-    for (const k of ["normal", "hard", "all"]) { if ((x -= o[k]) < 0) return k; }
+    for (const k of POOLS) { if ((x -= o[k] || 0) < 0) return k; }
     return "normal";
   }
 
@@ -500,8 +519,8 @@ export class RoomGame {
         number: r.number, pool: r.pool, startedAt: r.startedAt, endsAt: r.endsAt, nextAt: r.nextAt || null,
         lobbyAt: this.phase === "over" ? r.lobbyAt || null : null,
         revealed: r.revealed, total: r.order.length, basics: t.revealed, hints,
-        // Normal titles are already in everyone's dropdown; only hard and all-pool answers need adding.
-        choice: r.pool === "normal" ? null : choiceEntry(t),
+        // Easy and normal titles are already in everyone's dropdown.
+        choice: r.pool === "normal" || r.pool === "easy" ? null : choiceEntry(t),
         answer: showAnswer ? t.answer : null,
         endedBy: showAnswer ? r.endedBy : null,
         pointsNow: this.phase === "round" ? this.pointsNow() : null,

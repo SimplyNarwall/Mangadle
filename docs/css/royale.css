@@ -29,6 +29,9 @@ input[type="text"].invalid { border-color: var(--wrong); outline: 2px solid var(
 }
 .setting input:disabled { opacity: 0.7; }
 .lobby-actions { margin-top: 8px; }
+.type-row { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 10px 0 4px; }
+.type-check { display: inline-flex; align-items: center; gap: 4px; font-weight: 600; cursor: pointer; }
+.type-check input { width: 18px; height: 18px; accent-color: var(--accent); }
 
 /* round */
 .pool { font-weight: 700; }
