@@ -101,7 +101,9 @@ function showLanding(message = "") {
     if (!/^[A-Z]{4}$/.test(c)) { say("Room codes are 4 letters.", true); return; }
     say("Looking for the room...");
     try {
-      const info = await (await fetch(`${WORKER_URL}/room/${c}/info`)).json();
+      const res = await fetch(`${WORKER_URL}/room/${c}/info`);
+      const info = await res.json();
+      if (!res.ok) { say(`The server had a problem (${info.error || res.status}). Try again in a moment.`, true); return; }
       if (!info.active) { say(`There's no room called ${c} right now.`, true); return; }
       enterRoom(c);
     } catch {

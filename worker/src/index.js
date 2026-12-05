@@ -49,6 +49,8 @@ export default {
       else if (url.pathname === "/bank/upload" && request.method === "POST") res = await uploadBank(request, env);
       else if (url.pathname === "/bank/status" && request.method === "GET") res = await bankStatus(request, env);
       else res = json({ error: "not found" }, 404);
+      // Responses from a room (Durable Object) can't be changed, so copy before adding CORS headers.
+      res = new Response(res.body, res);
       for (const [k, v] of Object.entries(cors)) res.headers.set(k, v);
       return res;
     } catch (err) {
