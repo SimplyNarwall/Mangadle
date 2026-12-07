@@ -15,6 +15,7 @@ export const DEFAULT_SETTINGS = {
   revealSeconds: 5,
   maxPoints: 1000,
   minPoints: 500,
+  orderStep: 100,             // each earlier correct guess this round takes this much off (never below minPoints)
   guessLimit: 0,              // 0 = unlimited
   lockoutSeconds: 1,
   roundsPerElimination: 3,
@@ -25,7 +26,7 @@ export const DEFAULT_SETTINGS = {
 
 const LIMITS = {
   roundSeconds: [15, 180], revealSeconds: [2, 30], maxPoints: [100, 5000], minPoints: [0, 5000],
-  guessLimit: [0, 20], lockoutSeconds: [0, 10], roundsPerElimination: [1, 10], lives: [1, 5],
+  orderStep: [0, 1000], guessLimit: [0, 20], lockoutSeconds: [0, 10], roundsPerElimination: [1, 10], lives: [1, 5],
   breakSeconds: [5, 60], maxPlayers: [2, 12],
 };
 
@@ -309,10 +310,13 @@ export class RoomGame {
     return out;
   }
 
+  // Worth more the sooner you get it, and less for each living player who got it before you,
+  // so being first by a hair beats being second by a hair. Never below minPoints.
   pointsNow() {
-    const { maxPoints, minPoints, roundSeconds } = this.settings;
+    const { maxPoints, minPoints, roundSeconds, orderStep } = this.settings;
     const left = Math.max(0, this.round.endsAt - this.io.now()) / (roundSeconds * 1000);
-    return Math.round(minPoints + (maxPoints - minPoints) * left);
+    const before = [...this.players.values()].filter((p) => p.alive && p.r && p.r.correct).length;
+    return Math.max(minPoints, Math.round(minPoints + (maxPoints - minPoints) * left - (orderStep || 0) * before));
   }
 
   onGuess(p, msg) {
@@ -326,8 +330,8 @@ export class RoomGame {
     r.guesses += 1;
     if (id === this.round.title.anilist_id) {
       if (p.alive) {
+        r.points = this.pointsNow();       // before marking correct, so you don't count against yourself
         r.correct = true;
-        r.points = this.pointsNow();
         p.correctCount = (p.correctCount || 0) + 1;
         p.stage += r.points;
         p.total += r.points;

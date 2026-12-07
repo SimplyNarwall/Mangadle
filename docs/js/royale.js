@@ -265,6 +265,7 @@ const SETTING_FIELDS = [
   ["breakSeconds", "Break between rounds (seconds)"],
   ["maxPoints", "Points at the start of a round"],
   ["minPoints", "Points when time runs out"],
+  ["orderStep", "Points lost per earlier correct guess"],
   ["guessLimit", "Guesses per round (0 = unlimited)"],
   ["lockoutSeconds", "Wait after a wrong guess (seconds)"],
   ["maxPlayers", "Max players"],
@@ -591,7 +592,10 @@ function tick() {
     const fill = $("#timer-fill");
     if (fill) fill.style.width = `${frac * 100}%`;
     const pts = $("#points-now");
-    if (pts) pts.textContent = fmt(Math.round(s.minPoints + (s.maxPoints - s.minPoints) * frac));
+    if (pts) {
+      const before = state.players.filter((p) => p.alive && p.correct).length;
+      pts.textContent = fmt(Math.max(s.minPoints, Math.round(s.minPoints + (s.maxPoints - s.minPoints) * frac - (s.orderStep ?? 100) * before)));
+    }
     const lock = $("#lockout");
     if (lock) lock.hidden = !(me() && now < me().lockedUntil);
   }
