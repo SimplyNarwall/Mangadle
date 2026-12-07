@@ -1,0 +1,1521 @@
+{
+ "date": "2026-12-10",
+ "number": 30,
+ "reviewed": false,
+ "rebuilds": 0,
+ "start_points": 1000,
+ "built_at": "2026-12-07",
+ "titles": [
+  {
+   "anilist_id": 54561,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 12986,
+    "average_score": 68,
+    "genres": [
+     "Action",
+     "Drama",
+     "Horror",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2011 to 2012"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx54561-R98YS8r4RUqy.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Deep down inside, high school student [character] craves for some excitement in his boring life…but his teacher’s head randomly exploding isn’t exactly what he had in mind. And when some of his classmates suddenly suffer the same fate, he begins to realize he’s been thrust into a series of deadly supernatural children’s games. [character] and fellow survivors are completely in the dark, not knowing who’s responsible, why it’s happening, or when it will end. To have any hope of unraveling the mystery behind the gruesome games, they’ll first have to outlast the games…and each other."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Battle Royale",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Death Game",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Survival",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Gore",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Gods",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 71,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Muneyuki Kaneshiro",
+       "native": "金城宗幸",
+       "role": "Story"
+      },
+      {
+       "name": "Akeji Fujimura",
+       "native": "藤村緋二",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Shun Takahata",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b57313-VSM3bZUFQxwz.png"
+      },
+      {
+       "name": "Takeru Amaya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b76120-Pb8N7aEW6wRE.png"
+      },
+      {
+       "name": "Ichika Akimoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/76118.jpg"
+      }
+     ],
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "As the Gods Will",
+    "romaji": "Kamisama no Iutoori",
+    "native": "神さまの言うとおり",
+    "url": "https://anilist.co/manga/54561",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx54561-R98YS8r4RUqy.jpg",
+    "accepted_aliases": [
+     "As the Gods Will",
+     "Kamisama no Iutoori",
+     "Kami-sama no Iutoori",
+     "As the God of Death Dictates",
+     "Like God Says",
+     "Kamisama no Iu Toori",
+     "Kamisama no Iutoori Zero",
+     "Kamisama no Iutoori 0",
+     "As The Gods Will",
+     "As God of Death Dictates",
+     "As The God of Death Dictates"
+    ],
+    "mangadex_id": "d68e5a0a-d9ba-4979-aaa7-3a2480bd02b9"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 112573,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 2940,
+    "average_score": 70,
+    "genres": [
+     "Drama",
+     "Fantasy",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Shoujo"
+    ],
+    "release": "2019, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx112573-85nfyFjbwqtf.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Deep within the depths of a murky forest resides a quite peculiar dark witch. Dwelling in an abode created by poisonous mushrooms, leaving toxic fungi in her wake and even exhaling noxious spores with every breath she takes, [title] lives a rather solitary existence. Believing her future would continue in the same vein for the rest of eternity, she is shocked to her core by a sudden dreamlike encounter…"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Medieval",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Witch",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Medicine",
+       "rank": 70,
+       "spoiler": false
+      },
+      {
+       "name": "LGBTQ+ Themes",
+       "rank": 65,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Tachibana Higuchi",
+       "native": "樋口橘",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Luna",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b324197-EEL6ko6aQhvz.png"
+      },
+      {
+       "name": "Lisl",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b324198-Vtoq2G2AWwGJ.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Claude",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b324196-M5Cad5FmF7r9.png"
+      },
+      {
+       "name": "Henri",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b324200-hg4894kQu3gX.png"
+      },
+      {
+       "name": "Minos",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b380437-dJaI2uiWYm4f.png"
+      },
+      {
+       "name": "Gustave",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b388249-7xnrhoLTlobP.jpg"
+      },
+      {
+       "name": "Dorothy",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b388250-coJ1GOTCh9zq.png"
+      },
+      {
+       "name": "Tori no Mahoutsukai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b393890-urHyAcvXzGi3.jpg"
+      },
+      {
+       "name": "Merino",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b380438-45HuatMmmZ6l.png"
+      },
+      {
+       "name": "Sisi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b380439-i56LPdKimMfd.png"
+      },
+      {
+       "name": "Nezumi no Mahoutsukai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b393889-9fgZAzS38crE.jpg"
+      },
+      {
+       "name": "Hana no Mahoutsukai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b393897-pWW5XFcXBwJK.jpg"
+      },
+      {
+       "name": "Touhou no Majo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b393899-9MZtncl3o2CP.jpg"
+      },
+      {
+       "name": "Honya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b393901-IoAxgULEy8gl.jpg"
+      },
+      {
+       "name": "Kinoko no Omo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b393887-IUGYH4yNX0nJ.jpg"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Champignon Witch",
+    "romaji": "Champignon no Majo",
+    "native": "シャンピニオンの魔女",
+    "url": "https://anilist.co/manga/112573",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx112573-85nfyFjbwqtf.jpg",
+    "accepted_aliases": [
+     "Champignon Witch",
+     "Champignon no Majo",
+     "La sorcière aux champignons",
+     "Luna - Die Champignonhexe",
+     "Luna",
+     "Mushroom Witch"
+    ],
+    "mangadex_id": "2f3fbc84-df09-4913-ad2e-436aa52a7177"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 103731,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 1438,
+    "average_score": 62,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Romance"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2018 to 2019"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx103731-zm8bQyVruwaZ.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character], the strongest delinquent is feared as the \"red ogre.\" The one he falls in love with is...?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Male Protagonist",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Demons",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Katsuki Izumi",
+       "native": "いづみかつき",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Tsukasa Akashi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg"
+      },
+      {
+       "name": "Kiko Shirakawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg"
+      }
+     ],
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Oni no Youna LoveCome",
+    "romaji": "Oni no Youna Love Kome",
+    "native": "鬼のようなラブコメ",
+    "url": "https://anilist.co/manga/103731",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx103731-zm8bQyVruwaZ.jpg",
+    "accepted_aliases": [
+     "Oni no Youna Love Kome",
+     "Lovecome like a demon",
+     "Like a Demon Love-Comedy",
+     "Oni No You Na Rabucome",
+     "Oni no Youna Love Comedy",
+     "Oni no Youna LoveCome",
+     "LoveCome Like A Demon",
+     "Oni Love Comedy",
+     "Oni no Youna RabuKome",
+     "Oni no you na Love Comedy"
+    ],
+    "mangadex_id": "e12f9be6-1d07-410d-8a07-a4af14d30e63"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 30030,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 30510,
+    "average_score": 83,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Shoujo"
+    ],
+    "release": "2002 to 2010"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30030-zBHKa3yHdtnM.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "One day, [character], a scholarship student at exclusive Ouran High School, breaks an $80,000 vase that belongs to the \"[title],\" a mysterious campus group consisting of six super-rich (and gorgeous) guys. To pay back the damages, she is forced to work for the club, and it's there that she discovers just how wealthy the boys are and how different they are from everybody else.\n\nNote: Includes 14 extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Male Harem",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "School Club",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Crossdressing",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 87,
+       "spoiler": false
+      },
+      {
+       "name": "Slapstick",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Gender Bending",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Mixed Gender Harem",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Family Life",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Tomboy",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Ensemble Cast",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 72,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Bisco Hatori",
+       "native": "葉鳥ビスコ",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Haruhi Fujioka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b18-4mPQwygwffNJ.jpg"
+      },
+      {
+       "name": "Tamaki Suou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b19-7Ot7WSWZ7LKF.png"
+      },
+      {
+       "name": "Kyouya Ootori",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b23-8TQAV1BRyqxa.png"
+      },
+      {
+       "name": "Hikaru Hitachiin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b22-Xikbs9JJ9Qop.png"
+      },
+      {
+       "name": "Mitsukuni Haninozuka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b20-VNIsuFhxyiJu.png"
+      },
+      {
+       "name": "Kaoru Hitachiin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b24-QssbnrJO2Cfz.png"
+      },
+      {
+       "name": "Takashi Morinozuka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b21-anlrcOlyRHgO.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Ritsu Kasanoda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b6816-R1H4YjFWqobq.png"
+      },
+      {
+       "name": "Renge Houshakuji",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b25-EFSvaBRwzbNF.png"
+      },
+      {
+       "name": "Ryouji Fujioka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1136-tRJgxS6AjZsy.png"
+      },
+      {
+       "name": "Umehito Nekozawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/1133.jpg"
+      },
+      {
+       "name": "Benio Amakusa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1147-0okuGlQxmN7T.png"
+      },
+      {
+       "name": "Tetsuya Sendou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/19121.jpg"
+      },
+      {
+       "name": "Shirou Takaouji",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1134-pDAU7BbY9QC1.jpg"
+      },
+      {
+       "name": "Kirimi Nekozawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/1139.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "A must read for all rom-com fans, but ending falls short.",
+      "excerpt": "THIS REVIEW HAS SPOILERS\n_Ouran Highschool Host Club_ is a great series, with loveable characters, a fun story, and pretty art and even prettier boys, this shojo manga succeeded my expectations, but the ending fell a little short for me. \nSTORY - 8/10\nOuran's story is a unique one, to say the least. it all starts when [character], a scholarship student at Ouran highschool, loses her way and...",
+      "score": 85,
+      "upvotes": 24,
+      "url": "https://anilist.co/review/10679"
+     },
+     {
+      "cost": 25,
+      "summary": "In for a Comedic Ride full of Cherry Blossoms of Love & Joy? Grab your Tea and enjoy your Time with the [title]!",
+      "excerpt": "_Top Floor, South Wing... The unused Music Room located at the End of the Hallway, the door opens to group of rich, beautiful men, who have too much time on their hands, entertaining Rich Beautiful Women who also have too much time on their hands..._ \n_Main Theme:_\n[character]... a girl from a common family, studying at the Prestigious Academy for Rich Men at Scholarship, sought quite and...",
+      "score": 87,
+      "upvotes": 12,
+      "url": "https://anilist.co/review/10245"
+     },
+     {
+      "cost": 25,
+      "summary": "the Stacy of shojo manga",
+      "excerpt": "Warning this review may contain spoilers.\n\nFirst impressions, so after watching the anime version of this I decided to check out the manga to see where this story goes and what happens over all.\n\nStory, 7/10\n\nSo the story of ouran highschool [title] is about the main character [character] who has gotten a scholarship to the exclusive private institution known as ouran highschool where you will find...",
+      "score": 76,
+      "upvotes": 5,
+      "url": "https://anilist.co/review/3007"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Ouran High School Host Club",
+    "romaji": "Ouran Koukou Host Club",
+    "native": "桜蘭高校ホスト部",
+    "url": "https://anilist.co/manga/30030",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30030-zBHKa3yHdtnM.png",
+    "accepted_aliases": [
+     "Ouran High School Host Club",
+     "Ouran Koukou Host Club",
+     "OHSHC",
+     "Romantic Egoist",
+     "Colégio Ouran Host Club",
+     "Instituto Ouran Host Club",
+     "Host Club - Amore in affitto",
+     "Host club - Le Lycée de la séduction",
+     "Host Club"
+    ],
+    "mangadex_id": "661a792b-6729-4f54-af20-4108db55ccf4"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 147149,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 46319,
+    "average_score": 81,
+    "genres": [
+     "Comedy",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2022, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx147149-9DQ4upJAV2kQ.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "At age forty-five, office worker [character] has had enough of the corporate grind. His only solace is smoking-and the friendly smile of supermarket cashier [character]. When [character] can't find [character] after a particularly trying day, a striking woman invites him to smoke with her. The despondent man thinks he's made a new smoking buddy in the cool, teasing Tayama, but [character] doesn't realize he already knows her!\n\nNote: On June 23, 2022 it was announced that the manga got licensed by Square Enix. It started being published in the magazine Big Gangan on August 25, 2022.\n\nWinner of the Next Manga Award 2022 in the Web Manga Category."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Heterosexual",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "Konbini",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Urban",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Work",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Age Gap",
+       "rank": 84,
+       "spoiler": true
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Iyashikei",
+       "rank": 80,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Jinushi",
+       "native": "地主",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Yamada",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b281764-hWP2FXV9XLNl.png"
+      },
+      {
+       "name": "Sasaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b281763-4LXduEGESuso.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Gotou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b307811-dwvCqZUh9k8w.jpg"
+      },
+      {
+       "name": "Obata",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b315451-vfsspyz4f6Kt.png"
+      },
+      {
+       "name": "Oono",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b315452-dha4CAvf3MkA.jpg"
+      },
+      {
+       "name": "Maezawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b315453-UKnbiI2h8SKF.jpg"
+      },
+      {
+       "name": "Suzuki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b319609-FhL6FAGs4uTm.jpg"
+      },
+      {
+       "name": "Kawakami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b325245-2If61hcSjSDf.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "a story about two people smoking in the back of a supermarket",
+      "excerpt": "\"...it does a great job of capturing that distinctive feeling of smoking out the back of the shop, the intimate yet rough environment. The brevity of the moment, the relief of the cigarette.\" \n—@Wilza\n\nThe Japanese supermarket, as portrayed in various forms of media, often presents itself as a middle ground between many different groups of people. From elementary schoolchildren looking to buy an...",
+      "score": 90,
+      "upvotes": 69,
+      "url": "https://anilist.co/review/17877"
+     },
+     {
+      "cost": 25,
+      "summary": "A cigarette burns for six minutes at a time. Yet that time is all it takes for an unlikely pair to form a unique \nbond.",
+      "excerpt": "Mainstream media has long since explored the idea of human connection through a multitude of ways usually through that of direct contact. Yet, what _A Story About Smoking at the Back of the Supermarket_ suggests is that enduring relationships can be forged through the simple sharing of space.\n\nThe titular supermarket is a prominent setting within the story as it is not only where our characters...",
+      "score": 100,
+      "upvotes": 56,
+      "url": "https://anilist.co/review/21109"
+     },
+     {
+      "cost": 25,
+      "summary": "The Good Stuff Happens Behind the Store",
+      "excerpt": "What good could a manga about two smokers be, beyond passing the time? The romance genre is already saturated, and \"[title]\" doesn't look like it's trying to break that mould.\n\nIts two leads are about as familiar as they come. [character] is the stereotypical Japanese salaryman, buried in overtime and losing a long war against sleep. [character] is a cheerful supermarket...",
+      "score": 100,
+      "upvotes": 28,
+      "url": "https://anilist.co/review/33435"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Smoking Behind the Supermarket with You",
+    "romaji": "Super no Ura de Yani Suu Futari",
+    "native": "スーパーの裏でヤニ吸うふたり",
+    "url": "https://anilist.co/manga/147149",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx147149-9DQ4upJAV2kQ.jpg",
+    "accepted_aliases": [
+     "Smoking Behind the Supermarket with You",
+     "Super no Ura de Yani Suu Futari",
+     "A Story About Smoking at the Back of the Supermarket",
+     "Super no Ura de Yani Suu Hanashi",
+     "Behind the Supermarket Smoking with You",
+     "Paląc z tobą na tyłach sklepu",
+     "Smoking Behind The Supermarket",
+     "Fumando juntos detrás del súper",
+     "Fumando atrás del súper con vos",
+     "YaniSuu",
+     "Hiên Sau Siêu Thị, Muộn Phiền Bay Đi",
+     "Suupaa no Ura de Yani Suu Futari"
+    ],
+    "mangadex_id": "baa95345-24fb-47a9-83e9-434ff671f968"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 105097,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 46567,
+    "average_score": 77,
+    "genres": [
+     "Comedy",
+     "Horror",
+     "Slice of Life",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2018, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105097-nMpc8bjBeuXE.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "One day, she could see…everything. What’s a girl to do when hideous monsters appear no matter which way she turns? And on top of that, nobody else can see them! Obviously, there’s only one thing that makes sense—ignore them. Kinda hard to put theory into practice, though, when the ghosts know she’s watching…"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Ghost",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 87,
+       "spoiler": false
+      },
+      {
+       "name": "Gods",
+       "rank": 84,
+       "spoiler": true
+      },
+      {
+       "name": "Body Horror",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Youkai",
+       "rank": 80,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Tomoki Izumi",
+       "native": "泉朝樹",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Miko Yotsuya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b139631-JC76pYY2Q51Z.png"
+      },
+      {
+       "name": "Hana Yurikawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b139632-b95rh3VplAYY.png"
+      },
+      {
+       "name": "Yulia Niguredou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b156860-P5bAY1m97tX7.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Zen Touno",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b199022-DhMszO6OYyAH.jpg"
+      },
+      {
+       "name": "Michiru Ichijou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b276046-To73J30YruCT.png"
+      },
+      {
+       "name": "Touko Yotsuya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b199025-n9YLeaHPUzZQ.png"
+      },
+      {
+       "name": "Kyousuke Yotsuya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b199026-pdiaoi3idV9F.png"
+      },
+      {
+       "name": "Romm Shindou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b199028-VP0CW3LoZEyy.png"
+      },
+      {
+       "name": "Mitsue Takeda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b190681-9EopKRJsIZxJ.png"
+      },
+      {
+       "name": "Nyansuke",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b251689-GOzrVCoMKX19.png"
+      },
+      {
+       "name": "Mamoru Yotsuya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b250703-yLFUyVbzB8aR.png"
+      },
+      {
+       "name": "Sankai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b255295-1A4uinyuA7bu.png"
+      },
+      {
+       "name": "Kido",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b251684-lIYj1xWkt4oL.png"
+      },
+      {
+       "name": "Sankai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b255296-HHYlCeVgrBHc.png"
+      },
+      {
+       "name": "Satoru",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b199027-QfwsUa8PLqzA.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "A serviceable slice of life with horrifying creature design",
+      "excerpt": "This is a review of chapters 1-28 \n(current at time of review)\n\nThe image that got me interested in the manga\n\nStory\n[title] is the story of a girl that suddenly is able to see monsters/demons/spirits everywhere. As far as she knows, she is the only that can see them. If she gives any sign of being able to see them, they will attack her so she must continue to act as normal as possible in...",
+      "score": 85,
+      "upvotes": 81,
+      "url": "https://anilist.co/review/7771"
+     },
+     {
+      "cost": 25,
+      "summary": "The dark side of Ghost Whisperer",
+      "excerpt": "_The current review was written after chapter 15. Nothing special about it but considering the type of work, I thought this was good enough for a review._\n\nI'm not exactly someone who falls for things that are popular. In fact, a lot of popular works tend to make me wonder why people like those so much, and I was going in _Mieruko-chan_ with a bit of a blasé attitude. However, sometimes, you can...",
+      "score": 88,
+      "upvotes": 35,
+      "url": "https://anilist.co/review/12721"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Mieruko-chan",
+    "romaji": "Mieruko-chan",
+    "native": "見える子ちゃん",
+    "url": "https://anilist.co/manga/105097",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105097-nMpc8bjBeuXE.jpg",
+    "accepted_aliases": [
+     "Mieruko-chan",
+     "Girl That Can See It",
+     "The Girl Who Sees \"Them\"",
+     "Can-See-Ghosts-chan",
+     "Child That Can See It",
+     "Li'l Miss Can-See-Ghosts",
+     "Mieruko-chan: Slice of Horror",
+     "Mieruko-chan. Dziewczyna, która widzi więcej",
+     "Can See Them–chan",
+     "The Girl Who Can See Them"
+    ],
+    "mangadex_id": "6670ee28-f26d-4b61-b49c-d71149cd5a6e"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 70029,
+   "source": "fallback",
+   "tier": "random",
+   "revealed": {
+    "origin": "manga",
+    "format": "oneshot",
+    "popularity": 209,
+    "average_score": 59,
+    "genres": [
+     "Slice of Life"
+    ],
+    "demographic": [],
+    "release": "2011"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/40029.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "A girl who Sai accidentally met on a bus drops her lipstick after getting of. Sai then decides to return it to her."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yuri",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Archery",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Miyuki Matsuzaki",
+       "native": "茉崎ミユキ",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Last 10 Millimeters",
+    "romaji": "Last 10 Millimeters",
+    "native": "ラスト10ミリ",
+    "url": "https://anilist.co/manga/70029",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/40029.jpg",
+    "accepted_aliases": [
+     "Last 10 Millimeters"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 30047,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 28381,
+    "average_score": 77,
+    "genres": [
+     "Action",
+     "Comedy"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2004 to 2012"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30047-Gr8KL98hzzYT.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Here Comes [title]\n\nWhen [character], a fedora-wearing, gun-toting toddler, arrives and says he's come to groom [character] for his future as boss of an Italian organized crime family, [character] is more than a little skeptical. But [character] may have the \"magic bullet\" necessary to turn [character]'s life around!.\n\nNote: Includes two extra collections of short chapters published in volume 42"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Mafia",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "Super Power",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Slapstick",
+       "rank": 68,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 66,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Akira Amano",
+       "native": "天野明",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Tsunayoshi Sawada",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b670-ZK5VTiy59C1M.png"
+      },
+      {
+       "name": "Kyouya Hibari",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1858-eqEEzEUEzAkH.jpg"
+      },
+      {
+       "name": "Hayato Gokudera",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1535-C3xPsU0krlGb.jpg"
+      },
+      {
+       "name": "Reborn",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b671-G7Z01vwnpbxS.png"
+      },
+      {
+       "name": "Takeshi Yamamoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1556-4N3lWv9VUJj4.png"
+      },
+      {
+       "name": "Mukuro Rokudo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1853-kEdoYjW3BmNc.jpg"
+      },
+      {
+       "name": "Lambo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1859-FMaxQi2KIvKH.png"
+      },
+      {
+       "name": "Chrome Dokuro",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b5013-MyM8dCLA5jXn.png"
+      },
+      {
+       "name": "Ryouhei Sasagawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1861-mjcnbnpixWjR.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Xanxus",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b4373-n26pLDw7hpaZ.png"
+      },
+      {
+       "name": "Giotto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b12532-1kFPm9BHA7Rm.png"
+      },
+      {
+       "name": "Byakuran",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b10752-fIvre0wvwXns.png"
+      },
+      {
+       "name": "Fran",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b17565-vLHXvL5I4v5v.png"
+      },
+      {
+       "name": "Superbi Squalo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b4377-qUDJ8QamZfua.jpg"
+      },
+      {
+       "name": "Dino Cavallone",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/1854.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "An Underrated Shonen Classic",
+      "excerpt": "Surprised to see that there is no manga review for Katekyo Hitman [character],so thought I'll write one.\n\nKatekyo Hitman [character] or simply known as [title] is a shonen manga series serialized in Weekly Shonen Jump Magazine from 24 May 2004 to 12 November 2012 with a total of 409 chapters collected in 42 volumes written and illustrated by Akira Amano.\n\n_Reborn! debut in Weekly Shonen Jump issue...",
+      "score": 90,
+      "upvotes": 56,
+      "url": "https://anilist.co/review/13347"
+     },
+     {
+      "cost": 25,
+      "summary": "What is it about Katekyo! Hitman [character] that makes me so psyched to live life to the fullest?",
+      "excerpt": "Well well well, heheh, well well well.. It's finally come to this, huh? The manga series, that has left a tremendous impact on me and how I view the importance of friends, family, and living with no regrets. To attack ANYTHING you want in life like your life depends on it. To always believe in yourself and to stay in present, since the past is gone and tomorrow might never come. It all comes down...",
+      "score": 100,
+      "upvotes": 20,
+      "url": "https://anilist.co/review/27527"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Reborn!",
+    "romaji": "Katekyo Hitman REBORN!",
+    "native": "家庭教師ヒットマンREBORN!",
+    "url": "https://anilist.co/manga/30047",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30047-Gr8KL98hzzYT.jpg",
+    "accepted_aliases": [
+     "Reborn!",
+     "Katekyo Hitman REBORN!",
+     "Kateikyoushi Hitman Reborn!",
+     "Home Tutor Hitman Reborn!",
+     "Tutor Hitman Reborn!",
+     "Katekyo Hitman Reborn!",
+     "Katekyou Hitman Reborn!"
+    ],
+    "mangadex_id": "26937cf3-0fba-4651-995d-5ebcc8a15eb2"
+   },
+   "review_notes": [
+    "Boss"
+   ]
+  },
+  {
+   "anilist_id": 105641,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 26757,
+    "average_score": 80,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2018 to 2024"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105641-17QzwtypyRxU.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Serialisation of the original Twitter comic!\n\n[character] has a huge crush on his seat partner, [character]-san. She, however, has terrible eyesight, and tends to either forget or break her glasses! [character]-kun offers her a helping hand, and as they grow closer, their feelings for each other grow too.\n\nNote: Includes 10 extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Heterosexual",
+       "rank": 97,
+       "spoiler": false
+      },
+      {
+       "name": "Iyashikei",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 81,
+       "spoiler": false
+      },
+      {
+       "name": "Disability",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 77,
+       "spoiler": false
+      },
+      {
+       "name": "Kuudere",
+       "rank": 73,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Koume Fujichika",
+       "native": "藤近小梅",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Ai Mie",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n129904-TThqlHWM3gM7.png"
+      },
+      {
+       "name": "Kaede Komura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n129903-HuR5Fc4gnY96.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Yuika Hibuchi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b309625-U3XGI3YicsOP.png"
+      },
+      {
+       "name": "Ren Azuma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b309622-BV6IIH9NbgfZ.png"
+      },
+      {
+       "name": "Narumi Someya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b309624-ssrllcs2tFJM.png"
+      },
+      {
+       "name": "Maho Toyama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b309616-Y57SZutwR3ql.png"
+      },
+      {
+       "name": "Asuka Kawato",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b309615-4ljgPxBfOSCQ.png"
+      },
+      {
+       "name": "Tomo Yasaka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b309623-FuXGjXgv29Aj.png"
+      },
+      {
+       "name": "Tokita-kun",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b309626-Bbb9uECN31Y3.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Despite it's quirky premise, this manga manages to be a genuinely heartfelt romance between two lovable characters.",
+      "excerpt": "There's so much romance media these days that it's inevitable every new romance story needs some kind of gimmick to set itself apart. Enter _The Girl I Like Forgot Her Glasses_ (or _Suki na Ko ga Megane wo Wasureta_), a story about [character] who has a crush on his classmate, [character], a middle-school girl who is as blind as can be without her glasses, yet she constantly forgets them at...",
+      "score": 100,
+      "upvotes": 36,
+      "url": "https://anilist.co/review/25855"
+     }
+    ]
+   },
+   "answer": {
+    "title": "The Girl I Like Forgot Her Glasses",
+    "romaji": "Suki na Ko ga Megane wo Wasureta",
+    "native": "好きな子がめがねを忘れた",
+    "url": "https://anilist.co/manga/105641",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105641-17QzwtypyRxU.jpg",
+    "accepted_aliases": [
+     "The Girl I Like Forgot Her Glasses",
+     "Suki na Ko ga Megane wo Wasureta",
+     "Sukinako ga Megane wo Wasureta",
+     "Sukimega",
+     "Cô bạn tôi thầm thích lại quên mang kính rồi",
+     "Tellement flou d'elle"
+    ],
+    "mangadex_id": "6d6d9fda-5cd3-40ac-948b-776b1a1a0eb1"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 148082,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 15621,
+    "average_score": 79,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2022, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx148082-kW0qmds2laKs.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] is always on his own at school. He has no friends or hobbies others share, and he doesn't expect the upcoming academic year to be any different, even surrounded by new faces. And six months later, it seems like he was right-until he runs into his popular classmate [character] at a video store! Always at the center of attention and called the \"second prettiest in class\" by the boys, [character]'s from a totally different world. But it turns out the two have more overlapping interests than just the B-grade movies they came to check out...and [character] asks [character] to be her friend!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Heterosexual",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 66,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 60,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 15,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Rin Ono",
+       "native": "尾野凛",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Takata",
+       "native": "たかた",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Umi Asanagi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b316482-EMZLH0XBcG3h.png"
+      },
+      {
+       "name": "Maki Maehara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b316483-vZMB8FGmJATb.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Yuu Amami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b316484-tRZs8f2uiWRy.jpg"
+      },
+      {
+       "name": "Nina Nitta",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b316485-zSNMWPqYIYIj.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Peak Romance! Absolute Cinema",
+      "excerpt": ".\n.\n.\n.\n.\n.\n\nAttention this review may contain spoilers and I recommend reading the manga first, making this clear I hope you like it and enjoy it. My intention is not to criticize or offend the creators of this work, it's just a review based on what I read.\n\n I Made Friends with the BEST Girl in My Class..\n\nWell, after watching the first three episodes of the anime I came running to read the...",
+      "score": 90,
+      "upvotes": 9,
+      "url": "https://anilist.co/review/31371"
+     }
+    ]
+   },
+   "answer": {
+    "title": "I Made Friends with the Second Prettiest Girl in My Class",
+    "romaji": "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+    "native": "クラスで２番目に可愛い女の子と友だちになった",
+    "url": "https://anilist.co/manga/148082",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx148082-kW0qmds2laKs.jpg",
+    "accepted_aliases": [
+     "I Made Friends with the Second Prettiest Girl in My Class",
+     "Class de 2-banme ni Kawaii Onnanoko to Tomodachi ni Natta",
+     "I Became Friends with the Second Cutest Girl in My Class"
+    ],
+    "mangadex_id": "8ef11280-30bc-434b-bf61-c61e092905ac"
+   },
+   "review_notes": []
+  }
+ ],
+ "choices": [
+  {
+   "i": 112573,
+   "n": "Champignon Witch",
+   "p": 2940,
+   "y": 2019,
+   "o": "manga",
+   "r": "Champignon no Majo",
+   "a": [
+    "La sorcière aux champignons",
+    "Luna - Die Champignonhexe",
+    "Luna",
+    "Mushroom Witch"
+   ]
+  },
+  {
+   "i": 103731,
+   "n": "Oni no Youna LoveCome",
+   "p": 1438,
+   "y": 2018,
+   "o": "manga",
+   "r": "Oni no Youna Love Kome",
+   "a": [
+    "Lovecome like a demon",
+    "Like a Demon Love-Comedy",
+    "Oni No You Na Rabucome",
+    "Oni no Youna Love Comedy",
+    "LoveCome Like A Demon",
+    "Oni Love Comedy",
+    "Oni no Youna RabuKome",
+    "Oni no you na Love Comedy"
+   ]
+  },
+  {
+   "i": 70029,
+   "n": "Last 10 Millimeters",
+   "p": 209,
+   "y": 2011,
+   "o": "manga"
+  }
+ ]
+}
