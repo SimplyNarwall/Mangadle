@@ -1,0 +1,1430 @@
+{
+ "date": "2026-12-16",
+ "number": 36,
+ "reviewed": false,
+ "rebuilds": 0,
+ "start_points": 1000,
+ "built_at": "2026-12-15",
+ "titles": [
+  {
+   "anilist_id": 175451,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 3195,
+    "average_score": 72,
+    "genres": [
+     "Comedy",
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2024 to 2025"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx175451-qdkzrTtxKFMZ.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "The gal Selina is reincarnated in the world of an otome game that her otaku friends liked to play! Selina, reincarnated as an anonymous mob character, becomes a maid for the villainess Almeria.\n\nIn this fantasy yuri romantic comedy, a maid with \"previous life: gal\" tries her best to make the villainess happy!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Villainess",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Yuri",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Maids",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Isekai",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Royal Affairs",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Female Cast",
+       "rank": 72,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Ana Kagi",
+       "native": "鍵穴",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Serina Flamel",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b343523-Y7PNK3IeYGQ6.jpg"
+      }
+     ],
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Gal Maid & Villainess: Only Milady's Happy End Will Win!",
+    "romaji": "Gal Maid to Akuyaku Reijou: Ojoo-sama no Happy End shika Katan!",
+    "native": "ギャルメイドと悪役令嬢 ～おじょーさまのハッピーエンドしか勝たん！～",
+    "url": "https://anilist.co/manga/175451",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx175451-qdkzrTtxKFMZ.jpg",
+    "accepted_aliases": [
+     "Gal Maid to Akuyaku Reijou: Ojoo-sama no Happy End shika Katan!",
+     "Gal Maid & Villainess: Only Milady's Happy End Will Win!",
+     "Gyaru Maid to Akuyaku Reijou: Ojoo-sama no Happy End shika Katan!",
+     "Akuyaku Reijou to Gyaru Maid",
+     "Villainess & GALmaid",
+     "Gal Maid to Akuyaku Reijou",
+     "Gal Maid & Villainess",
+     "Gyaru Maid to Akuyaku Reijou",
+     "Gyaru Maid to Akuyaku Reijou: Ojou-sama no Happy End shika Katan!"
+    ],
+    "mangadex_id": "8a889112-f43a-4960-8fb8-68bec0bd85cf"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 31031,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 11171,
+    "average_score": 75,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Shoujo"
+    ],
+    "release": "2002 to 2012"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31031-2eOpCSSpI7DM.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] starts high school with high hopes of making lots of friends. She develops a crush on the enigmatic [character], but he may have too many secrets for her to handle.\n\nAt that time...\n\n...I didn't fully understand what [character] meant.\n\nNote: Won the Shogakukan Manga Award for shoujo in 2005."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Coming of Age",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Time Skip",
+       "rank": 80,
+       "spoiler": true
+      },
+      {
+       "name": "Tragedy",
+       "rank": 77,
+       "spoiler": true
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 76,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yuuki Obata",
+       "native": "小畑友紀",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Motoharu Yano",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b413-77YmQ2HpHA0w.jpg"
+      },
+      {
+       "name": "Nanami Takahashi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1164-lmlb9gx6nFSO.jpg"
+      },
+      {
+       "name": "Masafumi Takeuchi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1165-ObaLOUUWNOmF.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Yuri Yamamoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1166-Rn6EIUNJmmY8.jpg"
+      },
+      {
+       "name": "Ayaka Takeuchi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/16382.jpg"
+      },
+      {
+       "name": "Nana Yamamoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1167-CV6c28CKBRl6.png"
+      },
+      {
+       "name": "Akiko Sengenji",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b25797-499HEmF32hBk.jpg"
+      },
+      {
+       "name": "Yano no Haha",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/53907-Bd37PkGFfDWO.png"
+      },
+      {
+       "name": "Mizu-chin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/53909-gJ5bVxEwjRet.png"
+      },
+      {
+       "name": "Takeuchi no Haha",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/53911-3LGXqtGLR5uV.png"
+      },
+      {
+       "name": "Taka-chan",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/53913-QZBWOYKUgZHW.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Wait a second, anime high schoolers who actually act like high schoolers? Somebody pinch me, I must be dreaming.",
+      "excerpt": "Love hurts.\n\n>Two words that truly sum up the entirety of [title] - [title]. The story follows the interconnected lives of four people made tragic by circumstance and choice from their high school days, and ten years hence.\n\nThis manga is categorized as a Shoujo, yet the maturity of the tale, and the realistic way everything is approached and handled is far more like a Josei, and...",
+      "score": 87,
+      "upvotes": 54,
+      "url": "https://anilist.co/review/9287"
+     }
+    ]
+   },
+   "answer": {
+    "title": "We Were There",
+    "romaji": "Bokura ga Ita",
+    "native": "僕等がいた",
+    "url": "https://anilist.co/manga/31031",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31031-2eOpCSSpI7DM.png",
+    "accepted_aliases": [
+     "We Were There",
+     "Bokura ga Ita",
+     "C'était nous",
+     "Here We Are",
+     "Érase una vez nosotros",
+     "Takoví jsme byli"
+    ],
+    "mangadex_id": "a1576a08-abc2-4c43-ae2c-7d17d9f40672"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 85401,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 10565,
+    "average_score": 68,
+    "genres": [
+     "Horror"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2010, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85401-3FuaR3VSY89o.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "From giving a lock of hair as a token to a loved one to shaving one's head as an act of penitence, hair is a powerful symbol across the world. This is the thread that connects the chilling tales in this horror anthology that follows the victims of Ogushi-sama -- a sinister god that carries away the dead."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Gods",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Achronological Order",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Episodic",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Body Horror",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Urban",
+       "rank": 70,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Masaaki Nakayama",
+       "native": "中山昌亮 ",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "PTSD Radio",
+    "romaji": "Kouishou Radio",
+    "native": "後遺症ラジオ",
+    "url": "https://anilist.co/manga/85401",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85401-3FuaR3VSY89o.png",
+    "accepted_aliases": [
+     "PTSD Radio",
+     "Kouishou Radio",
+     "After Effects Radio"
+    ],
+    "mangadex_id": "2954a23f-22c1-4bce-a2fc-0a0dc3e201a7"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 56144,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 10297,
+    "average_score": 80,
+    "genres": [
+     "Comedy",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2009 to 2012"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx56144-9XxJWQTZFoJW.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Follows the daily experiences of high school boys.\n\nNote: Includes 26 chapters of \"[title] (女子高生は異常)\", and six extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Primarily Male Cast",
+       "rank": 97,
+       "spoiler": false
+      },
+      {
+       "name": "Slapstick",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Cute Boys Doing Cute Things",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Urban",
+       "rank": 60,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yasunobu Yamauchi",
+       "native": "山内泰延",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Hidenori Tabata",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n50691-e9LBqPgNy6Rk.png"
+      },
+      {
+       "name": "Yoshitake Tanaka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n50693-JuansDyW7i7v.png"
+      },
+      {
+       "name": "Tadakuni",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n50689-6eQzVvFsHmDI.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Yassan",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/51015-3gYxPDPCzkYK.jpg"
+      },
+      {
+       "name": "Ringo-chan",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n54475-SfSelNXG9EtW.png"
+      },
+      {
+       "name": "Motoharu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n54465-BKkESI4T5la1.png"
+      },
+      {
+       "name": "Toshiyuki Karasawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n54467-lB1ZrhXxdY1o.png"
+      },
+      {
+       "name": "Kaichou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n54479-jdqM2FYmvnJN.png"
+      },
+      {
+       "name": "Fukukaichou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b54477-AxnfInDMiEga.png"
+      },
+      {
+       "name": "Yanagi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n54481-mVRE8Iu04O3N.png"
+      },
+      {
+       "name": "Habara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n54483-7EWlhakUUqtM.png"
+      },
+      {
+       "name": "Tadakuni no Imouto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n54473-WI7E0UfIImgW.jpg"
+      },
+      {
+       "name": "Mitsuo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n54487-dD7QsAa4rFOI.png"
+      },
+      {
+       "name": "Nago-san",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/54469.jpg"
+      },
+      {
+       "name": "Ikushima",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/54485.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "It's gags clean and simple, a review of 'the daily lives of highschool boys'",
+      "excerpt": "It's gags clean and simple, a review of 'The Daily Lives Of Highschool Boys'\nA short-ish review of one of the funniest manga's one monkey brain has ever read.\nIntroduction (how and why I read this manga, skippable)\n\nThis was a manga I came across by pure luck. After looking more into it I understand that it had a fairly popular anime adaption, however I am not allowing that to bias my review of...",
+      "score": 100,
+      "upvotes": 27,
+      "url": "https://anilist.co/review/15205"
+     }
+    ]
+   },
+   "answer": {
+    "title": "The Daily Lives of High School Boys",
+    "romaji": "Danshi Koukousei no Nichijou",
+    "native": "男子高校生の日常",
+    "url": "https://anilist.co/manga/56144",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx56144-9XxJWQTZFoJW.jpg",
+    "accepted_aliases": [
+     "The Daily Lives of High School Boys",
+     "Danshi Koukousei no Nichijou",
+     "Daily Lives of High School Boys",
+     "Nichibros",
+     "Joshikousei wa Ijou"
+    ],
+    "mangadex_id": "94589231-4a4c-4fa2-a0fd-48e27ee61b63"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 85316,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 42022,
+    "average_score": 81,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Sci-Fi",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2014 to 2022"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85316-EGrSrwSMeOxd.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "The Japan Self-Defense Forces are still looking for a way to combat the alien threat, but so far conventional weapons have had no effect. Maybe it’s time to try something unconventional.\n\nMeanwhile, [character] and her best friend avidly track the aliens’ movements on social media and less enthusiastically study for college entrance exams. When the end of the world looms overhead, you learn to take things one step at a time.\n\nNotes:\n\n- Winner of the 66th Shogakukan Manga Award in the general category.\n\n- Includes one extra chapter."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Aliens",
+       "rank": 89,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 89,
+       "spoiler": false
+      },
+      {
+       "name": "Alternate Universe",
+       "rank": 86,
+       "spoiler": true
+      },
+      {
+       "name": "Politics",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Female Cast",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Time Manipulation",
+       "rank": 80,
+       "spoiler": true
+      },
+      {
+       "name": "Military",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Dystopian",
+       "rank": 78,
+       "spoiler": false
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 78,
+       "spoiler": false
+      },
+      {
+       "name": "Denpa",
+       "rank": 77,
+       "spoiler": false
+      },
+      {
+       "name": "Language Barrier",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Philosophy",
+       "rank": 76,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Inio Asano",
+       "native": "浅野いにお",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Ouran Nakagawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b88565-8RC8tFVxVzz0.png"
+      },
+      {
+       "name": "Kadode Koyama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b88566-XI3I0tYcK8XN.png"
+      },
+      {
+       "name": "Keita Ooba",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b140043-0kMrP1oA5qn0.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Hiroshi Nakagawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89578-YHaDxdOKgQKB.png"
+      },
+      {
+       "name": "Makoto Tainuma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89580-FDtX7TICLBUX.png"
+      },
+      {
+       "name": "Rin Hirama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89582-X8OgRBW8L1xN.png"
+      },
+      {
+       "name": "Futaba Takemoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89579-T1iS9rxsTT8G.png"
+      },
+      {
+       "name": "Isobeyan",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b208124-RFbaohH1hEkY.jpg"
+      },
+      {
+       "name": "Kiho Kurihara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89583-XFu9xvJgZMjy.png"
+      },
+      {
+       "name": "Naoki Watarase",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/89581-v5HjpBoI7GHq.jpg"
+      },
+      {
+       "name": "Ai Demoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89584-QbT4I4z9cUAB.png"
+      },
+      {
+       "name": "Kenichi Kohiruimaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b208126-t7ub6zNpfpCA.png"
+      },
+      {
+       "name": "Hikari Sumaru",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/89586-VUH1kW9xHdvF.jpg"
+      },
+      {
+       "name": "Tarou Miura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/89587-Hm9hPy3zeTJv.jpg"
+      },
+      {
+       "name": "Nobuo Koyama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b208125-wuyXSQMneNVE.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "An exploration of the mundane lives of two cute girls in the face of an alien apocalypse",
+      "excerpt": "In the face a looming apocalypse and a fucking alien mothership hovering above you, what do you do? _Dead Dead Demon's Dededede Destruction_ explores this question, through thorough character study, an intricate plot, realistic socio-economic and philosophical themes, and the lives of two cute girls being broken down. \n\n(*Going to refer to this series as \"DDDDD\"*)\n_\n\n_\n\nStory\n\nHigh-school girls...",
+      "score": 90,
+      "upvotes": 105,
+      "url": "https://anilist.co/review/6778"
+     },
+     {
+      "cost": 25,
+      "summary": "A new stage for Inio Asano, but he cannot escape himself.",
+      "excerpt": "After giving us _Goodnight Punpun_ and (much, much worse) _A Girl on the Shore_, Inio Asano finally just sat down and watched _K-On_. It was an experience. Here was something he enjoyed that did not summon depression, sex, or homicide. “Reality is tough,” the mangaka proclaimed, “so read this manga about cute girls and feel better.” \n\nHe started _Dead Dead Demon's Dededede Destruction_ in 2014,...",
+      "score": 85,
+      "upvotes": 92,
+      "url": "https://anilist.co/review/15944"
+     },
+     {
+      "cost": 25,
+      "summary": "Slice-of-life and Impending Doom",
+      "excerpt": "(Spoiler free blabber about manga)\n\nQuite a mouthful of a title isn't it? The title itself makes it difficult to recommend to others because of how weird it is. I mean the title is a significant part of a story, right? Well anyway, [title] is a manga written and illustrated by the one and only mangaka, the man behind my GOODNIGHT PUNPUN, Inio Asano!\n\nWhat's the synopsis? Well it's a story about two...",
+      "score": 95,
+      "upvotes": 30,
+      "url": "https://anilist.co/review/25277"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Dead Dead Demon's Dededede Destruction",
+    "romaji": "Dead Dead Demon's Dededededestruction",
+    "native": "デッドデッドデーモンズデデデデデストラクション",
+    "url": "https://anilist.co/manga/85316",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85316-EGrSrwSMeOxd.jpg",
+    "accepted_aliases": [
+     "Dead Dead Demon's Dededede Destruction",
+     "Dead Dead Demon's Dededededestruction",
+     "DDDD"
+    ],
+    "mangadex_id": "fc7f2c19-0a26-4d89-9505-332fcb7d60c6"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 87471,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 12760,
+    "average_score": 77,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Mystery",
+     "Psychological",
+     "Romance",
+     "Slice of Life",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2015 to 2018"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx87471-ZFV3DUDdYZGH.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Bunny girls do not live in libraries. This is simply common sense. And yet, that's exactly where [character] runs into one in the wild. More bewildering is who the bunny girl is: [character], an upperclassman and well-known actress currently taking a break from industry work. Wanting to find out more about the mystery surrounding [character] (and maybe get a little closer to her in the process), [character] launches an investigation to figure out what's making this bunny girl invisible to everyone around them.\n\nNote: Chapter 17 and 18 of the magazine publication were merged into chapter 17 of the tankoubon release; chapter count reflects the tankoubon release."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Male Protagonist",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 70,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 10,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Hajime Kamoshida",
+       "native": "鴨志田一",
+       "role": "Original Story"
+      },
+      {
+       "name": "Tsugumi Nanamiya",
+       "native": "七宮つぐ実",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Mai Sakurajima",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127222-Jh5hhP7vZ7s1.png"
+      },
+      {
+       "name": "Sakuta Azusagawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n127221-Wxg4xFtW4kaJ.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Rio Futaba",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127633-FcCwWK5sQRhK.png"
+      },
+      {
+       "name": "Kaede Azusagawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127613-LBtFkMJfUWpg.png"
+      },
+      {
+       "name": "Tomoe Koga",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127840-z2LUox2R2Ivg.jpg"
+      },
+      {
+       "name": "Shouko Makinohara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n127843-nz8GbQ9rhB8R.jpg"
+      },
+      {
+       "name": "Yuuma Kunimi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b130307-QbUIGjAiQbP9.png"
+      },
+      {
+       "name": "Saki Kamisato",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b130304-5VhLSgq1zYIQ.png"
+      },
+      {
+       "name": "Mai no Haha",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n130306-BbD2k4HNPG5Z.png"
+      },
+      {
+       "name": "Fumika Nanjou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b144795-1a7VVmegZr4F.png"
+      },
+      {
+       "name": "Rena Kashiba",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b144796-AXRDxCoMQN9B.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Rascal Does Not Dream of Bunny Girl Senpai",
+    "romaji": "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
+    "native": "青春ブタ野郎はバニーガール先輩の夢を見ない",
+    "url": "https://anilist.co/manga/87471",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx87471-ZFV3DUDdYZGH.jpg",
+    "accepted_aliases": [
+     "Rascal Does Not Dream of Bunny Girl Senpai",
+     "Seishun Buta Yarou wa Bunny Girl Senpai no Yume wo Minai",
+     "That Bastard Pig of Youth Doesn't See the Bunny Girl Upperclassman's Dream",
+     "Ao Buta",
+     "Hội chứng tuổi thanh xuân",
+     "Seishun Buta Yarou Series",
+     "Seishun Buta Yarou wa Bunny Girl Senpai no Yume o Minai",
+     "That Adolescent Pig-Rascal Did Not Dream a Bunny-Girl Senpai",
+     "AoButa"
+    ],
+    "mangadex_id": "b15632d7-88d0-4233-9815-c01e75cabda8"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 198022,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 1664,
+    "average_score": 70,
+    "genres": [
+     "Drama",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2025, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx198022-OmyqKCoOYKN4.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Olivia Liberty is the first commoner ever admitted to Herolington University. However, she cannot be properly recognized because she is a woman and must instead use the name of a man, Oliver, to receive credit for her creations. Meanwhile, Noah Astrid, Prince of Herod, takes notice of Olivia, who is beloved by the commoners of Herod. Noah seeks to involve her in royal affairs to raise the royal family’s popularity and asks for her hand. But while every other member of the royal family treats Olivia affectionately, Noah alone continues to treat her coldly. Will he come to regret it?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Heterosexual",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Sa-Ra Lee",
+       "native": "이사라",
+       "role": "Story"
+      },
+      {
+       "name": "Ganyeok",
+       "native": "가녘",
+       "role": "Art"
+      },
+      {
+       "name": "Bo-Yeon Han",
+       "native": "한보연",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "The Cruelty of Salvation",
+    "romaji": "Guwon, Geu Janhokame Daehayeo",
+    "native": "구원, 그 잔혹함에 대하여",
+    "url": "https://anilist.co/manga/198022",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx198022-OmyqKCoOYKN4.jpg",
+    "accepted_aliases": [
+     "The Cruelty of Salvation",
+     "Guwon, Geu Janhokame Daehayeo",
+     "Salvation About its Cruelty",
+     "Cruel Salut"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 164599,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 12645,
+    "average_score": 78,
+    "genres": [
+     "Drama",
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2023 to 2025"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx164599-2EwBPn119ZPX.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "When Su-Na Choi wakes up in the body of the villainess Edith Rigelhof, she’s confident that she’s got this! After all, she knows how this is typically supposed to go: A girl dies, reincarnates into a romance novel as the villainess, uses her wits and foreknowledge to avoid death, and lives happily ever after (and maybe even wins over a hot guy or two). Except...saying that things aren’t working out as she’d hoped would be putting it lightly. Killian Rudwick, her new husband and the second male lead, seems hellbent on finding every reason under the sun to despise her, and any attempt to fix her reputation appears to be futile. It’s almost as if some higher power is refusing to let her change Edith's place in the narrative—but with her life on the line, she must find a way to break the story’s hold before it’s too late!\n\nNote: Includes 15 extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Reincarnation",
+       "rank": 100,
+       "spoiler": true
+      },
+      {
+       "name": "Villainess",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Marriage",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Conspiracy",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Politics",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Royal Affairs",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Isekai",
+       "rank": 72,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "DOYOSAY",
+       "native": "DOYOSAY",
+       "role": "Story"
+      },
+      {
+       "name": "Ajin",
+       "native": "아진",
+       "role": "Art"
+      },
+      {
+       "name": "Lemon Gaeguri",
+       "native": "레몬개구리",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "A witty, heartfelt villainess tale with humor, growth, and a satisfying conclusion—rewarding read.",
+      "excerpt": "Review: [title]\n- Premise: This series takes the familiar reincarnation setup and twists it into something refreshing. Instead of following a typical hero’s journey, it centers on a character who wakes up in the body of a supposed villainess. The hook is simple yet effective: not all villains are truly evil, and sometimes second chances mean rewriting your own...",
+      "score": 100,
+      "upvotes": 6,
+      "url": "https://anilist.co/review/30526"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Not Your Typical Reincarnation Story",
+    "romaji": "Heunhan Binguimurin Jul Aratda",
+    "native": "흔한 빙의물인 줄 알았다",
+    "url": "https://anilist.co/manga/164599",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx164599-2EwBPn119ZPX.jpg",
+    "accepted_aliases": [
+     "Not Your Typical Reincarnation Story",
+     "Heunhan Binguimurin Jul Aratda",
+     "I Thought It's a Common Possession",
+     "Une réincarnation presque ordinaire",
+     "Edith – Keine gewöhnliche Wiedergeburt"
+    ],
+    "mangadex_id": "aa4774a1-1ffc-4bc4-88f5-042a6d329f7b"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 30661,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 12827,
+    "average_score": 82,
+    "genres": [
+     "Comedy"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2005 to 2012"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30661-MqRCLWra41nS.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] is depressed. Very depressed. He's certifiably suicidal, but he’s also the beloved schoolteacher of a class of unique students, each charming in her own way: The stalker. The shut-in. The obsessive-compulsive. The girl who comes to class every day with strange bruises. And [character], the most optimistic girl in the world, who knows that every cloud has a silver lining. For all of them, it's a special time, when the right teacher can have a lasting positive effect on their lives. But is that teacher [character], a.k.a. [character], who just wants to find the perfect place to die?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Satire",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Teacher",
+       "rank": 98,
+       "spoiler": false
+      },
+      {
+       "name": "Philosophy",
+       "rank": 95,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Meta",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Ensemble Cast",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Parody",
+       "rank": 89,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Female Cast",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "Anachronism",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Episodic",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Suicide",
+       "rank": 72,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 72,
+       "spoiler": true
+      },
+      {
+       "name": "Dissociative Identities",
+       "rank": 71,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Kouji Kumeta",
+       "native": "久米田康治",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Nozomu Itoshiki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b3169-brSagWOQuVZp.png"
+      },
+      {
+       "name": "Kafuka Fuura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b3170-shJQMFp3PEOF.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Chiri Kitsu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b3745-5QichomkJKHx.jpg"
+      },
+      {
+       "name": "Kiri Komori",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b3385-afbJlQaoxSut.png"
+      },
+      {
+       "name": "Matoi Tsunetsuki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b3587-0WZK8cmHZFuu.png"
+      },
+      {
+       "name": "Tarou Sekiutsu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b3746-7jSua7MxXWQ6.jpg"
+      },
+      {
+       "name": "Nami Hitou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b6849-WLuVo4tkAkYc.png"
+      },
+      {
+       "name": "Abiru Kobushi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b3747-QnBKvgWaaOdC.png"
+      },
+      {
+       "name": "Meru Otonashi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b3588-Mm3UzYpI8yvZ.png"
+      },
+      {
+       "name": "Harumi Fujiyoshi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b6850-yO0aHKprcbQu.png"
+      },
+      {
+       "name": "Chie Arai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b3417-9c1Y6bgYCBpQ.png"
+      },
+      {
+       "name": "Ai Kaga",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b8406-PFlfZeNiBMFP.png"
+      },
+      {
+       "name": "Kaere Kimura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b3768-1n0kUt8sQ7eW.png"
+      },
+      {
+       "name": "Rin Itoshiki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b4960-rnbQsiMjALKM.png"
+      },
+      {
+       "name": "Mikoto Itoshiki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b8603-0LtvsyfjzBeL.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "One of the greatest endings to a story I have ever read.",
+      "excerpt": "_Thank you, Shaft._\n\n[character] Fu’ura is an angel\n\nFrom the very first episode, you know that [character] is special. When the rest of the characters are introduced, you know that something weird is going on with [character]. Why is she the only one with a pen name? Why is she seemingly more important than the other girls? After finishing the show and analyzing the openings (especially the Goku OP), you may...",
+      "score": 100,
+      "upvotes": 69,
+      "url": "https://anilist.co/review/14651"
+     },
+     {
+      "cost": 25,
+      "summary": "A Beautiful Spiral Into Absurdity and Self Awareness",
+      "excerpt": "[title] is a manga that’s almost impossible to describe in simple words. It’s a unique blend of comedy, embarrassment, intelligence, and, at times, even fatigue. At first glance, it appears to be a dark comedy about a hopeless pessimistic teacher who finds despair everywhere. However, as you delve deeper into the story, it reveals itself to be much more than just a comedy manga....",
+      "score": 90,
+      "upvotes": 16,
+      "url": "https://anilist.co/review/31132"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Sayonara, Zetsubou-Sensei",
+    "romaji": "Sayonara Zetsubou Sensei",
+    "native": "さよなら絶望先生",
+    "url": "https://anilist.co/manga/30661",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30661-MqRCLWra41nS.jpg",
+    "accepted_aliases": [
+     "Sayonara, Zetsubou-Sensei",
+     "Sayonara Zetsubou Sensei",
+     "Farewell Mr. Despair",
+     "Sayonara Monsieur Désespoir"
+    ],
+    "mangadex_id": "ef25dabb-969e-4a87-b854-b15a53b9209f"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 106101,
+   "source": "fallback",
+   "tier": "random",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 46,
+    "average_score": null,
+    "genres": [
+     "Comedy",
+     "Ecchi"
+    ],
+    "demographic": [],
+    "release": "2018 to 2019"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx106101-l9FWmEhskEiW.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "The stories of a new female teacher that only wears a bra on her upper body."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Teacher",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Poyo Shinya",
+       "native": "新矢歩世",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Oshiete, Bra Sensei",
+    "romaji": "Oshiete, Bra Sensei",
+    "native": "教えて★ブラジャー先生",
+    "url": "https://anilist.co/manga/106101",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx106101-l9FWmEhskEiW.jpg",
+    "accepted_aliases": [
+     "Oshiete, Bra Sensei",
+     "Oshiete Buraja Sensei",
+     "Teach me! Bra Teacher"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  }
+ ],
+ "choices": [
+  {
+   "i": 175451,
+   "n": "Gal Maid & Villainess: Only Milady's Happy End Will Win!",
+   "p": 3195,
+   "y": 2024,
+   "o": "manga",
+   "r": "Gal Maid to Akuyaku Reijou: Ojoo-sama no Happy End shika Katan!",
+   "a": [
+    "Gyaru Maid to Akuyaku Reijou: Ojoo-sama no Happy End shika Katan!",
+    "Akuyaku Reijou to Gyaru Maid",
+    "Villainess & GALmaid",
+    "Gal Maid to Akuyaku Reijou",
+    "Gal Maid & Villainess",
+    "Gyaru Maid to Akuyaku Reijou",
+    "Gyaru Maid to Akuyaku Reijou: Ojou-sama no Happy End shika Katan!"
+   ]
+  },
+  {
+   "i": 198022,
+   "n": "The Cruelty of Salvation",
+   "p": 1664,
+   "y": 2025,
+   "o": "manhwa",
+   "r": "Guwon, Geu Janhokame Daehayeo",
+   "a": [
+    "Salvation About its Cruelty",
+    "Cruel Salut"
+   ]
+  },
+  {
+   "i": 106101,
+   "n": "Oshiete, Bra Sensei",
+   "p": 46,
+   "y": 2018,
+   "o": "manga",
+   "a": [
+    "Oshiete Buraja Sensei",
+    "Teach me! Bra Teacher"
+   ]
+  }
+ ]
+}

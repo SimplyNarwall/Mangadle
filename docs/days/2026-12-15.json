@@ -1,0 +1,1571 @@
+{
+ "date": "2026-12-15",
+ "number": 35,
+ "reviewed": false,
+ "rebuilds": 0,
+ "start_points": 1000,
+ "built_at": "2026-12-15",
+ "titles": [
+  {
+   "anilist_id": 132093,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 18229,
+    "average_score": 76,
+    "genres": [
+     "Action",
+     "Drama",
+     "Supernatural"
+    ],
+    "demographic": [],
+    "release": "2021, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx132093-GLS3FWShrQPV.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "The world is in constant turmoil, with constant wars breaking out between [title] and Villains. Gifted with supernatural abilities, one lone girl sets out on a bloody path for revenge against the injustices of the world she lives in. With the constant clashes between titans, no one is safe. If no one is willing to protect the innocent, who are the real [title], and who are the real villains? What truly separates one from the other?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Female Protagonist",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Revenge",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 87,
+       "spoiler": false
+      },
+      {
+       "name": "Anti-Hero",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Super Power",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Superhero",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Martial Arts",
+       "rank": 71,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Kkulbeol",
+       "native": "꿀벌",
+       "role": "Story"
+      },
+      {
+       "name": "Beolkkul",
+       "native": "벌꿀",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Ihwa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b232113-jvPCgsFTNvLE.jpg"
+      },
+      {
+       "name": "Engen",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b252729-zzdoY66fZntM.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Victoria",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b244578-lbTpeT85oEDp.png"
+      },
+      {
+       "name": "Rachel Sinclair",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b308061-BUt65BpID7Vm.jpg"
+      },
+      {
+       "name": "Hecate",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b328670-WrAGqNolGhgO.png"
+      },
+      {
+       "name": "Jeremy Bernstein",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b334873-uqiwExhBWKTG.jpg"
+      },
+      {
+       "name": "Chain Windseer",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b328674-Az9yGmRQdUN5.png"
+      },
+      {
+       "name": "Padrius Encilion",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b328676-Q1crekr2phzF.jpg"
+      },
+      {
+       "name": "Baekji",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b334872-6eK4fJEY3T5r.jpg"
+      },
+      {
+       "name": "Resa Roanoke",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b328675-vAhjwnTlmkBf.png"
+      },
+      {
+       "name": "Ijincheon",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b334866-aIL3lxdv8J6y.png"
+      },
+      {
+       "name": "Muine Langjer",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b334868-SzB3Us5Mnmuc.jpg"
+      },
+      {
+       "name": "Nenya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b338736-6E5iLZ9mskMv.jpg"
+      },
+      {
+       "name": "Saulcai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b334875-XFvYxWHrCg8n.jpg"
+      },
+      {
+       "name": "Rebecca Bernstein",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b334869-CVHs2H2skNAx.jpg"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Hero Killer",
+    "romaji": "Hero Killer",
+    "native": "히어로 킬러",
+    "url": "https://anilist.co/manga/132093",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx132093-GLS3FWShrQPV.jpg",
+    "accepted_aliases": [
+     "Hero Killer",
+     "La asesina de héroes"
+    ],
+    "mangadex_id": "163306e6-1700-42a4-882f-26db124cbec2"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 100557,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 29328,
+    "average_score": 78,
+    "genres": [
+     "Drama",
+     "Psychological",
+     "Slice of Life"
+    ],
+    "demographic": [],
+    "release": "2016 to 2022"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx100557-55nghYjyfP4i.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "That day, she was abducted. But to her, that abduction was a ray of hope -- the beginning of a new life. The girl promises to marry her abductor, and the abductor offers plenty of \"[title].\" This is the story of an abductor and his victim... How could it be so warm?\n\nNote: Chapter count includes one bonus chapter."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Denpa",
+       "rank": 97,
+       "spoiler": true
+      },
+      {
+       "name": "Rehabilitation",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 91,
+       "spoiler": true
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Crime",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Bullying",
+       "rank": 81,
+       "spoiler": true
+      },
+      {
+       "name": "Philosophy",
+       "rank": 78,
+       "spoiler": false
+      },
+      {
+       "name": "Suicide",
+       "rank": 73,
+       "spoiler": true
+      },
+      {
+       "name": "Found Family",
+       "rank": 71,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Hakuri",
+       "native": "はくり",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Sachi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b132917-Cew6eyGH8ylK.png"
+      },
+      {
+       "name": "Onii-san",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b132916-Xzls2D5wem1j.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Hijiri Matsubase",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b167944-jvHbvG68CJEg.png"
+      },
+      {
+       "name": "Ryotarou Yashiro",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b175960-LNfnuXYGqkHz.png"
+      },
+      {
+       "name": "Miho Satou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b175959-0ilfacdpeKFB.png"
+      },
+      {
+       "name": "Tsugumi Hitotsugi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b191137-Kcc352LSGdDg.png"
+      },
+      {
+       "name": "Shin Katagiri",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b175961-jqWwLy0m3y7e.png"
+      },
+      {
+       "name": "Sachi's Mother",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b175962-kP4RTsB9pncM.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "It's a story that I wasn't really expecting, it was so much more than that.",
+      "excerpt": "_(Review was written after reading 39 chapters)_\n\nThe description for it was not helping as well. It was not that appealing as I'm not a fan of relationships established around abuse or forced affection. The description gave me this preconceived notion that it's just another yandere manga centered around an obsessive relationship. Contrary to my expectations, it didn't happen. I was expecting the...",
+      "score": 94,
+      "upvotes": 152,
+      "url": "https://anilist.co/review/6455"
+     },
+     {
+      "cost": 25,
+      "summary": "A dreadful story of a toxic relationship between a young girl and her kidnapper",
+      "excerpt": "If you know me, you know just how much I love psychological-horror and, if you knew that, you will also know just how much I'm loving this manga. Let me tell you about it.\n\nDescription\n\nThe manga I'm reviewing today is called _Sachi-Iro no One Room_, or _One Room of Happiness_ for the english speaking folks.\n\nIt's current year. The news on TV is talking about a girl that has been recently...",
+      "score": 90,
+      "upvotes": 56,
+      "url": "https://anilist.co/review/17651"
+     },
+     {
+      "cost": 25,
+      "summary": "A Kafkaesque tragedy about a complacent society",
+      "excerpt": "[title] is a manga following the tragedy that is the life of Sacchi due to an uncaring and complaisant society while tackling the absurd bureaucracy of the modern world.\n\nSacchi the main protagonist of this world escaped with her alleged stalker because she had enough of the abuse she endured in her home. She went missing for days and it was officially announced by the police that...",
+      "score": 90,
+      "upvotes": 31,
+      "url": "https://anilist.co/review/21038"
+     }
+    ]
+   },
+   "answer": {
+    "title": "One Room of Happiness",
+    "romaji": "Sachi-iro no One Room",
+    "native": "幸色のワンルーム",
+    "url": "https://anilist.co/manga/100557",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx100557-55nghYjyfP4i.jpg",
+    "accepted_aliases": [
+     "One Room of Happiness",
+     "Sachi-iro no One Room",
+     "Sachiiro no One Room",
+     "Pokój w kolorach szczęścia",
+     "Una Habitación del Color de la Felicidad",
+     "Color of Happiness",
+     "Una stanza di felicità",
+     "Pokoj v barvách štěstí",
+     "A Little Room for Hope"
+    ],
+    "mangadex_id": "8483f361-a149-463d-aada-61fa1d94ff7d"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 41652,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 17682,
+    "average_score": 77,
+    "genres": [
+     "Comedy",
+     "Sports"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2008 to 2014"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx41652-GXnIbmI4lUoM.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "When incoming first-year student [character] joins the Seirin High [title] team, he meets [character], a mysterious boy who’s plain beyond words. But [character]’s in for the shock of his life when he learns that the practically invisible [character] was once a member of “the Miracle Generation”— the undefeated legendary team—and he wants [character]’s help taking down each of his old teammates!\n\nNote: Includes one extra chapter."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "School",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Basketball",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Super Power",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "School Club",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 60,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Tadatoshi Fujimaki",
+       "native": "藤巻忠俊",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Tetsuya Kuroko",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b18769-1SOeKdgkjBef.png"
+      },
+      {
+       "name": "Taiga Kagami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b18770-iLAk9O3GGUvN.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Daiki Aomine",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b36820-bW2c6TbIqgKO.jpg"
+      },
+      {
+       "name": "Seijuurou Akashi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b42038-3xNprwetDcl1.jpg"
+      },
+      {
+       "name": "Ryouta Kise",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b21332-aPRs1Xq7ZHoV.jpg"
+      },
+      {
+       "name": "Shintarou Midorima",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b22253-PwE3Kv3nSA44.jpg"
+      },
+      {
+       "name": "Atsushi Murasakibara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b36976-fVmQY9GqvHHa.png"
+      },
+      {
+       "name": "Satsuki Momoi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b36821-8vtlTiKYRNVz.jpg"
+      },
+      {
+       "name": "Teppei Kiyoshi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b45975-zylmDribWTAi.png"
+      },
+      {
+       "name": "Kazunari Takao",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b53563-6ZzDEnRCQQTR.jpg"
+      },
+      {
+       "name": "Junpei Hyuuga",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b22254-d5wfloxjDwIJ.png"
+      },
+      {
+       "name": "Riko Aida",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b21331-OmWP2h7Y9yKq.jpg"
+      },
+      {
+       "name": "Shun Izuki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b22251-suyrYFjsIVPk.jpg"
+      },
+      {
+       "name": "Yukio Kasamatsu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b42804-BDkgumv9Dccp.jpg"
+      },
+      {
+       "name": "Tetsuya #2",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b149830-9buSJJNsdySH.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Rough around the edges, but that's just a part of its charm",
+      "excerpt": "This review is spoiler free.\nDisclaimer: I rate manga here based on how well I think they compare to other manga, not just based on enjoyment- so a manga that I find to be average but still a decent read will be around a 50, 60s and 70s are a bit above average, etc. Don't let my 80 score make you think I consider this a bad manga- it's very, very good.\n\n[title]'s appeal, in my...",
+      "score": 80,
+      "upvotes": 12,
+      "url": "https://anilist.co/review/18194"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Kuroko's Basketball",
+    "romaji": "Kuroko no Basket",
+    "native": "黒子のバスケ",
+    "url": "https://anilist.co/manga/41652",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx41652-GXnIbmI4lUoM.png",
+    "accepted_aliases": [
+     "Kuroko's Basketball",
+     "Kuroko no Basket",
+     "Kuroko no Basuke",
+     "The Basketball Which Kuroko Plays",
+     "O Basquete de Kuroko",
+     "Kuroko’nun Basketbolu",
+     "Kuroko's Basket",
+     "Kuroko’s Basketball Replace PLUS",
+     "Kuroko no Basket: Replace Plus",
+     "Kuroko's Basketball: Replace Plus",
+     "Kuroko’s Basketball"
+    ],
+    "mangadex_id": "f8e41a48-5ca9-41e3-94a7-a1379a4fda62"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 99057,
+   "source": "fallback",
+   "tier": "random",
+   "revealed": {
+    "origin": "manga",
+    "format": "oneshot",
+    "popularity": 268,
+    "average_score": 58,
+    "genres": [
+     "Romance",
+     "Supernatural"
+    ],
+    "demographic": [],
+    "release": "2017"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx99057-zhHe7vj2JDyO.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "About a vampire with peculiar taste."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Vampire",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Boys' Love",
+       "rank": 75,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Chise Ogawa",
+       "native": "緒川千世",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Akujiki no Dinner",
+    "romaji": "Akujiki no Dinner",
+    "native": "悪食のディナー",
+    "url": "https://anilist.co/manga/99057",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx99057-zhHe7vj2JDyO.jpg",
+    "accepted_aliases": [
+     "Akujiki no Dinner",
+     "Bitter Relevé",
+     "Bitter Releve",
+     "Wormwood Dinner"
+    ],
+    "mangadex_id": "498ee137-2448-4ff7-b518-477d14473da1"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 30003,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 110665,
+    "average_score": 88,
+    "genres": [
+     "Drama",
+     "Mystery",
+     "Psychological",
+     "Sci-Fi",
+     "Thriller"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "1999 to 2006"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30003-E84fwIh22LAQ.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Humanity, having faced extinction at the end of the 20th [title], would not have entered the new millennium if it weren't for them. In 1969, during their youth, they created a symbol. In 1997, as the coming disaster slowly starts to unfold, that symbol returns. This is the story of a group of boys who try to save the world.\n\nFor [character], a simple convenience store manager who once dreamed of becoming a rock 'n' roll musician, a host of memories from his past come rushing back when one of his childhood friends mysteriously commits suicide. Could this new death be related to the rise of a bizarre new cult that's been implicated in several other murders and disappearances? Determined to dig deeper, [character] reunites with some of his old buddies in the hope of learning the truth behind it all."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Ensemble Cast",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Politics",
+       "rank": 93,
+       "spoiler": true
+      },
+      {
+       "name": "Dystopian",
+       "rank": 91,
+       "spoiler": true
+      },
+      {
+       "name": "Achronological Order",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Conspiracy",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Cult",
+       "rank": 89,
+       "spoiler": false
+      },
+      {
+       "name": "Fugitive",
+       "rank": 88,
+       "spoiler": true
+      },
+      {
+       "name": "Pandemic",
+       "rank": 84,
+       "spoiler": true
+      },
+      {
+       "name": "Time Skip",
+       "rank": 83,
+       "spoiler": true
+      },
+      {
+       "name": "Post-Apocalyptic",
+       "rank": 83,
+       "spoiler": true
+      },
+      {
+       "name": "Terrorism",
+       "rank": 82,
+       "spoiler": true
+      },
+      {
+       "name": "Found Family",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Detective",
+       "rank": 72,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Naoki Urasawa",
+       "native": "浦沢直樹",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Kenji Endou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b3442-QdMHJOKv2Xos.jpg"
+      },
+      {
+       "name": "Tomodachi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/14314.jpg"
+      },
+      {
+       "name": "Kanna Endou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b9730-TxluI1UEBU7z.png"
+      },
+      {
+       "name": "Chouji Ochiai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b6004-wCseNjnRhze8.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Kiyoshi Sada",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b27225-QpEecsXnRXN9.png"
+      },
+      {
+       "name": "Kyoko Koizumi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b38517-n5kpQXOpS9md.jpg"
+      },
+      {
+       "name": "Yukiji Setoguchi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b7271-KUHwm99LY43L.png"
+      },
+      {
+       "name": "Yoshitsune Minamoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b20072-XbBJ07We3l6t.png"
+      },
+      {
+       "name": "Kyuutarou Kaminaga",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b8116-O9ZZj9EYrEFq.png"
+      },
+      {
+       "name": "Shouhei Chouno",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b34846-z2KDwk96BZ1g.png"
+      },
+      {
+       "name": "Hattori",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b21461-g4aMXr9l12QD.png"
+      },
+      {
+       "name": "Maruo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b26415-UscLxuyXVpbD.png"
+      },
+      {
+       "name": "Saburou Kido",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b82557-0KGD3637dTj6.png"
+      },
+      {
+       "name": "Manjoume Inshuu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b38515-sTwTG2KY7jkL.png"
+      },
+      {
+       "name": "Kiriko Endou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b29789-cOM1CFMGaF0I.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "It's time to take back the symbol.",
+      "excerpt": "The progressive occurrences of the past always have some sort of relation to the modernized present. Respectively, today’s present is the cumulative source of the unexpected future. And with a perplexing hypothesis like this, Naoki Urasawa’s _20th [title] Boys_ utilizes this conception to its fullest potential. With a deceptive narrative that consistently jumbles the events of the nostalgic past,...",
+      "score": 91,
+      "upvotes": 174,
+      "url": "https://anilist.co/review/9385"
+     },
+     {
+      "cost": 25,
+      "summary": "The ending sucks but that shouldn't stop you from reading this great series from one of the best mangaka period.",
+      "excerpt": "It took 8 chapters of Monster for me to absolutely fall in love with Naoki Urasawa’s works. So after reading Monster I just had to read [title] and Pluto right after. Is it perfect? No. Let me address my issues with this manga.\nThe first problem is that it’s way too long. It’s about 100 more chapters than Monster and it just didn’t need to be.\nSome of the plotlines feel like pointless...",
+      "score": 91,
+      "upvotes": 82,
+      "url": "https://anilist.co/review/5279"
+     },
+     {
+      "cost": 25,
+      "summary": "Who is the Man behind the Mask?",
+      "excerpt": "Disclaimer: This Review will not be Spoiler-free, it will contain parts which spoil major or minor plot points in the story of [title] so please read with caution.\n\nStory Synopsis: \n\n[title] is the story about a group of friends which write a book the so called \"Book of Prophecy\", in this book they note every major event which will eventually lead to the demise of humanity in...",
+      "score": 100,
+      "upvotes": 48,
+      "url": "https://anilist.co/review/18324"
+     }
+    ]
+   },
+   "answer": {
+    "title": "20th Century Boys",
+    "romaji": "20 Seiki Shounen",
+    "native": "20世紀少年",
+    "url": "https://anilist.co/manga/30003",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30003-E84fwIh22LAQ.jpg",
+    "accepted_aliases": [
+     "20th Century Boys",
+     "20 Seiki Shounen",
+     "Nijuu Seiki Shounen",
+     "Nijuusseiki Shounen",
+     "20thCB",
+     "20th Century Boys - Chłopaki z dwudziestego wieku"
+    ],
+    "mangadex_id": "ad06790a-01e3-400c-a449-0ec152d6756a"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 111037,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 2238,
+    "average_score": 65,
+    "genres": [
+     "Comedy",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Shoujo"
+    ],
+    "release": "2019"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx111037-BodjulxcVsZE.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "College student [character] isn’t a big guy–he’s thin and kinda scrawny, and he’s a little self-conscious about it. When he bumps into Rubi-san, a totally cut lady who can haul massive logs around, he thinks she’s the epitome of macho coolness. And it’s more than just admiration or even envy–he’s immediately smitten by her! Watch slight [character] chase after the buff and sexy Rubi in this charming modern love story."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Heterosexual",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Fitness",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Urban",
+       "rank": 70,
+       "spoiler": false
+      },
+      {
+       "name": "College",
+       "rank": 70,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Amesuke Ano",
+       "native": "亜乃アメ助",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Ruby",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b331146-LhZcwC4jMjjn.png"
+      },
+      {
+       "name": "Daria",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b331145-iIlcnDJtVlYS.png"
+      }
+     ],
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "The Muscle Girl Next Door",
+    "romaji": "Tonari no Kinniku Joshi",
+    "native": "となりの筋肉女子",
+    "url": "https://anilist.co/manga/111037",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx111037-BodjulxcVsZE.png",
+    "accepted_aliases": [
+     "The Muscle Girl Next Door",
+     "Tonari no Kinniku Joshi",
+     "Nearby muscle girl",
+     "Muscle Girl x Tsundere Boy",
+     "My Neighbor the Muscle Girl",
+     "Nearby Muscle Girl",
+     "Kin'niku joshi to tsundere danshi",
+     "Tonari no kin'niku joshi"
+    ],
+    "mangadex_id": "e7967df8-5f36-4594-bd62-9f0ec259af58"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 171289,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 8206,
+    "average_score": 74,
+    "genres": [
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Josei"
+    ],
+    "release": "2023, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx171289-Km1MAMrFmiax.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "A lolita boy and a punk girl form a fashion-forward bond without realizing they already know each other from work!\n\nThere are two sides to every working adult: one they show when they’re on the job, and one they show when they’re off the clock. For coworkers [character] and [character], this holds doubly true. Outside the office, these fashionistas don outfits that metamorphose them into completely different people!\n\nSo what happens when they form a connection after hours…without recognizing who the other person is?\n\nNote: Won 10th place in the Next Manga Award 2026 Web Manga Category."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Crossdressing",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Femboy",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Office",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "LGBTQ+ Themes",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Work",
+       "rank": 78,
+       "spoiler": false
+      },
+      {
+       "name": "Tomboy",
+       "rank": 75,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Shinnosuke Kanazawa",
+       "native": "金沢真之介",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Akira Hanku",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b305256-0IxcZn8ye4e6.png"
+      },
+      {
+       "name": "Soutaro Amata",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b305247-Ui1oSgQAdELi.png"
+      }
+     ],
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "On and Off: Work-Life Imbalance",
+    "romaji": "Kaisha to Shiseikatsu: On to Off",
+    "native": "会社と私生活－オンとオフ－",
+    "url": "https://anilist.co/manga/171289",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx171289-Km1MAMrFmiax.jpg",
+    "accepted_aliases": [
+     "On and Off: Work-Life Imbalance",
+     "Kaisha to Shiseikatsu: On to Off",
+     "Company and Private Life -On and Off-",
+     "Trabajo y Vida Privada On/Off",
+     "Secret Life of Corporate Flowers: On & Off",
+     "Kaisha To Shiseikatsu",
+     "Company and Private Life",
+     "On and Off",
+     "Secret Life of Corporate Flowers"
+    ],
+    "mangadex_id": "88949f72-43b8-48af-94a0-dc639e44be07"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 53571,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 14942,
+    "average_score": 82,
+    "genres": [
+     "Drama",
+     "Psychological",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2010 to 2015"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx53571-7EjpSQ9lOosx.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "The story of an orphanage, the children who live in it, and the beat-up old Nissan [title] 1200 which provides them with a means of escape from their boring everyday lives.\n\nNote: Winner of the Best Manga of the Year award at the 2016 Shogakukan Manga Awards."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Family Life",
+       "rank": 98,
+       "spoiler": false
+      },
+      {
+       "name": "Ensemble Cast",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Child Cast",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "Estranged Family",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 80,
+       "spoiler": true
+      },
+      {
+       "name": "Autobiographical",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Adoption",
+       "rank": 73,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Taiyou Matsumoto",
+       "native": "松本大洋",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Haruo Yano",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b48357-xK04fDAbpGTW.png"
+      },
+      {
+       "name": "Sei Yamashita",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b48361-J6jBobmdTDkQ.jpg"
+      },
+      {
+       "name": "Megumu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/59937.jpg"
+      },
+      {
+       "name": "Junsuke",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/48359.jpg"
+      },
+      {
+       "name": "Kenji Itou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/49857.jpg"
+      },
+      {
+       "name": "Kiiko",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b244593-gMlUiK7sZhaC.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Makio",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b183881-hNAimByqmdKi.png"
+      },
+      {
+       "name": "Tarou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg"
+      },
+      {
+       "name": "Minoru Adachi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b244595-Up43Kqon7bUB.png"
+      },
+      {
+       "name": "Shousuke",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg"
+      },
+      {
+       "name": "Asako Itou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "The Empathy Owed to the Impressionable",
+      "excerpt": "The Empathy Owed to the Impressionable\n\n[title], like many of Matsumoto’s works, strikes a balance between an endearing comedy and a pervasively somber character drama. It is probably the most concentrated of his works in combining these two aspects, and it uses them to aid each other the most effectively. Ping pong is more thematically concerned, exploring the idea of coming of age from a variety...",
+      "score": 100,
+      "upvotes": 54,
+      "url": "https://anilist.co/review/16159"
+     },
+     {
+      "cost": 25,
+      "summary": "A beautiful journey of the ones who we always neglect, overcoming those inequalities.",
+      "excerpt": "This is my second work from Taiyo Matsumoto and so far he has been absolutely stellar to keep up with as a mangaka, my feelings on Matsumoto have definitely brightened far higher than I could have imagined so alas, this will be my note on the manga \"[title]\" by Taiyo Matsumoto. If there was one word to describe [title] then it would be \"melancholic\". The manga is about the journey of a group of...",
+      "score": 85,
+      "upvotes": 19,
+      "url": "https://anilist.co/review/13106"
+     },
+     {
+      "cost": 25,
+      "summary": "[title] displays a unique vision and deftly navigates strong emotions, but falls short of something greater.",
+      "excerpt": "If there is anything I have noticed while reading many stories, it's that authors often struggle to really flesh out any sort of younger character. I'm sure the annoying and shallowly written kid is a familiar trope for most people, which feels strange considering we all once were children after all.\n\nTaiyō Matsumoto's _Sunny_ does not have this problem at all, which rather subverted my...",
+      "score": 80,
+      "upvotes": 6,
+      "url": "https://anilist.co/review/18575"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Sunny",
+    "romaji": "Sunny",
+    "native": "Sunny",
+    "url": "https://anilist.co/manga/53571",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx53571-7EjpSQ9lOosx.png",
+    "accepted_aliases": [
+     "Sunny",
+     "Sani"
+    ],
+    "mangadex_id": "1f42f9f9-b9bb-45db-b174-f30f746e0cf6"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 156656,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 13950,
+    "average_score": 65,
+    "genres": [
+     "Drama",
+     "Mystery"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2022 to 2023"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx156656-GQDIOJyf1cmV.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] is a middle schooler who loses his memory in an accident. He is able to safely reunite with his [title], but is soon faced with a new shocking reality... What is going on with this [title]?!\n\nNote: Chapter count includes two one-shots included in vol. 6."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Tragedy",
+       "rank": 93,
+       "spoiler": true
+      },
+      {
+       "name": "Amnesia",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Family Life",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Time Loop",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 77,
+       "spoiler": false
+      },
+      {
+       "name": "Memory Manipulation",
+       "rank": 76,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Taizan 5",
+       "native": "タイザン5",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Tsubasa Ichinose",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b292177-WmSyxUGjQsVX.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Souta",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b312651-Xyd3uFEGIfBH.png"
+      },
+      {
+       "name": "Shiori Ichinose",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b292173-SUHBgWwAOVBu.png"
+      },
+      {
+       "name": "Kakeru Ichinose",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b292172-Op4irFZ9U5Km.png"
+      },
+      {
+       "name": "Minako Ichinose",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b292174-nLttKfpsjhoF.png"
+      },
+      {
+       "name": "Kozo Ichinose",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b292175-wFV5iDI9vtz6.png"
+      },
+      {
+       "name": "Sachie Ichinose",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b292176-artRK1pXCLjy.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "The [title] Sins of Taizan-san: Guilty yet a victim",
+      "excerpt": "Preface:#\n\nMangaka Taizan-5 debut in our beloved Weekly Shōnen Jump was received with high expectations. The young author began his career with _''A Story After Everything Went Well''_, a one-shot published in 2020, and soon afterwards published two other good one-shots;_''Hero Complex''_ and _''Kiss Shitai Otoko''_. But it was in 2021 that he achieved his first success, in his very first...",
+      "score": 50,
+      "upvotes": 45,
+      "url": "https://anilist.co/review/22645"
+     },
+     {
+      "cost": 25,
+      "summary": "Maybe the [character] [title]’s [title] Sins are the friends we made along the way",
+      "excerpt": "“Blood is thicker than water” is a phrase implying the biological familial bond is stronger and more important than other bonds. The implication isn’t the objective truth, yet families love to mention this quote. Asian households tend to have a lot of pressure due to society and their [title] members. They have to meet their parent's expectations and suppress their inner distress, causing the...",
+      "score": 40,
+      "upvotes": 21,
+      "url": "https://anilist.co/review/25787"
+     },
+     {
+      "cost": 25,
+      "summary": "This is why [title] therapy exists.",
+      "excerpt": "I dove into this blind, avoiding looking at the genres, rating, author or anything. Thus, when I saw the absurd premise revealed, I assumed it would be a funny gag manga with eccentric and goofy characters - not to mention the round and cartoonish character designs to go along with it. But over time, I started to realise what the manga really was. I noticed that the characters weren't that...",
+      "score": 90,
+      "upvotes": 10,
+      "url": "https://anilist.co/review/23120"
+     }
+    ]
+   },
+   "answer": {
+    "title": "The Ichinose Family's Deadly Sins",
+    "romaji": "Ichinose-ke no Taizai",
+    "native": "一ノ瀬家の大罪",
+    "url": "https://anilist.co/manga/156656",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx156656-GQDIOJyf1cmV.jpg",
+    "accepted_aliases": [
+     "The Ichinose Family's Deadly Sins",
+     "Ichinose-ke no Taizai",
+     "Grzechy rodziny Ichinose",
+     "Los pecados de la familia Ichinose"
+    ],
+    "mangadex_id": "7169795c-7df6-48bf-9cb2-d75f664ec858"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 69139,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 13291,
+    "average_score": 70,
+    "genres": [
+     "Action",
+     "Horror",
+     "Mystery",
+     "Psychological",
+     "Sci-Fi"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2011 to 2015"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx69139-Y93gvvx8kWxR.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] has been falsely accused and detained, along with delinquents from all over the Kanto region, in the juvenile correctional facility, Shouran Institute. [character] is as typical as a boy can get, so when he finds himself living in this violence-ridden prison, he can’t think of anything worse. His cellmates, [character], [character], and [character], are a cunning crew and soon [character] finds himself pulled into a feud going on in the prison. Then suddenly, a prison van crashes into the facility and what shambles out of the wreckage are flesh-eating zombies … and so the curtain is raised on this bone-chilling story of panic and horror …"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Zombie",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Survival",
+       "rank": 95,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Male Cast",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Prison",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Body Horror",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Anti-Hero",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Delinquents",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Gore",
+       "rank": 74,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yuu Kuraishi",
+       "native": "蔵石ユウ",
+       "role": "Story"
+      },
+      {
+       "name": "Kazu Inabe",
+       "native": "イナベカズ",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Gou Iwakura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b74043-8mtESqFQbUnu.jpg"
+      },
+      {
+       "name": "Masafumi Yoshioka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b73719-mNoRTpdsou3n.jpg"
+      },
+      {
+       "name": "Mitsuru Yamanoi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/74045.jpg"
+      },
+      {
+       "name": "Yoshiaki Maeda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b73709-81hNUUpAa5s3.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Shinpei Hanabata",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b233345-pP9Dsle6oYOR.png"
+      },
+      {
+       "name": "Yuuji Kasahara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b233346-N0G6vEONw6us.png"
+      },
+      {
+       "name": "Daisy Niinuma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b218849-0aueL22r1ZdG.png"
+      },
+      {
+       "name": "Kiyoharu Hitotsukabuto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b360996-6Pw2flDt66kZ.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Fort of Apocalypse",
+    "romaji": "Apocalypse no Toride",
+    "native": "アポカリプスの砦",
+    "url": "https://anilist.co/manga/69139",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx69139-Y93gvvx8kWxR.jpg",
+    "accepted_aliases": [
+     "Fort of Apocalypse",
+     "Apocalypse no Toride",
+     "Fortress of the Apocalypse"
+    ],
+    "mangadex_id": "5c06fd2d-a1ec-4405-8970-31db47b7ea52"
+   },
+   "review_notes": []
+  }
+ ],
+ "choices": [
+  {
+   "i": 99057,
+   "n": "Akujiki no Dinner",
+   "p": 268,
+   "y": 2017,
+   "o": "manga",
+   "a": [
+    "Bitter Relevé",
+    "Bitter Releve",
+    "Wormwood Dinner"
+   ]
+  },
+  {
+   "i": 111037,
+   "n": "The Muscle Girl Next Door",
+   "p": 2238,
+   "y": 2019,
+   "o": "manga",
+   "r": "Tonari no Kinniku Joshi",
+   "a": [
+    "Nearby muscle girl",
+    "Muscle Girl x Tsundere Boy",
+    "My Neighbor the Muscle Girl",
+    "Nearby Muscle Girl",
+    "Kin'niku joshi to tsundere danshi",
+    "Tonari no kin'niku joshi"
+   ]
+  },
+  {
+   "i": 171289,
+   "n": "On and Off: Work-Life Imbalance",
+   "p": 8206,
+   "y": 2023,
+   "o": "manga",
+   "r": "Kaisha to Shiseikatsu: On to Off",
+   "a": [
+    "Company and Private Life -On and Off-",
+    "Trabajo y Vida Privada On/Off",
+    "Secret Life of Corporate Flowers: On & Off",
+    "Kaisha To Shiseikatsu",
+    "Company and Private Life",
+    "On and Off",
+    "Secret Life of Corporate Flowers"
+   ]
+  }
+ ]
+}

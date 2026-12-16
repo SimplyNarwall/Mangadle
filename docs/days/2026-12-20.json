@@ -1,0 +1,1536 @@
+{
+ "date": "2026-12-20",
+ "number": 40,
+ "reviewed": false,
+ "rebuilds": 0,
+ "start_points": 1000,
+ "built_at": "2026-12-15",
+ "titles": [
+  {
+   "anilist_id": 140141,
+   "source": "fallback",
+   "tier": "random",
+   "revealed": {
+    "origin": "manga",
+    "format": "oneshot",
+    "popularity": 245,
+    "average_score": 63,
+    "genres": [
+     "Sci-Fi"
+    ],
+    "demographic": [
+     "Shoujo"
+    ],
+    "release": "1980"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx140141-QWSLVWQVFLH7.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Two scientists—one intersex, the other a tribal priest—meet on a space station orbiting Io; but they have met before and are destined to meet again.\n\nNotes: \nFirst published in the artbook \"Kingin Sagan (金銀砂岸)\" in 1980\n\nPublished in English as a part of the \"[title]\" manga anthology by Fantagraphics."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Reincarnation",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Tragedy",
+       "rank": 79,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Moto Hagio",
+       "native": "萩尾望都",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "A Drunken Dream",
+    "romaji": "Suimu",
+    "native": "酔夢",
+    "url": "https://anilist.co/manga/140141",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx140141-QWSLVWQVFLH7.jpg",
+    "accepted_aliases": [
+     "A Drunken Dream",
+     "Suimu",
+     "Un rêve ivre",
+     "A Drunken Dream and Other Stories"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 30591,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 12099,
+    "average_score": 76,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Shoujo"
+    ],
+    "release": "2003 to 2008"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30591-TupsoAZxJjg8.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "After blindly following the advice of fashion magazines and the like, [character] fails to win the eye of any guy. Convinced that a coach is needed (just like when she trained for softball), she recruits cute upperclassman [character] to instruct her on how to make herself more appealing. [character] agrees, with one catch: [character] had better not fall for him!\n\nNote: The last two volume, [title] -Enrenhen-, contains oneshots and side-stories of the series."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "School",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Tsundere",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 77,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Kazune Kawahara",
+       "native": "河原和音",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Haruna Nagashima",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/3601.jpg"
+      },
+      {
+       "name": "Yoh Komiyama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b3600-r7QAfa5cjz84.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Fumiya Tamura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/12551.jpg"
+      },
+      {
+       "name": "Yui Asaoka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/12760.jpg"
+      },
+      {
+       "name": "Mami Takahashi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/12759.jpg"
+      },
+      {
+       "name": "Asami Komiyama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/4059.jpg"
+      },
+      {
+       "name": "Akito Jouhou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/21139.jpg"
+      },
+      {
+       "name": "Leona Matsuzaka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/45399.jpg"
+      },
+      {
+       "name": "Miyabi Jouhou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/79947.jpg"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "High School Debut",
+    "romaji": "Koukou Debut",
+    "native": "高校デビュー",
+    "url": "https://anilist.co/manga/30591",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30591-TupsoAZxJjg8.png",
+    "accepted_aliases": [
+     "High School Debut",
+     "Koukou Debut",
+     "Osananajimi wa Gakunenchou",
+     "Enren Debut",
+     "Koukou Debut Enrenhen",
+     "Koko Debut"
+    ],
+    "mangadex_id": "854933f8-27de-4d65-afb6-3eed5dadeede"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 121753,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 12511,
+    "average_score": 66,
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2020, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx121753-vhvIdfxdaEdF.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "It’s brains over brawn in this new isekai adventure! One day when leaving work, a salaryman dies and is reborn in another world as the weak child of the noble [character] family. Using his “appraisal” skill, which lets him see the stats of others, young [character] recruits the best people to his side in order to turn his country around."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Isekai",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Magic",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Politics",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 70,
+       "spoiler": false
+      },
+      {
+       "name": "Reincarnation",
+       "rank": 66,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Natsumi Inoue",
+       "native": "井上菜摘",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Miraijin A",
+       "native": "未来人A",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Charlotte Wraith",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b305391-vO5F2BqZSbGe.png"
+      },
+      {
+       "name": "Lycia Plaid",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b319090-YexYdJH6ikmd.png"
+      },
+      {
+       "name": "Rietz Muses",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b305393-ThX9KabEJDpo.png"
+      },
+      {
+       "name": "Ars Louvent",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b305390-ryWildPYtuFi.png"
+      },
+      {
+       "name": "Rosell Kischa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b305392-hZK1X7s4Mnab.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Mireille Grangeon",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b326565-mRpgAHjj17ry.png"
+      },
+      {
+       "name": "Fam",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b326566-i5G5Cph4TSk5.jpg"
+      },
+      {
+       "name": "Raven Louvent",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b319091-zgjvgn8eoj4I.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "As a Reincarnated Aristocrat, I’ll Use My Appraisal Skill to Rise in the World",
+    "romaji": "Tensei Kizoku Kantei Skill de Nariagaru: Jakushou Ryouchi wo Uketsuidanode, Yuushuuna Jinzai wo Fuyashite Itara, Saikyou Ryouchi ni Natteta",
+    "native": "転生貴族、鑑定スキルで成り上がる ～弱小領地を受け継いだので、優秀な人材を増やしていたら、最強領地になってた～",
+    "url": "https://anilist.co/manga/121753",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx121753-vhvIdfxdaEdF.jpg",
+    "accepted_aliases": [
+     "As a Reincarnated Aristocrat, I’ll Use My Appraisal Skill to Rise in the World",
+     "Tensei Kizoku Kantei Skill de Nariagaru: Jakushou Ryouchi wo Uketsuidanode, Yuushuuna Jinzai wo Fuyashite Itara, Saikyou Ryouchi ni Natteta",
+     "Reincarnated as an Aristocrat with an Appraisal Skill",
+     "As a Reincarnated Aristocrat, I'll Use My Appraisal Skill to Rise in the World",
+     "Tensei Kizoku Kantei Skill de Nariagaru"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 80331,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 8927,
+    "average_score": 75,
+    "genres": [
+     "Comedy",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2012, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx80331-U0t9p1t8sudD.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Hi, my name is [character]. I’m a second year member of the art club at Tsukumori Junior High, and I need to vent: this club has a problem! Why the heck isn’t anyone besides me taking this seriously?! The club [character] doesn’t do anything but sleep all the time, Cole-chan never even shows up, and [character]-kun—oh, don’t get me started on him. All he does is draw and obsess over his “2D waifus.” What is this, the manga club?! Hmph, whatever. Not like I care. Sigh. He’s talented enough to win awards with a little effort—but uhm, don’t...don’t tell him I said that, though... Agh! Just how am I supposed to keep this club going?! Help me!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "School Club",
+       "rank": 95,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Drawing",
+       "rank": 72,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 60,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Muru Imigi",
+       "native": "いみぎむる",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Mizuki Usami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b82335-CNHqdKvXd4kI.png"
+      },
+      {
+       "name": "Subaru Uchimaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b82331-3XCkF5nDuVIc.png"
+      },
+      {
+       "name": "Colette",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89570-xZLYgFzTL6fQ.png"
+      },
+      {
+       "name": "Buchou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b87017-33rMafhUY4ry.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Maria Imari",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89571-gpACtZ697VFV.png"
+      },
+      {
+       "name": "Yumeko Tachibana",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89572-wU0N7txZTmJ4.png"
+      },
+      {
+       "name": "Moeka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b90092-kqTaH1BCPVBM.png"
+      },
+      {
+       "name": "Kaori Ayase",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b90098-QSWG1OWjB6zd.png"
+      },
+      {
+       "name": "Yuka Saeki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b140016-j09ahmioaMUP.png"
+      },
+      {
+       "name": "Shizuka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b90097-UsfwCS00KVc2.png"
+      },
+      {
+       "name": "Sayaka Honda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b90094-ryRGsbn2KHAU.png"
+      },
+      {
+       "name": "Chika Saeki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b140017-uAVHkuZBSyqR.png"
+      },
+      {
+       "name": "Koyama-sensei",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b90095-4lMJB8McDiI3.png"
+      },
+      {
+       "name": "Nonoka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b140018-FKx7hoPwUFbM.png"
+      },
+      {
+       "name": "Ryouko Kunigawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b90096-3obtsbvH7ZTA.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "This Art Club Has a Problem!",
+    "romaji": "Kono Bijutsubu ni wa Mondai ga Aru!",
+    "native": "この美術部には問題がある!",
+    "url": "https://anilist.co/manga/80331",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx80331-U0t9p1t8sudD.jpg",
+    "accepted_aliases": [
+     "This Art Club Has a Problem!",
+     "Kono Bijutsubu ni wa Mondai ga Aru!",
+     "There's a problem with this art club!",
+     "Kono Bijutsubu niwa Mondai ga Aru!",
+     "Konobi",
+     "Kono Bijutsu-bu ni wa Mondai ga Aru!",
+     "This Art Club has a Problem!"
+    ],
+    "mangadex_id": "348966d0-c807-45cf-9260-8adf006a9da6"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 85135,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 92388,
+    "average_score": 87,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2013 to 2014"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85135-11OOnyaqV71k.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Based on a one-shot that won the 80th Weekly Shounen Magazine Newbie Best Mangaka Award.\n\n[character] is a bully. When [character], a girl who can't hear, enters his elementary school class, she becomes their favorite target, and [character] and his friends goad each other into devising new tortures for her. But the children's cruelty goes too far. [character] is forced to leave the school, and [character] ends up shouldering all the blame. Six years later, the two meet again. Can [character] make up for his past mistakes, or is it too late?\n\nNote: Includes two extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Rehabilitation",
+       "rank": 98,
+       "spoiler": false
+      },
+      {
+       "name": "Language Barrier",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Bullying",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Disability",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "Time Skip",
+       "rank": 81,
+       "spoiler": true
+      },
+      {
+       "name": "School",
+       "rank": 77,
+       "spoiler": false
+      },
+      {
+       "name": "Suicide",
+       "rank": 72,
+       "spoiler": true
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 72,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 71,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yoshitoki Ooima",
+       "native": "大今良時",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Shouko Nishimiya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b80243-RzxE51iUU5eq.png"
+      },
+      {
+       "name": "Shouya Ishida",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b80491-NK6pxb6oH61P.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Naoka Ueno",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/124026-KcQmX7heg7im.jpg"
+      },
+      {
+       "name": "Yuzuru Nishimiya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89335-3fy5a7Qa9h9J.jpg"
+      },
+      {
+       "name": "Tomohiro Nagatsuka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/124035-Il86uF1hboRA.jpg"
+      },
+      {
+       "name": "Miyako Ishida",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/124030-YoZ0Drg5cHXX.jpg"
+      },
+      {
+       "name": "Maria Ishida",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/124031-ErVGKjxFH56V.jpg"
+      },
+      {
+       "name": "Miyoko Sahara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/124038-tmsS0TUxwx87.jpg"
+      },
+      {
+       "name": "Yaeko Nishimiya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/124037-3KFDLRIT66Bn.jpg"
+      },
+      {
+       "name": "Satoshi Mashiba",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/124034-94AX4zhTaQZB.jpg"
+      },
+      {
+       "name": "Takeuchi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b135851-7gmFc8ZB594q.jpg"
+      },
+      {
+       "name": "Kazuki Shimada",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b124039-gbt1fKyZRdBp.jpg"
+      },
+      {
+       "name": "Ito Nishimiya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/124036-smBYAumpnds2.jpg"
+      },
+      {
+       "name": "Miki Kawai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/124033-UThOFdQGZjq7.jpg"
+      },
+      {
+       "name": "Pedro",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b135852-mW3w0bGh7DFI.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Long story short: bully boy have grown up and now must face the consequences of his acts during his childhood.",
+      "excerpt": "Long story short: bully boy have grown up and now must face the consequences of his acts during his childhood school life. Simply put, a beautiful story about forgiveness, redemption, love, friendship, and maturing. Now, let's go to a more elaborate view on this masterpiece.\n\nFirst of all, I have a very strong bias towards bullying/redemption stories, and I don't plan (even remotely) to pretend...",
+      "score": 100,
+      "upvotes": 99,
+      "url": "https://anilist.co/review/6409"
+     },
+     {
+      "cost": 25,
+      "summary": "ASV has the greatest character writing I've ever read. A true emotional rollercoaster that'll leave you thinking.",
+      "excerpt": "[title] was (and is) my favorite film of all time, so when I went and read the source material, I wasn't surprised to find a truly outstanding manga. In [title], Yoshitaki Oima creates the most complex group of broken, confused, and beautiful characters that I've ever had the chance to read. The character writing is truly unbelievable Each character reflects each other in a...",
+      "score": 98,
+      "upvotes": 66,
+      "url": "https://anilist.co/review/10292"
+     },
+     {
+      "cost": 25,
+      "summary": "[title] Review (Minor Spoilers)",
+      "excerpt": "Ok this is my second review. And today I am talking about one of my favourite mangas of all time so far. I haven't read that much manga but I still want to talk about my favourites right now. An Silent Voice is definetly in my opinion a masterpiece. I also really like the movie but I personally have the opinion that the manga is better because it develops its characters better and has more...",
+      "score": 100,
+      "upvotes": 40,
+      "url": "https://anilist.co/review/11709"
+     }
+    ]
+   },
+   "answer": {
+    "title": "A Silent Voice",
+    "romaji": "Koe no Katachi",
+    "native": "聲の形",
+    "url": "https://anilist.co/manga/85135",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85135-11OOnyaqV71k.png",
+    "accepted_aliases": [
+     "A Silent Voice",
+     "Koe no Katachi",
+     "The Shape of Voice",
+     "A Voz do Silêncio",
+     "A Forma da Voz",
+     "Kształt twojego głosu",
+     "Sessizliğin Sesi",
+     "Němý hlas",
+     "Oblik glasa",
+     "Silhuett av en stemme"
+    ],
+    "mangadex_id": "4bde51e5-e420-45a4-98e9-7405bf2d59ff"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 41425,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 14453,
+    "average_score": 77,
+    "genres": [
+     "Action",
+     "Sports"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "1991 to 1999"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx41425-h4goOXcXI7yY.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "A seventeen-year-old boy with a white belt enters a karate tournament and shakes the foundations of Japan’s martial arts scene. As he effortlessly defeats his opponents, the world’s top fighters are left to ask: just who is this bizarrely strong young man, and what is he trying to achieve?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Martial Arts",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Revenge",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Male Cast",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Gore",
+       "rank": 80,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Keisuke Itagaki",
+       "native": "板垣恵介",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Baki Hanma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b10498-Ep1aY2liGmIA.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Yuujirou Hanma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b10499-yqTyqgrkbZfO.jpg"
+      },
+      {
+       "name": "Kaoru Hanayama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b10501-YXNA2kF1bi5X.png"
+      },
+      {
+       "name": "Jack Hammer",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b16875-F0oZJ4W0RTrH.jpg"
+      },
+      {
+       "name": "Doppo Orochi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b16261-LMY1cYT8oIt2.jpg"
+      },
+      {
+       "name": "Gouki Shibukawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b36384-NfIrmXgfE583.jpg"
+      },
+      {
+       "name": "Katsumi Orochi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b16290-iAf9m2jkUXWG.jpg"
+      },
+      {
+       "name": "Chiharu Shiba",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b20059-NOFYiEZQroVy.jpg"
+      },
+      {
+       "name": "Izo Motobe",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b82289-3TqgRoPdj23a.png"
+      },
+      {
+       "name": "Kozue Matsumoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/22281.jpg"
+      },
+      {
+       "name": "Gaia Nomura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b52037-fUbbDD0ssjLb.jpg"
+      },
+      {
+       "name": "Emi Akezawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/10500.jpg"
+      },
+      {
+       "name": "Kureha Shinogi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/19675.jpg"
+      },
+      {
+       "name": "Mitsunari Tokugawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n70493-aV5j7GtGBINZ.jpg"
+      },
+      {
+       "name": "Koushou Shinogi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b19674-fa5bG3mrVWzX.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "A Love Letter to [title]",
+      "excerpt": "The following is, even more than it is a review, a message of respect and awe to the incredible manga “[title]”. \n\nThe Review will be split into two main sections, Characterisation and Story and Motivation and Inspiration. The former of which will contain spoilers and the latter of which will be spoiler free, to act as a recommendation to those who have not yet read this amazing manga....",
+      "score": 100,
+      "upvotes": 57,
+      "url": "https://anilist.co/review/20871"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Baki the Grappler",
+    "romaji": "Grappler Baki",
+    "native": "グラップラー刃牙",
+    "url": "https://anilist.co/manga/41425",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx41425-h4goOXcXI7yY.png",
+    "accepted_aliases": [
+     "Baki the Grappler",
+     "Grappler Baki",
+     "Grappler Baki Remake",
+     "Baki Part 1"
+    ],
+    "mangadex_id": "ea3122bb-0c28-4669-8686-d6df1274512f"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 40552,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 21090,
+    "average_score": 80,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Psychological",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2005 to 2010"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx40552-cf6WGOEu9qyA.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Everything about college student [character] is average: grades, looks and his blasé outlook on life. So what happens when he awakens one day to a talking lizard, who informs him that there is a gigantic hammer in outer space, poised to split the Earth into pieces, and requests his allegiance in the fight against the forces of evil? Pretend it never happened! Unfortunately for [character], a little bit of coercion in the form of a super-powered princess prevents him from returning to his mediocre life-as-usual. \n\nIn the adventure of his lifetime, [character] will join forces with the unpredictable princess and seek out a motley crew of companions to fight back against an evil mage and his horrifyingly powerful homunculus before the Biscuit Hammer destroys the planet!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Coming of Age",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 80,
+       "spoiler": true
+      },
+      {
+       "name": "Ensemble Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Magic",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Cultivation",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Super Power",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Urban Fantasy",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Anti-Hero",
+       "rank": 74,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Satoshi Mizukami",
+       "native": "水上悟志",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Samidare Asahina",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b16482-gke68HdL61oQ.png"
+      },
+      {
+       "name": "Yuuhi Amamiya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b16483-vieYSyam6pbC.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Hangetsu Shinonome",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b18288-n56TT07NLdsV.png"
+      },
+      {
+       "name": "Mikazuki Shinonome",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b26041-xEkOGEOuChzG.png"
+      },
+      {
+       "name": "Noi Crezant",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b19435-2KSO6uNfVf2b.png"
+      },
+      {
+       "name": "Hisame Asahina",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b20831-XiXp53uTkoYd.png"
+      },
+      {
+       "name": "Yayoi Hakudou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b33197-OUOmZRXPCydC.png"
+      },
+      {
+       "name": "Taiyou Akane",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b41865-CQqZ6wBrHA2o.png"
+      },
+      {
+       "name": "Anima",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b38625-mAggSm1h8V9O.png"
+      },
+      {
+       "name": "Hanako Sorano",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b41870-q07sn8R8Jnua.png"
+      },
+      {
+       "name": "Tarou Kusakabe",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b35616-zmJ6n2dxp2DR.png"
+      },
+      {
+       "name": "Animus",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b30689-b1H6IYgbhGsW.png"
+      },
+      {
+       "name": "Hyou Shimaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b30775-QPuHx6P8O7gf.png"
+      },
+      {
+       "name": "Yukimachi Tsukishiro",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b41866-e89FSNkaQUrJ.png"
+      },
+      {
+       "name": "Akitani Inachika",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/41871.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Esta Mierda Es Tan Buena No Os Haceis Una Idea.",
+      "excerpt": "No soy un fan de los shonen de peleas. \n\nMe gustaban cuando era más joven,estaba obsesionado con Dragon Ball y me leí Bleach enterito, al igual que One Piece, pero desde hace unos años, desde que acabé el instituto, leer shonens de peleas no es lo mismo. Los niveles de poder me aburren como herramienta narrativa, las técnica de combate que usan no son realistas, los personajes secundarios no...",
+      "score": 100,
+      "upvotes": 28,
+      "url": "https://anilist.co/review/5872"
+     },
+     {
+      "cost": 25,
+      "summary": "Ao mesmo passo em que não é o que parece, não tenta esconder sua essência.",
+      "excerpt": "_Hoshi No Samidare_ ou _Lúcifer e o Martelo_, como foi lançado no Brasil, é um mangá _seinen_ que frenquentemente aborda a concepção do _shounen_ segundo uma intenção disruptiva e, diria eu, até recreativa. O direcionamento demográfico - no que diz respeito principalmente à faixa etária - transita em linhas tênues entre clichês consagrados em mangás de luta para o público infanto-juvenil e...",
+      "score": 77,
+      "upvotes": 17,
+      "url": "https://anilist.co/review/7032"
+     },
+     {
+      "cost": 25,
+      "summary": "A fun action series with emotional character beats and an unfortunate sense of humor.",
+      "excerpt": "_Lucifer and the Biscuit Hammer_ is, ultimately, a mixed bag full of parts that come together into an enjoyable but deeply flawed whole. The first half is tedious, full of gratuitous fan service and poorly-aged comedy, but it leads to an exciting, emotional second half that carries its weight and then some. It’s a series that, unless you find mid-2000s misogynistic jokes funny, will really have...",
+      "score": 75,
+      "upvotes": 7,
+      "url": "https://anilist.co/review/30677"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Lucifer and the Biscuit Hammer",
+    "romaji": "Hoshi no Samidare",
+    "native": "惑星のさみだれ",
+    "url": "https://anilist.co/manga/40552",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx40552-cf6WGOEu9qyA.png",
+    "accepted_aliases": [
+     "Lucifer and the Biscuit Hammer",
+     "Hoshi no Samidare",
+     "Wakusei no Samidare",
+     "The Lucifer and Biscuit Hammer",
+     "Lucifer BH",
+     "Lúcifer e O Martelo",
+     "Samidare - Lucifer and the biscuit hammer",
+     "Samidare"
+    ],
+    "mangadex_id": "6ebe8b8a-7bac-45f0-8652-4b9d52b95644"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 33438,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 24051,
+    "average_score": 75,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy",
+     "Romance",
+     "Sci-Fi"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2007 to 2010"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx33438-pBfMEC42XhCA.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "\"Save me!\" Those were [character]'s last words to her friend [character] before she mysteriously went missing. Now [character]'s on a quest to find her. He's convinced that the mythical [title] Secret Society has something to do with the recent rash of disappearances. And now he seems to be caught up as a player in their very deadly game...\n\nNote: Includes six extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Death Game",
+       "rank": 95,
+       "spoiler": false
+      },
+      {
+       "name": "Dystopian",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Super Power",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Urban Fantasy",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Isekai",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Post-Apocalyptic",
+       "rank": 77,
+       "spoiler": true
+      },
+      {
+       "name": "Time Manipulation",
+       "rank": 76,
+       "spoiler": true
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 73,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Toshiaki Iwashiro",
+       "native": "岩代俊明",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Sakurako Amamiya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b10479-OOUSZF0NI5IT.png"
+      },
+      {
+       "name": "Ageha Yoshina",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b10478-Xxs1Kr8NN20P.png"
+      },
+      {
+       "name": "Asaga Hiryuu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b10480-zcyQlLSjmjHI.png"
+      },
+      {
+       "name": "Kabuto Kirisaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b20296-QQD1fnVdLwh3.png"
+      },
+      {
+       "name": "Oboro Mochizuki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b13808-DKK0teKbovPO.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Kyle Tenjuin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/21092.jpg"
+      },
+      {
+       "name": "Matsuri Yakumo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b13809-juP5eMh5TO32.png"
+      },
+      {
+       "name": "Marie Tenjuin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/19855.jpg"
+      },
+      {
+       "name": "Fubuki Yoshina",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b13807-efSq3ZdWEs1t.png"
+      },
+      {
+       "name": "Kagetora Hyoudou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/17693.jpg"
+      },
+      {
+       "name": "Frederica Tenjuin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/19854.jpg"
+      },
+      {
+       "name": "Shao Tenjuin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/24035.jpg"
+      },
+      {
+       "name": "Amagi Miroku",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/22001.jpg"
+      },
+      {
+       "name": "Grana",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/36859.jpg"
+      },
+      {
+       "name": "Van Tenjuin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b21307-AFX0N6t2qxT2.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "A Manga That deserves More Talk",
+      "excerpt": "Welcome to my review, I will make this a s spoiler free as possible. If I do type in a spoiler, _I will tag it_. \n\n[title], an unbelievably weird but enjoyable and cool shonen manga. [title] started publication December of 2007 and ended September of 2010, just under 3 years. [title] follows a high school boy called [character]. One day coming home late, he finds a red card with the text...",
+      "score": 95,
+      "upvotes": 66,
+      "url": "https://anilist.co/review/12698"
+     }
+    ]
+   },
+   "answer": {
+    "title": "PSYЯEN",
+    "romaji": "PSYЯEN",
+    "native": "PSYЯEN -サイレン-",
+    "url": "https://anilist.co/manga/33438",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx33438-pBfMEC42XhCA.png",
+    "accepted_aliases": [
+     "Siren",
+     "Psyren"
+    ],
+    "mangadex_id": "d97db976-eeec-4eb4-8868-346fbd7ed1e5"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 85475,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 13413,
+    "average_score": 78,
+    "genres": [
+     "Action",
+     "Drama",
+     "Sports"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2014 to 2019"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85475-qOw2DyE0VBuJ.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "After losing his father, young [character] encounters [character], a former boxer now working as a debt collector. In a world overflowing with injustice, what do people cling to in order to survive? Do they fight? \nThis is the extraordinary boxing story of [character] as he walks the thorny path of life. The boy has nothing. Nothing but his fists."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Boxing",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Ensemble Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Male Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 71,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Toshimitsu Matsubara",
+       "native": "松原利光",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Riku Azami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b134951-RSCNrJ2q96YT.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Kyousuke Tokorozawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b210514-tudEGsz5z6Gk.png"
+      },
+      {
+       "name": "Yuki Naeshiro",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b210515-RrRfKjsLhoSf.png"
+      },
+      {
+       "name": "Kaede Hyoudou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b275740-vXftMka9MH70.png"
+      },
+      {
+       "name": "Shinji Baba",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b210516-FWToLHMLLJ42.png"
+      },
+      {
+       "name": "Kazuma Tsubaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b326758-r6avjlRAZCh3.png"
+      },
+      {
+       "name": "Yuichi Mihara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b326759-AptshgjruTzI.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "“What do you seek with those fists, boy?”",
+      "excerpt": "Review contains a few spoilers\n\n\"[title]\" by Toshimitsu Matsubara is a Dark Seinen manga about the sport of boxing. However, it is more than just a sports manga, as it also takes us through the journey of the main character \"[character]\" to fulfill a promise he made to himself since young as well as the many obstacles and tragedies in life he has to overcome. \n\nShort summary of the start of the...",
+      "score": 93,
+      "upvotes": 14,
+      "url": "https://anilist.co/review/29900"
+     },
+     {
+      "cost": 25,
+      "summary": "The ring doesn't make [character] a champion. It makes him alive. And that's the most heartbreaking thing about him.",
+      "excerpt": "There are sports manga that celebrate glory. That make you raise your fist, that make you want to run, that transform competition into something luminous and exhilarating. And then there is [title], which takes the ring, strips it of all light, and shows you what remains when you remove the glory, the sponsors, the crowds and the dreams of a champion. What remains is [character]. And [character] is frightening,...",
+      "score": 90,
+      "upvotes": 6,
+      "url": "https://anilist.co/review/31417"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Rikudo",
+    "romaji": "Rikudou",
+    "native": "リクドウ",
+    "url": "https://anilist.co/manga/85475",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85475-qOw2DyE0VBuJ.png",
+    "accepted_aliases": [
+     "Rikudo",
+     "Rikudou",
+     "Riku-do - La rage aux poings",
+     "Riku-do",
+     "Path of Riku"
+    ],
+    "mangadex_id": "0148ce7c-7abe-4521-9711-70687f00269f"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 47222,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 1653,
+    "average_score": 62,
+    "genres": [
+     "Drama",
+     "Horror",
+     "Psychological"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2008"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/17222.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "In the year 2011, 3rd of January\n\nOne day, a doctor name: [character] treated one of his patient in the hospital.\n\nHe thought that his patient only caught a normal flu, nothing serious and only needs some rest, but who knows that the 2nd day, that patient began to have most of his organs fail and die!\n\nLater on, more and more other patients and people began to have the same conditions as the 1st patient!\n\nThe whole japan began to panic and the unknown flu(virus) began to spread to the peoples and tragedy follows!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Pandemic",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Medicine",
+       "rank": 80,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Masasumi Kakizaki",
+       "native": "柿崎正澄",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Eiko Kobayashi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b317009-nIYDsrWfGzNq.png"
+      },
+      {
+       "name": "Tsuyoshi Matsuoka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b317007-d2YVfDMyxhkw.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Minoru Nishi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b317008-LVbRxT2FAOh0.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "A psychological horror manga that needed a few more chapters for it to breath.",
+      "excerpt": "Within 24 hours of examining a patient presenting influenza symptoms, the patient dies from multiple-organ failure, followed by several others who have shown the same symptoms. Soon after, the mysterious virus quickly spreads across the country, and as the death toll rises, even the highly trained medical experts in Japan with all the most advanced medical technology available to them are at a...",
+      "score": 58,
+      "upvotes": 4,
+      "url": "https://anilist.co/review/17930"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Pandemic",
+    "romaji": "Kansen Rettou",
+    "native": "感染列島",
+    "url": "https://anilist.co/manga/47222",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/17222.jpg",
+    "accepted_aliases": [
+     "Kansen Rettou",
+     "Pandemic",
+     "Infected Island"
+    ],
+    "mangadex_id": "e1c32c8c-9c5b-4261-98df-21fdca50c06f"
+   },
+   "review_notes": []
+  }
+ ],
+ "choices": [
+  {
+   "i": 140141,
+   "n": "A Drunken Dream",
+   "p": 245,
+   "y": 1980,
+   "o": "manga",
+   "r": "Suimu",
+   "a": [
+    "Un rêve ivre",
+    "A Drunken Dream and Other Stories"
+   ]
+  },
+  {
+   "i": 80331,
+   "n": "This Art Club Has a Problem!",
+   "p": 8927,
+   "y": 2012,
+   "o": "manga",
+   "r": "Kono Bijutsubu ni wa Mondai ga Aru!",
+   "a": [
+    "There's a problem with this art club!",
+    "Kono Bijutsubu niwa Mondai ga Aru!",
+    "Konobi",
+    "Kono Bijutsu-bu ni wa Mondai ga Aru!",
+    "This Art Club has a Problem!"
+   ]
+  },
+  {
+   "i": 47222,
+   "n": "Pandemic",
+   "p": 1653,
+   "y": 2008,
+   "o": "manga",
+   "r": "Kansen Rettou",
+   "a": [
+    "Infected Island"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1389 @@
+{
+ "date": "2026-12-21",
+ "number": 41,
+ "reviewed": false,
+ "rebuilds": 0,
+ "start_points": 1000,
+ "built_at": "2026-12-15",
+ "titles": [
+  {
+   "anilist_id": 135317,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 13638,
+    "average_score": 69,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "demographic": [],
+    "release": "2021 to 2023"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx135317-92H8cxa8oHJf.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Known as “[character],” Mr. [character] has the unique ability to absorb the skills of the creatures he eats. One day, [character] is mysteriously transported to a magical world full of orcs, trolls, and monsters. A new world, new chow, and new skills. Now [character] is determined to become the most powerful creature in the world. Follow his epic climb to the top of the food chain."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Shapeshifting",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Isekai",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Anti-Hero",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Chimera",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 75,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Tae-On Ki",
+       "native": "기태온",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Frost Mourne",
+       "native": "또속은냉죽",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Kim",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b287613-foFUWOy4VxVs.png"
+      }
+     ],
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "I Get Stronger the More I Eat",
+    "romaji": "Meogeulsurok Ganghaejim",
+    "native": "먹을수록 강해짐",
+    "url": "https://anilist.co/manga/135317",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx135317-92H8cxa8oHJf.jpg",
+    "accepted_aliases": [
+     "I Get Stronger the More I Eat",
+     "Meogeulsurok Ganghaejim",
+     "I Grow Stronger By Eating!",
+     "Appétit féroce",
+     "Gewaltiger Hunger"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 86044,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 10631,
+    "average_score": 79,
+    "genres": [
+     "Comedy",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2013 to 2018"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx86044-PUh2PtV1ympX.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Having lost his wife, math teacher [character] is doing his best to raise his young daughter [character] as a single father. He’s pretty bad at cooking and doesn’t have a huge appetite to begin with, but chance brings his little family and one of his students, [character], together for homemade adventures. With those three cooks in the kitchen, it’s no wonder this dinner table drama is so delicious.\n\nNotes:\n\n- Placed 14th in the 1st Next Manga Award in the Print Category in 2015.\n\n- Includes 22 extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Food",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Family Life",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Iyashikei",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 60,
+       "spoiler": true
+      },
+      {
+       "name": "Teacher",
+       "rank": 53,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Gido Amagakure",
+       "native": "雨隠ギド",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Tsumugi Inuzuka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89272-owZfAvsIXmW3.png"
+      },
+      {
+       "name": "Kotori Iida",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89271-2RSeNIOfwl9L.png"
+      },
+      {
+       "name": "Kohei Inuzuka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89273-yDh4uJukOhXM.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Yuusuke Yagi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89980-C20SAGXH8NkP.png"
+      },
+      {
+       "name": "Shinobu Kojika",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b89979-52uIZyxj41rK.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "A family manga to read before dinner.",
+      "excerpt": "[title] written by Gido Amagakure is a simple work that perhaps suffers from its length for what it has to offer.\n\nConsisting of 56 chapters of considerable length - 30+ pages per chapter - the manga goes on at great length without developing its potential, perhaps not wanting to disappoint its mainly family audience.\n\nSuppose someone is seeking a romance between the irreverent...",
+      "score": 60,
+      "upvotes": 10,
+      "url": "https://anilist.co/review/24290"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Sweetness and Lightning",
+    "romaji": "Amaama to Inazuma",
+    "native": "甘々と稲妻",
+    "url": "https://anilist.co/manga/86044",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx86044-PUh2PtV1ympX.jpg",
+    "accepted_aliases": [
+     "Sweetness and Lightning",
+     "Amaama to Inazuma",
+     "Double-Sweet and Flash of Lightning",
+     "Am Ama to Inazuma",
+     "Sweetness & Lightning"
+    ],
+    "mangadex_id": "622d9a81-11d3-433b-819b-d3d882c8213d"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 55042,
+   "source": "fallback",
+   "tier": "random",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 511,
+    "average_score": 51,
+    "genres": [
+     "Ecchi",
+     "Romance"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2008"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/25042.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Ogawa Tomoo, a high school boy, can not figure out why his classmate, Oomori Yuka, likes him so much. Unlike him, she's friendly, upbeat, excels at sports and is one of the most popular students in the school. Tomoo doesn’t understand why someone so attractive would be interested in someone like himself. He decides to push Yuka away for her own good but her persistence eventually pays off and he can not help but be attracted to her."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "School",
+       "rank": 50,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Nylon",
+       "native": "ナイロン",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Glamorous",
+    "romaji": "Glamorous",
+    "native": "グラマラス",
+    "url": "https://anilist.co/manga/55042",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/25042.jpg",
+    "accepted_aliases": [
+     "Glamorous"
+    ],
+    "mangadex_id": "0f87a1d9-948d-442a-97fc-135c579a8fd0"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 186019,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 11271,
+    "average_score": 75,
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "demographic": [],
+    "release": "2024, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx186019-IPT6Xoej9pgt.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Kill monsters, save your neighbors, and expand your domain, all from the comfort of your couch. When his city becomes infested with monsters, Jae-Hyeon discovers an ability that makes him the absolute master of his apartment building. But his ability comes with a catch -- he cannot leave his apartment. Now, he must arm his neighbors and lead them beyond their building to survive the post-apocalyptic world they find themselves in."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Kingdom Management",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Super Power",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Post-Apocalyptic",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 66,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 50,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Ju-Gyeong Maeng",
+       "native": "맹주경",
+       "role": "Story"
+      },
+      {
+       "name": "Fantera",
+       "native": "판테라",
+       "role": "Story"
+      },
+      {
+       "name": "Bihyen",
+       "native": "비혠",
+       "role": "Art"
+      },
+      {
+       "name": "Araman",
+       "native": "아라만",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Ultimate Shut-in",
+    "romaji": "Jipguseok Jeoldaeja",
+    "native": "집구석 절대자",
+    "url": "https://anilist.co/manga/186019",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx186019-IPT6Xoej9pgt.jpg",
+    "accepted_aliases": [
+     "Ultimate Shut-in",
+     "Jipguseok Jeoldaeja",
+     "Le Roi de la Maison",
+     "El recluso absoluto",
+     "Absolute Person in Every Corner",
+     "Absolute Dweller",
+     "The Absolute Ruler of the House"
+    ],
+    "mangadex_id": "493eee8e-2f7a-49fa-94e3-8ac164e5718a"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 100052,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 12619,
+    "average_score": 77,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [],
+    "release": "2016 to 2017"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx100052-uWZ00zuCir12.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] and [character] are two high school students who share a common hobby: They love to watch movies. After they meet, they become fast friends, until one day, when [character] confesses his love for [character]. [character] says that [character]’s confession doesn’t bother him, and the boys continue throughout their summer, going to pilgrimages to see film spots from their favorite movies. But the more time he spends with [character], [character] realizes that he may not only be as unaffected by [character]’s confession as he claimed to be, but those feelings may also be mutual…"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Primarily Male Cast",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "Boys' Love",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "LGBTQ+ Themes",
+       "rank": 82,
+       "spoiler": true
+      },
+      {
+       "name": "School",
+       "rank": 75,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Nagisa Furuya",
+       "native": "古矢渚",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Wataru Toda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b149334-iDiuMeJ7qPID.jpg"
+      },
+      {
+       "name": "Chiharu Saeki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b149332-Z1LS82t8DxOs.jpg"
+      }
+     ],
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "The Summer of You",
+    "romaji": "Kimi wa Natsu no Naka",
+    "native": "君は夏のなか",
+    "url": "https://anilist.co/manga/100052",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx100052-uWZ00zuCir12.png",
+    "accepted_aliases": [
+     "The Summer of You",
+     "Kimi wa Natsu no Naka",
+     "You are in the blue summer",
+     "You Are in the Summer",
+     "Jesteś moim latem",
+     "My Summer of You",
+     "Sempre é Verão com Você",
+     "Mein Sommer mit dir",
+     "You Are in the Blue Summer"
+    ],
+    "mangadex_id": "8b131d61-af72-471d-bf69-90f6bf83f8b2"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 51614,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 17679,
+    "average_score": 72,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2009 to 2016"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx51614-Z7i5ZDIDUk29.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "The vampire [character] is one of the most powerful district bosses in the demon world, fending off everyone who dares challenge him. But secretly, the fearsome [character] is obsessed with human culture, especially video games, manga, and everything that comes from Japan! When a Japanese girl wanders into the demon world, [character] can’t wait to meet the human and learn everything he can about her world. Unfortunately, before he’s able to ask her anything, the girl is killed by one of his would-be usurpers, leaving just her bare soul behind. [character] vows to help the girl restore her body and return to her former life—especially since it means taking a trip to the human world himself!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Ghost",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Demons",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Werewolf",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Afterlife",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Vampire",
+       "rank": 73,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yuuki Kodama",
+       "native": "小玉有起",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Staz Blood",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b36362-ncZkcro5Dtci.jpg"
+      },
+      {
+       "name": "Wolf",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b36773-9ssvmTFzznJm.jpg"
+      },
+      {
+       "name": "Bell Hydra",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b36772-FI6ULaMabACq.png"
+      },
+      {
+       "name": "Fuyumi Yanagi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b36361-u4fi80kwewd8.png"
+      },
+      {
+       "name": "Braz D. Blood",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b36778-Zgg8ROSwl5k6.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Liz T. Blood",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b36779-s2zFdYkRDhTp.png"
+      },
+      {
+       "name": "Mamejirou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/36777.jpg"
+      },
+      {
+       "name": "Mimic Yoshida",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/36775.jpg"
+      },
+      {
+       "name": "Berros",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/54265.jpg"
+      },
+      {
+       "name": "Neyn Hydra",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b62999-HAMfXdDzelha.png"
+      },
+      {
+       "name": "Saty",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b36776-6X5TONWeSwQM.png"
+      },
+      {
+       "name": "Deku",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b36774-eeokL0F1bdo1.png"
+      },
+      {
+       "name": "Akimu Papladon",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/45105.jpg"
+      },
+      {
+       "name": "Heads Hydra",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b85921-f1Qlf07yh8Sc.png"
+      },
+      {
+       "name": "Nell Hydra",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b52329-eKSUaFJJctUZ.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Blood Lad",
+    "romaji": "Blood Lad",
+    "native": "ブラッドラッド",
+    "url": "https://anilist.co/manga/51614",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx51614-Z7i5ZDIDUk29.png",
+    "accepted_aliases": [
+     "Blood Lad",
+     "Blood-Rad",
+     "Brad Rudd",
+     "Bradrud",
+     "Buraddoraddo"
+    ],
+    "mangadex_id": "9879d6be-3b5e-46f4-86bf-41341ec30a7e"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 87170,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 107920,
+    "average_score": 79,
+    "genres": [
+     "Action",
+     "Drama",
+     "Mystery",
+     "Psychological",
+     "Supernatural",
+     "Thriller"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2016 to 2018"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx87170-nyuwcN7rU4pc.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Orphaned siblings [character] and [character], like the [character] who cursed their world, are two of the “blessed,” humans who hold special abilities. However, not all who are blessed are friendly, and after another of their kind attacks [character] and decimates the orphans' village, [character] fights to survive, vowing revenge."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Post-Apocalyptic",
+       "rank": 98,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 94,
+       "spoiler": true
+      },
+      {
+       "name": "Dystopian",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "Suicide",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Revenge",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Philosophy",
+       "rank": 89,
+       "spoiler": false
+      },
+      {
+       "name": "Cult",
+       "rank": 88,
+       "spoiler": true
+      },
+      {
+       "name": "Anti-Hero",
+       "rank": 87,
+       "spoiler": false
+      },
+      {
+       "name": "Religion",
+       "rank": 86,
+       "spoiler": true
+      },
+      {
+       "name": "Super Power",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Survival",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Torture",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "Body Horror",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Cosmic Horror",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Gore",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Meta",
+       "rank": 78,
+       "spoiler": false
+      },
+      {
+       "name": "Filmmaking",
+       "rank": 77,
+       "spoiler": false
+      },
+      {
+       "name": "Snowscape",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Acting",
+       "rank": 75,
+       "spoiler": true
+      },
+      {
+       "name": "Time Skip",
+       "rank": 74,
+       "spoiler": true
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 74,
+       "spoiler": false
+      },
+      {
+       "name": "Cannibalism",
+       "rank": 71,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Tatsuki Fujimoto",
+       "native": "藤本タツキ",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Togata",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b126893-K5JlGa9DxPUE.png"
+      },
+      {
+       "name": "Agni",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b120594-71dcmLPGpxjU.png"
+      },
+      {
+       "name": "Judah",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b147002-aGp078NejSj1.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Sun",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b147001-946cU5HOue5D.jpg"
+      },
+      {
+       "name": "Nenetto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b180488-FviL9VTHyF9O.jpg"
+      },
+      {
+       "name": "Doma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/120595-rqFddhAMvmha.png"
+      },
+      {
+       "name": "Luna",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b238189-gHpNVXvwNEsj.jpg"
+      },
+      {
+       "name": "Surya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b238188-3AXGIuUCgamj.jpg"
+      },
+      {
+       "name": "Fugaitai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b308827-o4PzIgompeD5.jpg"
+      },
+      {
+       "name": "Uroy",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b308828-1BvoxRgaQsGo.jpg"
+      },
+      {
+       "name": "Jack",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b308844-YxplJ3eWsgV7.jpg"
+      },
+      {
+       "name": "Daida",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b308826-WizfqARDlw6M.jpg"
+      },
+      {
+       "name": "Kalou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b308842-QjbPQbjJx7S5.jpg"
+      },
+      {
+       "name": "Ivan",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b308843-Ynj1hi5sU87u.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Tatsuki Fujimoto's first serialized work is a masterpiece worthy of a perfect score.",
+      "excerpt": "For eight years after his sister's death, [character] did nothing but lie in the snow, burning. He is sustained only by two things: a body which will not let him die, and his sister's last command. Live.\n\nI've seen [character] described as a child in an adult's body, but that's not a complete description, in my view. [character] cannot think the way we think. He cannot analyze a moral quandary and synthesize an...",
+      "score": 100,
+      "upvotes": 86,
+      "url": "https://anilist.co/review/12747"
+     },
+     {
+      "cost": 25,
+      "summary": "Weird and violent story about a HUGE, STRONG, TALL and POWERFULL MAN, with a mind of a child",
+      "excerpt": "Weird and different \n\nThe visuals are very inconsistent, with the characters changing their appearance on every panel, but it isn't bad by any means. I particularly don’t like the art style.\n\nThe story starts in a post-apocalyptic world, that is covered in snow and with two brothers, [character] and [character], who have regenerative power and some romance between both of them. They are saved by some villagers...",
+      "score": 68,
+      "upvotes": 79,
+      "url": "https://anilist.co/review/6881"
+     },
+     {
+      "cost": 25,
+      "summary": "The absolute torture one man can go through.",
+      "excerpt": "The manga is set in a post apocalyptic world where the world has been turned into an ice age. In this world there are people who have quir- Special powers and are called Blessed. One blessed created the ice age that they all live in. The male lead alongside his little sister is also blessed. They can regenerate any part of there body. So when the brother and sister where dying to the intense...",
+      "score": 70,
+      "upvotes": 68,
+      "url": "https://anilist.co/review/13974"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Fire Punch",
+    "romaji": "Fire Punch",
+    "native": "ファイアパンチ",
+    "url": "https://anilist.co/manga/87170",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx87170-nyuwcN7rU4pc.jpg",
+    "accepted_aliases": [
+     "Fire Punch"
+    ],
+    "mangadex_id": "6fef1f74-a0ad-4f0d-99db-d32a7cd24098"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 117478,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 1494,
+    "average_score": 75,
+    "genres": [
+     "Action",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "1976 to 1977"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117478-Hj7k2FsC8W4d.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Karate fighter Raion [character] is so unflinchingly powerful that, during a sanctioned match, his strikes accidentally explode his opponent into piles of steaming meat. As punishment he dons a sutra-infused mask to suppress his horrific might and goes into hiding with his psychic sister, but the two are eventually hunted down by his ex-master and the fiancé of the man [character] killed. While their modus operandi would appear to be revenge, they follow divine instructions from up above—destroy [character] before he can awaken as the Antichrist! God himself has put out a hit on our masked hero."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Martial Arts",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Super Power",
+       "rank": 95,
+       "spoiler": false
+      },
+      {
+       "name": "Religion",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Cosmic Horror",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Philosophy",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Gods",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Demons",
+       "rank": 79,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Shinobu Kaze",
+       "native": "風忍",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Ryu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b246010-ExUZ2fYAb0TS.png"
+      }
+     ],
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Ryu, Strongest Man on the Face of the Planet",
+    "romaji": "Chijou Saikyou no Otoko Ryu",
+    "native": "地上最強の男竜",
+    "url": "https://anilist.co/manga/117478",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117478-Hj7k2FsC8W4d.jpg",
+    "accepted_aliases": [
+     "Chijou Saikyou no Otoko Ryu",
+     "Ryu, Strongest Man on the Face of the Planet",
+     "Chijou Saikyou no Otoko Ryuu Episode 0",
+     "Chijou Saikyou no Otoko Ryuu R-01",
+     "Ryu, Strongest Man on the Face of the Planet Episode 0",
+     "Ryu, Strongest Man on the Face of the Planet R-01",
+     "Ryu, Strongest Man on the Face of the Earth"
+    ],
+    "mangadex_id": "871dd58b-3fe1-40b1-a479-81a490598ed4"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 99297,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 1144,
+    "average_score": 61,
+    "genres": [
+     "Drama",
+     "Psychological",
+     "Romance",
+     "Slice of Life",
+     "Supernatural"
+    ],
+    "demographic": [],
+    "release": "2016 to 2017"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx99297-IX9wkzg95gVU.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "A 14-year-old is planning to confess to her upperclassmen who is graduating. The next morning, she wakes as a 29-year-old single woman, living with three sisters: a high schooler, a middle schooler and an elementary schooler."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yuri",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Time Skip",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Alternate Universe",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Age Gap",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Female Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 79,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Hibiki Aoto",
+       "native": "あおと響",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "If we can meet tomorrow",
+    "romaji": "Ashita, Kimi ni Aetara",
+    "native": "明日、きみに会えたら",
+    "url": "https://anilist.co/manga/99297",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx99297-IX9wkzg95gVU.jpg",
+    "accepted_aliases": [
+     "Ashita, Kimi ni Aetara",
+     "If We Can Meet Tomorrow",
+     "Tomorrow I will tell you \"I love you\"",
+     "If we can meet tomorrow",
+     "Tomorrow, I will tell you, \"I love you\""
+    ],
+    "mangadex_id": "4e029573-332f-4edd-b8e5-e42e19ca599c"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 155471,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 11787,
+    "average_score": 82,
+    "genres": [
+     "Drama",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2022 to 2023"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx155471-4CpouTNo5tQs.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Bibi is a bubbly girl who's deeply obsessed with [character], the cutest boy at her high school. So when she sees a random girl talking to him, Bibi invites her to a sleepover with malicious intent... only to have a surprisingly nice time! That's how she makes friends with Amy, a shy and sweet girl who agrees to help Bibi get with [character]. But as they cook up all sorts of love schemes to win [character] over, Amy's place in Bibi's heart grows bigger and bigger by the day..."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "LGBTQ+ Themes",
+       "rank": 98,
+       "spoiler": false
+      },
+      {
+       "name": "Yuri",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 95,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Yandere",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Foreign",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "Rehabilitation",
+       "rank": 81,
+       "spoiler": true
+      },
+      {
+       "name": "Long Strip",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 77,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Female Cast",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 75,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Eonni",
+       "native": "언니",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Beatrice Redden",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b295480-0SyjQAoJLyx3.png"
+      },
+      {
+       "name": "Amelia Park Lee",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b295481-MqD0zrKqzT37.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Camilla Connor",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b297386-e2zeAiacRtmA.png"
+      },
+      {
+       "name": "Linda Taylor",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b332274-JZPI0cr6GruA.png"
+      },
+      {
+       "name": "Joy Park",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b343253-dsugTViAQCmt.jpg"
+      },
+      {
+       "name": "Peter Dales",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b343254-SLI2y2wRNu3B.jpg"
+      },
+      {
+       "name": "Caitlyn",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b386463-pdUQjhUt82BA.png"
+      },
+      {
+       "name": "Nana Nekota",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b386458-ors1coaJJFJH.jpg"
+      },
+      {
+       "name": "Gabriella Robinson",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b386459-S2CralGm4wep.jpg"
+      },
+      {
+       "name": "Jean Mayday",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b386460-veagW231sWY0.jpg"
+      },
+      {
+       "name": "Sophia Connor",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b386461-xVAnYDkXLwf1.jpg"
+      },
+      {
+       "name": "Julia Lee",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b386462-jbWrjYwtaz5b.png"
+      },
+      {
+       "name": "Jenny",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b386464-jauGzNSJ5xY3.jpg"
+      },
+      {
+       "name": "Nicholas Reden",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b386465-B7ly8ApE9pat.jpg"
+      },
+      {
+       "name": "Ian Connor",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b386466-ZVqK8KbUdFHG.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "In short, nice art style, good storyline, good characters, good character designs, and good character development.",
+      "excerpt": "(Currently on chapter 17) \n\nI feel like \"[title]\" is quite the underrated manhwa. \n\n(Art style & Character design)\n\nI personally like the art style in \"[title].\" The art style in \"[title]\" seems to be simple yet eye catching. The colours pop and the expressions are easy to understand.\n\nI also find the character designs in \"[title]\" very good. \nAs an example, I will use Amy and...",
+      "score": 100,
+      "upvotes": 55,
+      "url": "https://anilist.co/review/19572"
+     },
+     {
+      "cost": 25,
+      "summary": "it’s so freaking perfect",
+      "excerpt": "‘[title]’ is the story of a timid girl named Amy [character] and another girl named Bibi ([character]) [character] and how they work through hardships with a friendship turned to love. To put it shortly, I love this manhwa. Everything from the art style to the characters to the pacing filled me with a joy I can’t even begin to describe.\n\nThe story starts with yandere girl Bibi [character] who thinks she’s fallen in...",
+      "score": 90,
+      "upvotes": 23,
+      "url": "https://anilist.co/review/26691"
+     },
+     {
+      "cost": 25,
+      "summary": "Characters are boring and barely have any to nearly no depth. Conclusion is just a time-skip to make them healthy.",
+      "excerpt": "How I felt reading this.\nI disliked reading this, and I genuinely do not understand how it holds an 8.27 on MAL and a majority \"9\" on AniList. I read [title] about two years ago, but the frustration stuck with me so vividly that the title might should be \"I hate Bibi.\"\n\nBibi is a boring yandere archetype.\nBibi, in my opinion, is easily one of the most bland, poorly handled attempts at a...",
+      "score": 60,
+      "upvotes": 3,
+      "url": "https://anilist.co/review/32118"
+     }
+    ]
+   },
+   "answer": {
+    "title": "I Love Amy",
+    "romaji": "Naneun Amy-reul Saranghae",
+    "native": "나는 에이미를 사랑해",
+    "url": "https://anilist.co/manga/155471",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx155471-4CpouTNo5tQs.jpg",
+    "accepted_aliases": [
+     "I Love Amy",
+     "Naneun Amy-reul Saranghae",
+     "Na neun Amy reul Saranghae"
+    ],
+    "mangadex_id": "52ab10b8-d539-4839-9b31-7937fb08c813"
+   },
+   "review_notes": [
+    "Joy"
+   ]
+  }
+ ],
+ "choices": [
+  {
+   "i": 55042,
+   "n": "Glamorous",
+   "p": 511,
+   "y": 2008,
+   "o": "manga"
+  },
+  {
+   "i": 117478,
+   "n": "Ryu, Strongest Man on the Face of the Planet",
+   "p": 1494,
+   "y": 1976,
+   "o": "manga",
+   "r": "Chijou Saikyou no Otoko Ryu",
+   "a": [
+    "Chijou Saikyou no Otoko Ryuu Episode 0",
+    "Chijou Saikyou no Otoko Ryuu R-01",
+    "Ryu, Strongest Man on the Face of the Planet Episode 0",
+    "Ryu, Strongest Man on the Face of the Planet R-01",
+    "Ryu, Strongest Man on the Face of the Earth"
+   ]
+  },
+  {
+   "i": 99297,
+   "n": "If we can meet tomorrow",
+   "p": 1144,
+   "y": 2016,
+   "o": "manga",
+   "r": "Ashita, Kimi ni Aetara",
+   "a": [
+    "If We Can Meet Tomorrow",
+    "Tomorrow I will tell you \"I love you\"",
+    "Tomorrow, I will tell you, \"I love you\""
+   ]
+  }
+ ]
+}
