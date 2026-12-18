@@ -1,0 +1,1464 @@
+{
+ "date": "2026-12-26",
+ "number": 46,
+ "reviewed": false,
+ "rebuilds": 0,
+ "start_points": 1000,
+ "built_at": "2026-12-17",
+ "titles": [
+  {
+   "anilist_id": 176897,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 1939,
+    "average_score": 68,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2022, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx176897-7dNvdwzEBMyd.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] is a boy who is madly in love with his senpai, a known delinquent, which only makes [character] love him even more! [character] changes girlfriends more often than his pants, but that doesn't stop [character] from confessing 160 times and counting. While [character] tries to get [character] to give up, [character] is in love with this bad boy and won't give up until he wins him over."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Boys' Love",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 70,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 66,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 65,
+       "spoiler": false
+      },
+      {
+       "name": "Unrequited Love",
+       "rank": 53,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Nekoo Izaki",
+       "native": "伊咲ネコオ",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Rihito Shiina",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b363806-CbqGjrtEdU3F.png"
+      },
+      {
+       "name": "Sasaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b363805-flgbybst9pWk.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Gotou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b376840-RlzSSiLSymxs.png"
+      },
+      {
+       "name": "Saito",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b376841-lzF8ytd8e4dW.png"
+      },
+      {
+       "name": "Iguchi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b376842-4PBI2am2nuHV.png"
+      },
+      {
+       "name": "Isoda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b376843-hvonZmH66Yhe.png"
+      },
+      {
+       "name": "Rin Shiina",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b376838-kLAk9wuVKOMs.png"
+      },
+      {
+       "name": "Mei Shiina",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b376839-8Z5IuDPjBkYw.png"
+      },
+      {
+       "name": "Nakamura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b376844-OUrW80jsoa5u.png"
+      },
+      {
+       "name": "Yonekura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b376845-KObpDxRiu3Bz.jpg"
+      },
+      {
+       "name": "Shiina Papa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b376846-FWpzUJZTZ7YO.png"
+      },
+      {
+       "name": "Sasaki Otouto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b376847-JQV7UniTbwH8.png"
+      },
+      {
+       "name": "Sasaki Mama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b376848-H3wLMuzBHXRP.png"
+      },
+      {
+       "name": "Sasaki Papa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b376849-wIkKI5cRUiBb.png"
+      },
+      {
+       "name": "Shiina Mama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b376850-d67GpOJdLofP.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Dameo no Shiina-senpai to Yabao no Sasaki-kun",
+    "romaji": "Dameo no Shiina-senpai to Yabao no Sasaki-kun",
+    "native": "ダメ男の椎名先輩とヤバ男の佐々木くん",
+    "url": "https://anilist.co/manga/176897",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx176897-7dNvdwzEBMyd.jpg",
+    "accepted_aliases": [
+     "Dameo no Shiina-senpai to Yabao no Sasaki-kun",
+     "Dameo To Yaba Otoko",
+     "Dameo to Yabao"
+    ],
+    "mangadex_id": "5ad85438-68dc-4f83-947e-a3766680d287"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 73509,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 2321,
+    "average_score": 64,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Ecchi",
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2012 to 2017"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx73509-YF9v0WqeaMoa.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] has been summoned to the girl's school Areishia Spirit Academy, which teaches noble young ladies how to make contracts with powerful spirits. On his way, he has the misfortune of catching sight of one of these lady spirit contractors bathing. She is Clair [character], and she is contracted to a spirit named Scarlet, though she has her sights set on a more powerful spirit. [character] convinces her to lead him to the school, but she stops on the way to make a contract with this powerful spirit. When [character] ends up 'stealing' the powerful spirit, it is revealed that he is actually an unheard-of male spirit contractor! What could be the origin of his power? Now Clair is determined that he's going to have to support her, since she believes that the spirit he now has power over what should rightly be hers."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "School",
+       "rank": 50,
+       "spoiler": false
+      },
+      {
+       "name": "Magic",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Female Harem",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Issei Hyouju",
+       "native": "氷樹一世",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Yuu Shimizu",
+       "native": "志瑞祐",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Claire Rouge",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b76078-tzPPKSTTiYdr.png"
+      },
+      {
+       "name": "Kamito Kazehaya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/76076.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Terminus Est",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b76100-7TrGzhF9yg7z.png"
+      },
+      {
+       "name": "Ellis Fahrengart",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b76102-7RTfMOKAdXus.png"
+      },
+      {
+       "name": "Fianna Ray Ordesia",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b76104-AMvgPvxfIROx.jpg"
+      },
+      {
+       "name": "Rinslet Laurenfrost",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b76092-CG3HaSU1vSBe.png"
+      },
+      {
+       "name": "Restia",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/76094.jpg"
+      },
+      {
+       "name": "Greyworth Ciel Mais",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/82955.jpg"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Blade Dance of Elementalers",
+    "romaji": "Seirei Tsukai no Blade Dance",
+    "native": "精霊使いの剣舞",
+    "url": "https://anilist.co/manga/73509",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx73509-YF9v0WqeaMoa.jpg",
+    "accepted_aliases": [
+     "Blade Dance of Elementalers",
+     "Seirei Tsukai no Blade Dance",
+     "Seirei Tsukai no Kenbu",
+     "Seirei Tsukai no Kembu",
+     "Blade Dance of the Spirit Summoner"
+    ],
+    "mangadex_id": "6607171a-7d84-4776-9fc4-3bfee8794e8c"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 119121,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 10166,
+    "average_score": 72,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2019 to 2023"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx119121-5WMb5hToU22L.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "When [character] learns that her senior [character] is heading to Minami High School, a fairly difficult institution to enroll in, she believes her current results are insufficient to pass the entrance exam. Despite this, he gives her a word of encouragement and promises to tutor her if she succeeds.\n\nOne year passes, and [character] finds [character] to be one of the new first-year students enrolling at his school. However, he also quickly realizes that his junior has become extremely flirtatious toward him! Now fulfilling his promise, the two experience many events together—whether they be funny, embarrassing, or even romantic."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Female Protagonist",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "4-koma",
+       "rank": 60,
+       "spoiler": false
+      },
+      {
+       "name": "Yandere",
+       "rank": 50,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Ironon",
+       "native": "色のん",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Ayumi Yurino",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b258203-MyyTE7PybFoB.png"
+      },
+      {
+       "name": "Yuuki Hisamizu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b304706-7NrgFLSeTObZ.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Amane Kikusawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b304708-nVF1M4IdoaTK.png"
+      },
+      {
+       "name": "Youta Hisamizu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b304707-RyO6PxbKcwTT.png"
+      },
+      {
+       "name": "Mihane Matsuse",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b305874-4veVpkMNMUDS.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "An easy reading, smile inducing love story",
+      "excerpt": "Have you ever felt like taking a break from fast-paced action and heart-breaking drama and just read something a little easier on you? Of course you did, everyone does so at some point.\n\nSometimes it's good to just sit back and relax while reading a good manga. Well, whenever you feel like doing that, I suggest giving _Ichizu Bitch-chan_ a try. You won't be disappointed.\n\nOverview:\n\nThe manga...",
+      "score": 80,
+      "upvotes": 36,
+      "url": "https://anilist.co/review/14222"
+     }
+    ]
+   },
+   "answer": {
+    "title": "A Flirty and Devoted Kouhai (Pre-Serialization)",
+    "romaji": "Ichizu Bitch-chan",
+    "native": "一途ビッチちゃん",
+    "url": "https://anilist.co/manga/119121",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx119121-5WMb5hToU22L.jpg",
+    "accepted_aliases": [
+     "Ichizu Bitch-chan",
+     "Ichizu Bitch na Kouhai no Hanashi",
+     "Ichizu de Bitch na Kouhai",
+     "Ichizu Bitch-chan (Pre-Serialization)",
+     "A Flirty and Devoted Kouhai (Pre-Serialization)"
+    ],
+    "mangadex_id": "dbdffb51-7817-40af-a090-e6c68f42d7e3"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 93413,
+   "source": "fallback",
+   "tier": "random",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 85,
+    "average_score": null,
+    "genres": [
+     "Romance"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2013"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx93413-levy2Uc8MEf0.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": null
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "School",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Akira  Nitta",
+       "native": "新田章",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Asobiai",
+    "romaji": "Asobiai",
+    "native": "あそびあい",
+    "url": "https://anilist.co/manga/93413",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx93413-levy2Uc8MEf0.jpg",
+    "accepted_aliases": [
+     "Asobiai",
+     "Play Love"
+    ],
+    "mangadex_id": "02836d04-1740-4987-86db-d387501f3921"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 101754,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 17077,
+    "average_score": 70,
+    "genres": [
+     "Comedy",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2017 to 2021"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx101754-ZBjFrQdeBve4.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "\"Be mine.\" [character] has always been bullied, and high school is no different. Right away, the top troublemaker, Boss [character], makes him her personal errand boy. The only thing is...she thought she was asking him out?! So [character] is sure they're dating, while [character] is convinced he's under her thumb. The stage is set for a rom-com of misunderstandings!\n\nNote: Includes 1 extra chapter."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Heterosexual",
+       "rank": 95,
+       "spoiler": false
+      },
+      {
+       "name": "Delinquents",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Kuudere",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Tomboy",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Female Cast",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 80,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Ui Kashima",
+       "native": "鹿島初",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Kanade Toramaru",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b179142-sIA6aQu0Gvc2.jpg"
+      },
+      {
+       "name": "Fuyuhiko Unoki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b179143-xPxlW3kNLnWd.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Yutaka Ushigome",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b179146-edQphAK6gyS9.png"
+      },
+      {
+       "name": "Aika Youdou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b179147-92dLCiBgV1Ep.jpg"
+      },
+      {
+       "name": "Tasuku Toramaru",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b179145-H11o4USpWcp5.png"
+      },
+      {
+       "name": "Matsuri Tatsumi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b179144-bOELhgZR17Uf.png"
+      },
+      {
+       "name": "Tzuka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b197336-AK5MTrJv0D3D.jpg"
+      },
+      {
+       "name": "Unoki no Imouto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b203157-9f00RJQQD91o.png"
+      },
+      {
+       "name": "Unoki no Haha",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b203156-z8TuBmFBtZHM.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "I Belong to the Baddest Girl at School",
+    "romaji": "Pashiri na Boku to Koisuru Banchou-san",
+    "native": "パシリな僕と恋する番長さん",
+    "url": "https://anilist.co/manga/101754",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx101754-ZBjFrQdeBve4.jpg",
+    "accepted_aliases": [
+     "I Belong to the Baddest Girl at School",
+     "Pashiri na Boku to Koisuru Banchou-san",
+     "Pashiri na Boku to Koisuru Banchou",
+     "Errand Love",
+     "The Errand Boy and the Banchou in Love",
+     "The Lackey and the Delinquent Leader in Love",
+     "Pashiri na Boku to Koi suru Banchou"
+    ],
+    "mangadex_id": "838e5b3a-51c8-44cf-b6e2-68193416f6fe"
+   },
+   "review_notes": [
+    "no"
+   ]
+  },
+  {
+   "anilist_id": 135930,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 10502,
+    "average_score": 68,
+    "genres": [
+     "Drama",
+     "Psychological",
+     "Romance"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2021 to 2022"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx135930-mxPxahht8jqB.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character]'s childhood friend [character] was a cut above him in every way imaginable, living out the glamorous life bestowed upon him. [character], an unassuming salary man, has lived his every day clutching onto his inferiority complex, existing only in [character]'s shadow. One day, [character] coincidentally met [character]'s wife, [character], who [character] had always secretly admired since his high school days. With feelings of envy, jealousy, and more, a \"secret\" is born from [character]'s repetitive days.\n\nNote: Includes two extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Amnesia",
+       "rank": 96,
+       "spoiler": true
+      },
+      {
+       "name": "Urban",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 71,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 71,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Iori Asaga",
+       "native": "朝賀庵",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Reika Inukai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b253288-EFMpWIRNoiHx.jpg"
+      },
+      {
+       "name": "Haruma Sakuraba",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b253289-jHWbYcXKwyCB.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Miyu Shirato",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b253359-HNdLPLjCDQCm.png"
+      },
+      {
+       "name": "Shuuji Inukai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b253287-m40lluAACjDw.jpg"
+      },
+      {
+       "name": "Kai Itoigawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b253358-NZHDqKtBgkJ3.jpg"
+      },
+      {
+       "name": "Yoshiko Kamoshita",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b253360-NTmttSHWPSBG.jpg"
+      },
+      {
+       "name": "Takumi Ebihara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b263834-5ZngnQl8JOw8.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Too short for what it could've been, and should've been",
+      "excerpt": "I'm a man who really loves the topic of mystery and dark in a story and thanks to some unique arts I can easily fall in love with it; [title] pretty soon conquered my heart in terms of plot, because I loved the plot behind it, and I liked every character, for those few that were there, but I feel really gutted because it was way too short.\n\nMystery, sadness and madness\n\nWhat I loved the most...",
+      "score": 75,
+      "upvotes": 45,
+      "url": "https://anilist.co/review/16884"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Inu to Kuzu",
+    "romaji": "Inu to Kuzu",
+    "native": "犬と屑",
+    "url": "https://anilist.co/manga/135930",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx135930-mxPxahht8jqB.png",
+    "accepted_aliases": [
+     "Inu to Kuzu",
+     "Dog and Scum"
+    ],
+    "mangadex_id": "5f6c9c40-fae7-4f82-8a44-f86dfaa70957"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 86218,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 67725,
+    "average_score": 86,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2015 to 2019"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86218-sIl9tnqHZQyh.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] has always loved shoujo manga and awaits the day she gets a love confession that sends her heart aflutter with bubbles and hearts, and yet when a junior high classmate confesses his feelings to her…she feels nothing. Disappointed and confused, [character] enters high school still unsure how to respond. That’s when [character] sees the beautiful student council president [character] turn down a suitor with such maturity that she’s inspired to ask her for help. But when the next person to confess to [character] is [character] herself, has her shoujo romance finally begun?\n\nNote: Includes eight extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yuri",
+       "rank": 98,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "LGBTQ+ Themes",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Female Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Love Triangle",
+       "rank": 71,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Nio Nakatani",
+       "native": "仲谷鳰",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Yuu Koito",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123528-q3SR8wyDPTCe.png"
+      },
+      {
+       "name": "Touko Nanami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123529-XSxpzTGWAq2a.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Sayaka Saeki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123530-i2u0KClGP7IM.png"
+      },
+      {
+       "name": "Seiji Maki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b128067-8Etz536mz22x.jpg"
+      },
+      {
+       "name": "Koyomi Kanou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127273-Z8nDMPDBAA89.png"
+      },
+      {
+       "name": "Miyako Kodama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b128561-TWh3PyMtgBYu.jpg"
+      },
+      {
+       "name": "Akari Hyuuga",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b128103-QcKJvyKPKMFS.jpg"
+      },
+      {
+       "name": "Riko Hakozaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b128562-s9PzHbFkkSEt.jpg"
+      },
+      {
+       "name": "Rei Koito",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b128564-7uH6UpqE8k8g.png"
+      },
+      {
+       "name": "Suguru Doujima",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b128563-pgBXP0w8X5L4.png"
+      },
+      {
+       "name": "Natsuki  Sonomura ",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b154096-pxZXiNN7ruiF.jpg"
+      },
+      {
+       "name": "Manaka  Yoshida ",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b154097-QvtFi3XkWEw4.jpg"
+      },
+      {
+       "name": "Serizawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b142096-lo7rEhItw7jQ.jpg"
+      },
+      {
+       "name": "Midori Igarashi ",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b154102-tHFF8Frk4kYV.jpg"
+      },
+      {
+       "name": "Hiro",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b154101-17DIzCN4XJJg.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "[title]: The Best Romance Out There",
+      "excerpt": "One day around 2am, I found this manga randomly while browsing the popular list on Anilist and wow am I’m glad I did. I feel it’s necessary to point out that this series is a great romance with or without the yuri aspect, but the yuri aspect adds to it by making it more unique and therefore more noticeable. [title] perfectly combines many positive attributes from the romance genre such as...",
+      "score": 100,
+      "upvotes": 169,
+      "url": "https://anilist.co/review/9473"
+     },
+     {
+      "cost": 25,
+      "summary": "How does it feel to fall in love? A beautiful story!",
+      "excerpt": "Introduction\n\nSad to see this end but all good things do eventually. I absolutely adored this series. First introduced to this series when the anime aired and honestly was quite skeptical of it at first given how the other yuri series' that I had gotten into seemed to rely heavily on fan service or sexual assaults like Citrus does. But seeing the high ratings and reviews it started to get, I was...",
+      "score": 85,
+      "upvotes": 93,
+      "url": "https://anilist.co/review/5204"
+     },
+     {
+      "cost": 25,
+      "summary": "Does it really deserve the rating it has? is one of the best mangas?",
+      "excerpt": "_Bloom Into You_\n\n1.0-_Summary_\n\n[title] tells the story of two girls, [character] who can't fall in love with anyone and the egocentric [character], student council president, who falls in love with [character] and makes her, her emotional support.\n\n2.0-_Storyline_\n\nWe start by getting to know [character] reflecting on her life, thinking about how good it must be to be able to fall in love like in a...",
+      "score": 100,
+      "upvotes": 68,
+      "url": "https://anilist.co/review/17817"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Bloom Into You",
+    "romaji": "Yagate Kimi ni Naru",
+    "native": "やがて君になる",
+    "url": "https://anilist.co/manga/86218",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86218-sIl9tnqHZQyh.jpg",
+    "accepted_aliases": [
+     "Bloom Into You",
+     "Yagate Kimi ni Naru",
+     "Eventually I Will Become Yours",
+     "YagaKimi",
+     "Gdy zakwitnie w nas miłość",
+     "Rồi hoa sẽ nở",
+     "Jednou rozkvetu i já",
+     "Bloom into You",
+     "Eventually, I Will Become Yours"
+    ],
+    "mangadex_id": "69060a67-1d4e-4110-9d29-838bfd99917f"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 114791,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 30174,
+    "average_score": 77,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Sci-Fi",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2020 to 2025"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx114791-Rj07uWUnsgLY.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "What happens when an unlucky girl meets an [character] guy? Pure chaos!\n\nAll [character] wants is a passionate romance like the one in her favorite shojo manga. Unfortunately, her [character] ability makes that impossible. But just as [character] hits rock bottom, [character] sweeps her off her feet—literally! Now she’s become [character]’s unwilling test subject as he works to find a way to trigger a stroke of [character] big enough to kill him for good. However, when the pair discovers a secret organization is hunting them, it puts [character]’s burial plans on hold.\n\nNotes:\n\n- Winner of the 6th Next Manga Award in the Print Manga Category in 2020.\n\n- Includes five extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Super Power",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 88,
+       "spoiler": true
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "Urban Fantasy",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Time Manipulation",
+       "rank": 78,
+       "spoiler": true
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Kaiju",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Dissociative Identities",
+       "rank": 71,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yoshifumi Tozuka",
+       "native": "戸塚慶文",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Fuuko Izumo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b158750-VTbFjpOOnmu5.png"
+      },
+      {
+       "name": "Andy",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b158749-W1XmNGmRJphS.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Shen Xiang",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b160089-NDVQurh5CEDL.png"
+      },
+      {
+       "name": "Rip Tristan",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b180727-HoRkeSiMRTQG.png"
+      },
+      {
+       "name": "Gina  Chamber",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b161088-9XwIEeIIyO55.png"
+      },
+      {
+       "name": "Juiz",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b173518-78goGX9D8Jwb.png"
+      },
+      {
+       "name": "Un Anno",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b205161-5JDAaHyqCC1b.png"
+      },
+      {
+       "name": "Tatiana",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b167313-xxvUs7qjCrXH.png"
+      },
+      {
+       "name": "Nico Vorgeil",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b167315-1lURktYbez7i.png"
+      },
+      {
+       "name": "Billy Alfred",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b167316-a0Ro68jFh0Ga.png"
+      },
+      {
+       "name": "Victor",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b175494-wppVFszl8Qz3.jpg"
+      },
+      {
+       "name": "Latla Mirah",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b180725-DDtQdJSKjqgF.png"
+      },
+      {
+       "name": "Mui",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b251922-FzzpNiSxpp4F.png"
+      },
+      {
+       "name": "Top",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b173517-wMpVroNGefti.png"
+      },
+      {
+       "name": "Isshin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b167314-8KcXuI46rsRP.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "An unique spin on battle shonen that only gets better as time goes on",
+      "excerpt": "Disclaimer: I'm going to try and keep this review spoiler free, but there may be minor spoilers.\n\nWith the upcoming anime adaptation and a lack of reviews on this gem of a manga, I figured I'd write one. I think that [title] is genuinely one of the best Shonen Jump series of the last couple years, so I hope that my review gets some more people to give it a shot.\n\nFirst things first. The...",
+      "score": 89,
+      "upvotes": 69,
+      "url": "https://anilist.co/review/18492"
+     },
+     {
+      "cost": 25,
+      "summary": "[title], the shonen that just keeps getting better!",
+      "excerpt": "Among the new titles in Shonen Jump, there's a manga that's not very popular with the public, but which deserves success for its originality and its characters. I'm talking, of course, about [title]!\nWritten and drawn since 2020 by Yoshifumi Tozuka, the manga currently has 190 chapters and an anime, currently airing, produced by David Production. [character] Unuck is published in Weekly Shonen...",
+      "score": 93,
+      "upvotes": 34,
+      "url": "https://anilist.co/review/23292"
+     },
+     {
+      "cost": 25,
+      "summary": "The exact moment, that [title], win me.",
+      "excerpt": "This is a reply, while at the same time, my review of [title], in response to this tweet\nTo the user: Nero (Avatar Era) / @GearlessScarab\nWhich, for obvious reasons, would never fit there without making A LOT OF EFFORT.\nBut for \"reasons\" of not wanting to make the text too broken, I decided to send it here.\n\n First of all, I warn you that there are spoilers SPECIFICALLY from:\n- _Jujutsu...",
+      "score": 100,
+      "upvotes": 21,
+      "url": "https://anilist.co/review/24616"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Undead Unluck",
+    "romaji": "Undead Unluck",
+    "native": "アンデッドアンラック",
+    "url": "https://anilist.co/manga/114791",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx114791-Rj07uWUnsgLY.jpg",
+    "accepted_aliases": [
+     "Undead Unluck",
+     "Undead + Unluck"
+    ],
+    "mangadex_id": "cc1b8669-82b2-4232-99c1-40d48fc2d988"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 141013,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 22280,
+    "average_score": 82,
+    "genres": [
+     "Drama",
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2021, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx141013-YZhKrs2IqxWY.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "I thought I’d finally escaped my hellish life when I died in an airplane crash, but I fell into another nightmare when I awoke as [character], a minor villain from a historical novel destined to die at the hands of her husband, [character]. Surviving with the dysfunctional [character] family is hard enough, but now I have to marry the man who will kill me! Still, it’s okay, I just have to convince [character], his family, and all his countrymen that I’m completely harmless! How hard can that be?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 89,
+       "spoiler": false
+      },
+      {
+       "name": "Marriage",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Bullying",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 82,
+       "spoiler": true
+      },
+      {
+       "name": "Isekai",
+       "rank": 72,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Si-Ru",
+       "native": "시루",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Nyangiwa Hyangsillyo",
+       "native": "냥이와향신료",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Rudbeckia de Borgia",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b254452-uOYFcJV4JYc3.png"
+      },
+      {
+       "name": "Iske van Omerta",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b255954-bVBoPKAujYLj.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Elenia Van Omerta",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b315359-kLhVXwGE76Ba.png"
+      },
+      {
+       "name": "Cezar de Borgia",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b315358-qOo3vK2qRZvT.png"
+      },
+      {
+       "name": "Freya Van Furiana",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b315360-RU3pTsDsmOYE.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "When a Traumatized People-Pleasing Princess and a Traumatized Emotionally-Constipated Asshole Fall in Love.",
+      "excerpt": "_\ni'm rather biased regarding this series and can't praise it enough, but i believe it is for a reason, so brace yourself for unashamed gushing\n\nWILL CONTAIN MAJOR SPOILERS + TRIGGER WARNING\nGlossary: FL, [character]-female lead; ML, Izek-male lead\n_\n\nSummary: I thought I’d finally escaped my hellish life when I died in an airplane crash, but I fell into another nightmare when I awoke as [character] de...",
+      "score": 100,
+      "upvotes": 74,
+      "url": "https://anilist.co/review/18922"
+     }
+    ]
+   },
+   "answer": {
+    "title": "How to Win My Husband Over",
+    "romaji": "Nampyeoneul Nae Pyeoneuro Mandeuneun Bangbeop",
+    "native": "남편을 내 편으로 만드는 방법",
+    "url": "https://anilist.co/manga/141013",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx141013-YZhKrs2IqxWY.png",
+    "accepted_aliases": [
+     "How to Win My Husband Over",
+     "Nampyeoneul Nae Pyeoneuro Mandeuneun Bangbeop",
+     "How to Get My Husband on My Side",
+     "Les Intrigues d'une Borgia",
+     "Como Fazer de Um Marido Uma Aliança",
+     "Nampyeon'eul Nae Pyeon'euro Mandeuneun Bangbeob"
+    ],
+    "mangadex_id": "cf69e2fd-9833-4f89-9cad-f470a280a256"
+   },
+   "review_notes": [
+    "de"
+   ]
+  },
+  {
+   "anilist_id": 101700,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 15981,
+    "average_score": 77,
+    "genres": [
+     "Drama",
+     "Romance"
+    ],
+    "demographic": [
+     "Shoujo"
+    ],
+    "release": "2017 to 2026"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx101700-Qut7CCYTPF1F.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] is a 16-year-old high school first-year who has always been ambivalent about love, preferring instead to have a lively life with her family and friends. So when she sees her schoolmate, [character], sitting in the snow after a messy, public breakup, she thinks nothing of offering to share her umbrella. But when he asks her out in the middle of her classroom the next day, she can’t help but feel that her life is about to change in a big way...\n\nNote: Chapter count includes one epilogue bonus chapter."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Female Protagonist",
+       "rank": 89,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 67,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 66,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Megumi Morino",
+       "native": "森野萌",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Saki Hananoi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b172523-pV7Ji4HsVEnd.png"
+      },
+      {
+       "name": "Hotaru Hinase",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b221145-RIc286k5ZPUo.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Souhei Yao",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b301078-HteITDusMAVO.jpg"
+      },
+      {
+       "name": "Keigo Kurata",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b301088-36wOKjxX0dct.jpg"
+      },
+      {
+       "name": "Hibiki Asami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b301089-8K9HfKU2oWOq.jpg"
+      },
+      {
+       "name": "Satomi Satomura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b301077-CCBYz3NlYvSx.jpg"
+      },
+      {
+       "name": "Tsukiha Shibamura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b301090-THkZpqgFqZKY.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "no matter how romantic and self-sacrificing it sounds, drowning someone in love can be a very selfish thing to do",
+      "excerpt": "People love obsession. It just seems so romantic, so exhilarating to have someone be infatuated with you, to think of you and only you, to put your happiness and needs before anything and anyone else. It explains the popularity of yandere love interests in manga and otome games, and western romances, too, feature quite a bit of posessive-obsessive alpha-shmalpha tortured-past male love interests...",
+      "score": 100,
+      "upvotes": 126,
+      "url": "https://anilist.co/review/21085"
+     },
+     {
+      "cost": 25,
+      "summary": "It actually does get better",
+      "excerpt": "[title] \n\nIf ever there was a manga I'd encourage you to stick through to the end, It'd be this one. I say this knowing full well how the beginning looks. I say this as an attempt to encourage you to not make base assumptions about this manga like i did. From its rather mature writing to extremely subtle character development, this manga is the slowest of slow burns, and what...",
+      "score": 100,
+      "upvotes": 13,
+      "url": "https://anilist.co/review/32560"
+     }
+    ]
+   },
+   "answer": {
+    "title": "A Condition Called Love",
+    "romaji": "Hananoi-kun to Koi no Yamai",
+    "native": "花野井くんと恋の病",
+    "url": "https://anilist.co/manga/101700",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx101700-Qut7CCYTPF1F.jpg",
+    "accepted_aliases": [
+     "A Condition Called Love",
+     "Hananoi-kun to Koi no Yamai",
+     "I'm addicted to you",
+     "A tes côtés",
+     "Ein Gefühl namens Liebe",
+     "Adicto a ti",
+     "Una enfermedad llamada amor",
+     "Hananoi và triệu chứng tình yêu",
+     "Viciado em Você",
+     "Hananoi-kun and the Love Sickness",
+     "I'm Addicted to You."
+    ],
+    "mangadex_id": "d110834c-0280-42fe-95d9-4f79e939ca0a"
+   },
+   "review_notes": []
+  }
+ ],
+ "choices": [
+  {
+   "i": 176897,
+   "n": "Dameo no Shiina-senpai to Yabao no Sasaki-kun",
+   "p": 1939,
+   "y": 2022,
+   "o": "manga",
+   "a": [
+    "Dameo To Yaba Otoko",
+    "Dameo to Yabao"
+   ]
+  },
+  {
+   "i": 73509,
+   "n": "Blade Dance of Elementalers",
+   "p": 2321,
+   "y": 2012,
+   "o": "manga",
+   "r": "Seirei Tsukai no Blade Dance",
+   "a": [
+    "Seirei Tsukai no Kenbu",
+    "Seirei Tsukai no Kembu",
+    "Blade Dance of the Spirit Summoner"
+   ]
+  },
+  {
+   "i": 93413,
+   "n": "Asobiai",
+   "p": 85,
+   "y": 2013,
+   "o": "manga",
+   "a": [
+    "Play Love"
+   ]
+  }
+ ]
+}

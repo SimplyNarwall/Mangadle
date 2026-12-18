@@ -1,0 +1,1334 @@
+{
+ "date": "2026-12-27",
+ "number": 47,
+ "reviewed": false,
+ "rebuilds": 0,
+ "start_points": 1000,
+ "built_at": "2026-12-17",
+ "titles": [
+  {
+   "anilist_id": 161907,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 3031,
+    "average_score": 68,
+    "genres": [
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2023, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx161907-OeyrbO4URUkD.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Eve was once a human woman who loved to read romance novels. But after being reincarnated as an ice magic-wielding wolf hybreed in one of her favorite stories, Eve runs into a dragon hybreed named Rahel who will kill her in the future and fall in love with her little brother, Sion. Now, Eve thinks her only hope of survival is to save enough money to move to the human world. But as Rahel grows more attached to her, Eve has no idea if she'll cool Rahel's fiery nature or burn in a blazing inferno!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Heterosexual",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Shapeshifting",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Isekai",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yeongyeon",
+       "native": "연견",
+       "role": "Story"
+      },
+      {
+       "name": "Gyeoulhae",
+       "native": "겨울해",
+       "role": "Art"
+      },
+      {
+       "name": "Yu-Hwa Chae",
+       "native": "채유화",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Frozen Wolf, Fire Dragon",
+    "romaji": "Yeojuingongi Nareul Saeeonniro Jeomjjigeotda",
+    "native": "여주인공이 나를 새언니로 점찍었다",
+    "url": "https://anilist.co/manga/161907",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx161907-OeyrbO4URUkD.jpg",
+    "accepted_aliases": [
+     "Frozen Wolf, Fire Dragon",
+     "Yeojuingongi Nareul Saeeonniro Jeomjjigeotda",
+     "The Heroine Has Her Eyes on Me as Her Brother's Wife",
+     "The Female Lead Turn Me Into Her New Sister",
+     "The Heroine Wants Me as Her Sister-in-Law",
+     "De feu et de glace",
+     "The Female Lead Turns Me Into Her New Sister"
+    ],
+    "mangadex_id": "23c0e89e-3a9c-421e-9e46-c800f84a657f"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 100568,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 66494,
+    "average_score": 85,
+    "genres": [
+     "Adventure",
+     "Drama",
+     "Psychological"
+    ],
+    "demographic": [],
+    "release": "2016"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx100568-4BC0PsdwU4bL.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "A world where everything has been lost. A boy and a girl alone together. A spark of hope kindled between them. All they can do is move forward. But against broken adults and devastating despair, how long will they be able to keep going...?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Survival",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Philosophy",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Post-Apocalyptic",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "War",
+       "rank": 91,
+       "spoiler": true
+      },
+      {
+       "name": "Religion",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 88,
+       "spoiler": true
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Child Cast",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Travel",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Crime",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Time Skip",
+       "rank": 78,
+       "spoiler": true
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 73,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Ji-Hun Jeong",
+       "native": "정지훈",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Geu Sonyeon",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b184330-Iz1UIX3ytdZL.jpg"
+      },
+      {
+       "name": "Geu Sonyeo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b197692-b5zbkzc4Hkt3.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Jeongjangeul Ibeun Namja",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b312089-hKpqUEFSSWEN.png"
+      },
+      {
+       "name": "Sonyeoui Abeoji",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b312094-scqBjrCWJEyw.png"
+      },
+      {
+       "name": "Unjeonsa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b312080-lrixDaAaojZr.png"
+      },
+      {
+       "name": "Haebyeonga Yeoja",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b312091-1xpytbn9V9qE.png"
+      },
+      {
+       "name": "Isanghan Namja",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b312087-7h5zI8VFE05u.png"
+      },
+      {
+       "name": "Supsogui Sonyeo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b312088-C628gNPXxqhW.png"
+      },
+      {
+       "name": "Eolini",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b312093-dvGCZUbanrkw.png"
+      },
+      {
+       "name": "Soseolga",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b312096-DjpPfsmOh7nB.png"
+      },
+      {
+       "name": "Haebyeonga Namja",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b312097-1BOK1QyTQvq9.png"
+      },
+      {
+       "name": "Supsogui Sonyeon",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b312090-AExMNCYEOO5M.png"
+      },
+      {
+       "name": "Angyeongeul Sseun Yeoja",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b312092-UPeWJ9w6ZjSi.png"
+      },
+      {
+       "name": "Noin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b312095-T4tVvQFcWjZI.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "A merciless and haunting tale of two children who travel throughout a world ravaged by war.",
+      "excerpt": "I don’t often throw around the word “Masterpiece”, but I think it truly applies to this story.\n\nIn just 21 chapters, the author manages to build a believable post-apocalyptic world and attach you to the characters who are traveling through it. It does a fantastic job of tackling a variety of issues in the world today, addressing questions we must answer as individuals as well as those which we...",
+      "score": 100,
+      "upvotes": 307,
+      "url": "https://anilist.co/review/7344"
+     },
+     {
+      "cost": 25,
+      "summary": "The End of the Road",
+      "excerpt": "This review contains full spoilers.\n\nVarious stories tackle the meaning of life— from _Berserk’s_ message on finding yourself to _Onani Master Kurosawa’s_ value of human connection. Fiction is a means to deliver a message; what’s more pertinent than living in itself? So, with the suffocating influx of series telling us about our own existence, how does Ji-Hun Jeong’s [title] fair?\n\nThe Beauty...",
+      "score": 70,
+      "upvotes": 108,
+      "url": "https://anilist.co/review/17716"
+     },
+     {
+      "cost": 25,
+      "summary": "[title], uma das mais sublimes Magnum Opus que já encontrei",
+      "excerpt": "[title] é a obra perfeita que veio para mim no momento perfeito\n\nEu não sei se conseguiria colocar em palavras o quanto essa obra mexeu comigo. O existencialismo abordado nesse manhwa já havia sido abordado por outras obras, e provavelmente ainda vai ser abordado por incontáveis obras no futuro. Eu já era um pouco familiarizado com niilismo e absurdismo, mas nenhuma outra obra com essas...",
+      "score": 100,
+      "upvotes": 56,
+      "url": "https://anilist.co/review/8840"
+     }
+    ]
+   },
+   "answer": {
+    "title": "The Horizon",
+    "romaji": "Supyeongseon",
+    "native": "수평선",
+    "url": "https://anilist.co/manga/100568",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx100568-4BC0PsdwU4bL.png",
+    "accepted_aliases": [
+     "The Horizon",
+     "Supyeongseon",
+     "El horizonte",
+     "Horizont"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 97337,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 20618,
+    "average_score": 80,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2016 to 2017"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx97337-aotf0vw3Ta1F.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "A story of two people determined to hold on to one another. [character], a high school girl from a town deep in the mountains, dreams of an unfamiliar life in Tokyo. [character], a high school boy from Tokyo, dreams that he is a girl living in the mountains. As the two begin swapping lives, a miraculous story is set in motion."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Body Swapping",
+       "rank": 88,
+       "spoiler": true
+      },
+      {
+       "name": "Urban Fantasy",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Time Manipulation",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 60,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 60,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Ranmaru Kotone",
+       "native": "琴音らんまる",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Makoto Shinkai",
+       "native": "新海誠",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Mitsuha Miyamizu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b121514-MGI7JRluscpz.png"
+      },
+      {
+       "name": "Taki Tachibana",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b121516-kuPVJLNsH5uE.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Miki Okudera",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b121522-TeGSD6ESVtc0.jpg"
+      },
+      {
+       "name": "Yotsuha Miyamizu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/121518-wB61TbuDbqOc.jpg"
+      },
+      {
+       "name": "Katsuhiko Teshigawara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/121524-aSUbujPYjFRX.jpg"
+      },
+      {
+       "name": "Sayaka Natori",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/121521-Kicx28xd5UGp.jpg"
+      },
+      {
+       "name": "Tsukasa Fujii",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/121517-JHgyJZkaxYiW.jpg"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "your name.",
+    "romaji": "Kimi no Na wa.",
+    "native": "君の名は。",
+    "url": "https://anilist.co/manga/97337",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx97337-aotf0vw3Ta1F.jpg",
+    "accepted_aliases": [
+     "your name.",
+     "Kimi no Na wa.",
+     "Twoje imię.",
+     "Senin adın.",
+     "To bylo tvé jméno."
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 180422,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 18089,
+    "average_score": 75,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2024, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx180422-dRRQ8aeSAYum.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] returns to the countryside for high school with a plan to win the heart of her childhood crush! They're both fools in love… because she's too dense to figure out he likes her back!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Heterosexual",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Kuudere",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Slapstick",
+       "rank": 68,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 60,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Shinta Harekawa",
+       "native": "晴川シンタ",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Akira Momose",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b346752-rUifvP3T4ZPf.png"
+      },
+      {
+       "name": "Hajime Kugayama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b356301-5sYBUduBitIz.png"
+      }
+     ],
+     "supporting": null
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "It's not a failure, it's a setback, what's important is to keep taking one step after another in the countryside where…",
+      "excerpt": "[character] no Hatsukoi Hatan-chuu, or [title], is a romcom manga series which is currently making waves in Japan ranking 6th in the Next Manga Awards 2025 (unfortunately this year it didn't get nominated).\n\nThe manga is set in the countryside where, as you have probably guessed, our protagonists are head over heels for each other but doesn't know what their crush feels for them…...",
+      "score": 95,
+      "upvotes": 9,
+      "url": "https://anilist.co/review/33543"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Akira Failing in Love",
+    "romaji": "Momose Akira no Hatsukoi Hatan-chuu.",
+    "native": "百瀬アキラの初恋破綻中。",
+    "url": "https://anilist.co/manga/180422",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx180422-dRRQ8aeSAYum.jpg",
+    "accepted_aliases": [
+     "Akira Failing in Love",
+     "Momose Akira no Hatsukoi Hatan-chuu.",
+     "Momose Akira's First Love is a Failure.",
+     "Momose Akira's First Love Is Coming Apart.",
+     "Akira Momose fracasa en el amor",
+     "Les premières amours difficiles d’Akira Momose"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 159385,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 13636,
+    "average_score": 71,
+    "genres": [
+     "Action",
+     "Fantasy",
+     "Supernatural"
+    ],
+    "demographic": [],
+    "release": "2022, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx159385-7Z64DffheFvv.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Baphomet is the ruthless, dispassionate lord of the Abyssal Tower, a mysterious, monster-filled dungeon plaguing the human world. Many Hunters seek to defeat him and bring the tower down to no avail. Despite his demonic power, Baphomet grows curious about humanity. One day, Baphomet is defeated by Raven, the strongest Hunter, and realizes that his true wish is to be just like the humans he previously looked down on. In death, he is granted his wish, as he awakens as a human – without his powers!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Reincarnation",
+       "rank": 73,
+       "spoiler": true
+      },
+      {
+       "name": "Demons",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 66,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 65,
+       "spoiler": false
+      },
+      {
+       "name": "Urban Fantasy",
+       "rank": 60,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "LuckS",
+       "native": "럭스",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": [
+      {
+       "name": "Li-Ja Gwan",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b297332-pcrILkKvk1IB.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "I Was the Final Boss",
+    "romaji": "Boss-yeusseum",
+    "native": "보스였음",
+    "url": "https://anilist.co/manga/159385",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx159385-7Z64DffheFvv.jpg",
+    "accepted_aliases": [
+     "I Was the Final Boss",
+     "Boss-yeusseum",
+     "I Used to Be a Boss"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 167423,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 10699,
+    "average_score": 70,
+    "genres": [
+     "Comedy",
+     "Ecchi",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2023, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx167423-YntPE72Qy0xz.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Sometimes, when life is hard, you just need a \"friend.\"\n\nWorking at a game company, [character] (23), is a \"normal\" guy who is a steady presence on and off the job. [character] (27) is a \"hard-core\" woman who likes to go all out at everything she does. Two people who usually wouldn't get along become \"friends\" by chance...? The is the start of an workplace \"friendship\" comedy that's a little sweet but also a little heavy!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Office Lady",
+       "rank": 97,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 95,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Kuudere",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Aromantic",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Work",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Otaku Culture",
+       "rank": 73,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Enma Akiyama",
+       "native": "あきやまえんま",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Noa Saotome",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b314651-CxO8IQQf8fZF.png"
+      },
+      {
+       "name": "Rihito Ootsuka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b314652-vRY4JfCjlP2T.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Negiemon",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b315656-VxIgf5vpSLFU.png"
+      },
+      {
+       "name": "Ririna Tachibana",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b334724-QkpKdEZHVXuZ.png"
+      },
+      {
+       "name": "Toyotake",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b315657-6x3uiqS5Gl2X.jpg"
+      },
+      {
+       "name": "Momone Kizaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b411948-ul14q7AX2bXd.jpg"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Noa-Senpai is My Friend.",
+    "romaji": "Noa-senpai wa Tomodachi.",
+    "native": "のあ先輩はともだち。",
+    "url": "https://anilist.co/manga/167423",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx167423-YntPE72Qy0xz.jpg",
+    "accepted_aliases": [
+     "Noa-senpai wa Tomodachi.",
+     "Noa Is My Senior, and My Friend.",
+     "Noa-Senpai is My Friend.",
+     "Noa is My Senior, and My Friend."
+    ],
+    "mangadex_id": "3169544f-4b87-4a14-917b-f73600941f55"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 35651,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 11084,
+    "average_score": 81,
+    "genres": [
+     "Action"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "1990 to 1998"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx35651-sHp8kXGHwBZH.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] transfers into Suzuran All-Boys High School, a school so notorious for its uniformed delinquents that locals call them the [title]. What begins as one transfer student’s casual brawls becomes an escalating war between factions, gangs, and legends, with bonds forged in violence and loyalty pushed past the breaking point. \n\n[title] is the prequel of the manga \"Worst\", and it a story occurring in Suzuran two years before the story of \"Worst.\""
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Delinquents",
+       "rank": 98,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Gangs",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Martial Arts",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 72,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Hiroshi Takahashi",
+       "native": "高橋ヒロシ",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Harumichi Bouya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/19498.jpg"
+      },
+      {
+       "name": "Yasuo Yasuda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b23951-lscx78tUYmY1.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Saburou Hanazawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b15884-KAL2Et4jSwxf.png"
+      },
+      {
+       "name": "Megumi Hayashida",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/23945.jpg"
+      },
+      {
+       "name": "Ryuushin Kunou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b54117-Itirn3MbfNuW.png"
+      },
+      {
+       "name": "Osamu Furukawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/23954.jpg"
+      },
+      {
+       "name": "Toshiaki Honjou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/23949.jpg"
+      },
+      {
+       "name": "Bandou Hideto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/29160.jpg"
+      },
+      {
+       "name": "Hiromi Kirishima",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b23948-tNIBOv3TrNdQ.jpg"
+      },
+      {
+       "name": "Makoto Sugihara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b23950-1OTSnK7DislW.png"
+      },
+      {
+       "name": "Kanayama Jou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b35056-SnA8iZrjbt80.png"
+      },
+      {
+       "name": "Hideyoshi Katou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/15886.jpg"
+      },
+      {
+       "name": "Tatsuya Bitou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b69749-6f3gxvvO59UT.jpg"
+      },
+      {
+       "name": "KoUichi Haruyama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/69751.jpg"
+      },
+      {
+       "name": "Osamu Takanashi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/69857.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "No cage can stop a crow from taking flight.",
+      "excerpt": "Prelude\n\nSuzuran, a school where all of society's misfits coagulate. Those who attend have no future in studying, their place in the world is etablished by holding up their fists, ready to take action against those around them. In this violent society, physical strength remains to be the be-all and end-all amongst the teenagers with nothing else to prove. Suzuran maintains a well etablished...",
+      "score": 95,
+      "upvotes": 43,
+      "url": "https://anilist.co/review/15695"
+     },
+     {
+      "cost": 25,
+      "summary": "Birds belong in the sky",
+      "excerpt": "(A few mild spoilers) \nCool delinquent manga that provides style but also substance with social commentary on frustrated youth.\n\nThe main character [character] is a solid character. He's laid back, funny with a monkey like playful personality but can get serious when he needs to. \nThe cast as a whole is quite solid also. They're likeable characters and they have a certain presence, but none...",
+      "score": 86,
+      "upvotes": 20,
+      "url": "https://anilist.co/review/14781"
+     }
+    ]
+   },
+   "answer": {
+    "title": "CROWS",
+    "romaji": "Crows",
+    "native": "クローズ",
+    "url": "https://anilist.co/manga/35651",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx35651-sHp8kXGHwBZH.png",
+    "accepted_aliases": [
+     "CROWS",
+     "Crows: Bouya Harumichi",
+     "Kargalar",
+     "Crows Gaiden: Katagiri Ken Monogatari",
+     "Crows Gaiden"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 100998,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manhua",
+    "format": "series",
+    "popularity": 1552,
+    "average_score": 70,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2015 to 2018"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/100998-6eGOmXorRCNx.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "High school student Xiao Xiang An is experiencing life in the big city for the first time while she is staying with her distant relatives. At the behest of her relative's friends, she ends up disguising herself and sneaking into a bar with them where she runs into a handsome and charming employee. The following day she goes back to her regular appearance only to have a very different encounter, meeting a guy who is nothing but rude and hateful!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "School",
+       "rank": 66,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 50,
+       "spoiler": false
+      },
+      {
+       "name": "Bullying",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Zuo Xiao Ling",
+       "native": "左小翎",
+       "role": "Story"
+      },
+      {
+       "name": "Ke Xiao Sha",
+       "native": "壳小杀",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Chasing The Sun",
+    "romaji": "Chao Hua Xi Shi",
+    "native": "朝花惜时",
+    "url": "https://anilist.co/manga/100998",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/100998-6eGOmXorRCNx.jpg",
+    "accepted_aliases": [
+     "Chasing The Sun",
+     "Chao Hua Xi Shi",
+     "Chasing the Sun",
+     "Flowers in Time"
+    ],
+    "mangadex_id": "7ccba961-2bbf-4330-97c1-6a923bc66e8e"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 54822,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 14254,
+    "average_score": 73,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Ecchi",
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2010, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx54822-RtRk8BhQz7R5.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Everyday is a normal day in the small town where [character] lives. However, everything changed on the day of the Black Sun, and following it, a magician appears before him. The Black Sun caused the Breakdown Phenomenon which destroyed the town where he lives. Because of this, his normal life was artificially reconstructed by a Grimoire that his childhood friend had left. Just what is the purpose of the magician coming to the town? What will he do with the Grimoire's keepsake?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Nudity",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Female Cast",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Magic",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Female Harem",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Polyamorous",
+       "rank": 60,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Kenji Saitou",
+       "native": "サイトウケンジ",
+       "role": "Story"
+      },
+      {
+       "name": "Akinari Nao",
+       "native": "奈央晃徳",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Lilith Asami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b52883-c8iS3mq7deeb.png"
+      },
+      {
+       "name": "Lieselotte Sherlock",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b68397-EGnq9dvdsDyp.png"
+      },
+      {
+       "name": "Arata Kasuga",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b42391-UdBonh0v1e6c.png"
+      },
+      {
+       "name": "Levi Kazama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b52885-cqZ8vUbPQkIY.png"
+      },
+      {
+       "name": "Yui Kurata",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b52887-Kjz3W8kwZvgy.png"
+      },
+      {
+       "name": "Mira Yamana",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b52891-eZKcD1U2411W.png"
+      },
+      {
+       "name": "Akio Fudou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b52889-leCPSOEz7jsR.png"
+      },
+      {
+       "name": "Arin Kannazuki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b56701-8kwNt7u6EC0A.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Sora",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b126070-8ratU20kntOQ.png"
+      },
+      {
+       "name": "Selina Sherlock",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b68373-0d8ngr3OGJcn.png"
+      },
+      {
+       "name": "Lugh",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b135747-91thIUh5yKLp.png"
+      },
+      {
+       "name": "Hijiri Kasuga",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b135746-0JM2A8cKsWAn.png"
+      },
+      {
+       "name": "Ilias Fragment",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b135745-q3fWYTFFB2WE.png"
+      },
+      {
+       "name": "Biblia Gakuenchou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b135744-77gtNoN4WHUb.jpg"
+      },
+      {
+       "name": "Lilim ",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b160245-eAJsVdkmf001.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Trinity Seven: The Seven Magicians",
+    "romaji": "Trinity Seven: 7-nin no Mahoutsukai",
+    "native": "トリニティセブン 7人の魔書使い",
+    "url": "https://anilist.co/manga/54822",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx54822-RtRk8BhQz7R5.jpg",
+    "accepted_aliases": [
+     "Trinity Seven: The Seven Magicians",
+     "Trinity Seven: 7-nin no Mahoutsukai",
+     "Trinity Seven: Shichinin no Mahoutsukai",
+     "Trinity 7",
+     "Trinity Seven: l'accademia delle sette streghe",
+     "Trinity Seven",
+     "Trinity Seven - 7-Nin no Masho Tsukai",
+     "Trinity Seven - The 7 Magicians"
+    ],
+    "mangadex_id": "12ac16ec-8894-420b-bc03-eade9340dfd8"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 196902,
+   "source": "fallback",
+   "tier": "random",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 67,
+    "average_score": null,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2025, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx196902-Prv7Jj2kxZCX.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Former special agent Pi Bo-Ra! Become the manager of the rotten, trashy singer Choi Kang! She's a fan of the rotten, trashy singer Choi Kang! Is she a manager or an instructor? A ruthless manager's project to revive a trashy singer! [title]!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Long Strip",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Ma-Dam Hyeon",
+       "native": "현마담",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Choegang Manager",
+    "romaji": "Choegang Manager",
+    "native": "최강 매니저",
+    "url": "https://anilist.co/manga/196902",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx196902-Prv7Jj2kxZCX.jpg",
+    "accepted_aliases": [
+     "Choegang Manager",
+     "The Ultimate Manager",
+     "The Strongest Manager"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  }
+ ],
+ "choices": [
+  {
+   "i": 161907,
+   "n": "Frozen Wolf, Fire Dragon",
+   "p": 3031,
+   "y": 2023,
+   "o": "manhwa",
+   "r": "Yeojuingongi Nareul Saeeonniro Jeomjjigeotda",
+   "a": [
+    "The Heroine Has Her Eyes on Me as Her Brother's Wife",
+    "The Female Lead Turn Me Into Her New Sister",
+    "The Heroine Wants Me as Her Sister-in-Law",
+    "De feu et de glace",
+    "The Female Lead Turns Me Into Her New Sister"
+   ]
+  },
+  {
+   "i": 100998,
+   "n": "Chasing The Sun",
+   "p": 1552,
+   "y": 2015,
+   "o": "manhua",
+   "r": "Chao Hua Xi Shi",
+   "a": [
+    "Chasing the Sun",
+    "Flowers in Time"
+   ]
+  },
+  {
+   "i": 196902,
+   "n": "Choegang Manager",
+   "p": 67,
+   "y": 2025,
+   "o": "manhwa",
+   "a": [
+    "The Ultimate Manager",
+    "The Strongest Manager"
+   ]
+  }
+ ]
+}

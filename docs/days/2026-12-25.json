@@ -1,0 +1,1423 @@
+{
+ "date": "2026-12-25",
+ "number": 45,
+ "reviewed": false,
+ "rebuilds": 0,
+ "start_points": 1000,
+ "built_at": "2026-12-17",
+ "titles": [
+  {
+   "anilist_id": 105780,
+   "source": "fallback",
+   "tier": "random",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 1142,
+    "average_score": 54,
+    "genres": [
+     "Action",
+     "Sci-Fi"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2018 to 2019"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105780-lE10V0YNFtGz.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Daigo Minai only has two goals—helping his sister pay off their late parents’ debt and graduating high school. But when he meets Arata One, a computer genius with an IQ of 191 and a penchant for punishing criminals, he gets saddled with a third—using his muscle to help One achieve his dream of one day ruling the city as the wizard-level hacker “ne0” by taking down one criminal at a time.\n\nNote: Includes six extras chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Delinquents",
+       "rank": 30,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Hirao Tomohide",
+       "native": "平尾友秀",
+       "role": "Story"
+      },
+      {
+       "name": "Mizuki Yoda",
+       "native": "依田瑞稀",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "ne0;lation",
+    "romaji": "neØ;lation",
+    "native": "neØ;lation",
+    "url": "https://anilist.co/manga/105780",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105780-lE10V0YNFtGz.png",
+    "accepted_aliases": [
+     "ne0;lation",
+     "neØ;lation",
+     "neolation",
+     "neo;lation",
+     "Ne0;lation",
+     "Ne∅;lation",
+     "Ne∅lation",
+     "Ne0lation",
+     "Neo;lation",
+     "Neolation"
+    ],
+    "mangadex_id": "55487d3f-bb46-4c48-933e-80e707a4f3dc"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 141958,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 23339,
+    "average_score": 75,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "demographic": [],
+    "release": "2021, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx141958-y46ASozodVNW.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] is an F-ranker overshadowed by his little brother, an S-ranker. All he does is get in his brother’s way, causing trouble wherever he goes. When a seemingly routine dungeon raid goes wrong and costs [character] his brother’s life, [character] decides to use the wish granted by clearing the dungeon to reset his timeline. The plan was to lead a quiet life from now on… but now it turns out he can help other people become S-rankers?! Maybe this is [character]'s chance at building his own entourage of powerful metahumans… but it may be easier said than done."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Found Family",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Urban Fantasy",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Dungeon",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Time Manipulation",
+       "rank": 82,
+       "spoiler": true
+      },
+      {
+       "name": "Full Color",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Age Regression",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Super Power",
+       "rank": 73,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "seri",
+       "native": "seri",
+       "role": "Story"
+      },
+      {
+       "name": "Biwan",
+       "native": "비완 ",
+       "role": "Art"
+      },
+      {
+       "name": "Geun-Seo",
+       "native": "근서",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Yu-Jin Han",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b272851-JdFI7qtzfbUP.jpg"
+      },
+      {
+       "name": "Yu-Hyeon Han",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b272852-cnxQyAlwFwO0.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Hyeon-Je Seong",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b294434-5WM2d27k5BEE.jpg"
+      },
+      {
+       "name": "Peace",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b272855-OgaYply10SP4.png"
+      },
+      {
+       "name": "Ye-Rim Park",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b272853-97VXOPdIslOY.jpg"
+      },
+      {
+       "name": "Myeong-U Yu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b272854-0UYS2PQmcfmd.jpg"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "My S-Class Hunters",
+    "romaji": "Naega Kiun S-Geupdeul",
+    "native": "내가 키운 S급들",
+    "url": "https://anilist.co/manga/141958",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx141958-y46ASozodVNW.jpg",
+    "accepted_aliases": [
+     "My S-Class Hunters",
+     "Naega Kiun S-Geupdeul",
+     "The S-Classes That I Raised",
+     "The S-Grades I Raised",
+     "Los clase S que crié"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 104503,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 24375,
+    "average_score": 73,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama",
+     "Fantasy",
+     "Mecha",
+     "Romance"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2018 to 2024"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx104503-O9OmaU1sVCNW.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Office worker [character] is reincarnated into a particularly punishing dating sim video game, where women reign supreme and only beautiful men have a seat at the table. But [character] has a secret weapon: he remembers everything from his past life, which includes a complete playthrough of the very game in which he is now trapped. Watch [character] spark a revolution to change this new world in order to fulfill his ultimate desire…of living a quiet, easy life in the countryside!\n\nNote: Includes four extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Male Protagonist",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Isekai",
+       "rank": 87,
+       "spoiler": false
+      },
+      {
+       "name": "Reincarnation",
+       "rank": 83,
+       "spoiler": true
+      },
+      {
+       "name": "Anti-Hero",
+       "rank": 77,
+       "spoiler": false
+      },
+      {
+       "name": "Female Harem",
+       "rank": 74,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Jun Shiosato",
+       "native": "潮里潤",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Yomu Mishima",
+       "native": "三嶋与夢",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Leon Fou Bartfort",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b152674-S1Y9XCN8O2jb.jpg"
+      },
+      {
+       "name": "Angelica Rafua Redgrave",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b152676-NiGb8kgNuHmp.jpg"
+      },
+      {
+       "name": "Olivia",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b152673-PXt43BGpEBbU.jpg"
+      },
+      {
+       "name": "Luxion",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b161418-tfjkmMwdEB2W.jpg"
+      },
+      {
+       "name": "Marie Fou Lafuan",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b152675-3vTucl59ydOT.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Julius  Rafa Holfort",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b168842-BWD5DWfLIxEb.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "The perfect series for anyone who is their own biggest critic and still feels like they are just faking it.",
+      "excerpt": "_\"If this story had a main character, he'd save everyone and live happily ever after. Then, look at me. I really am just a mob. If a hero that could save everyone appeared, I'd do all I can to support his cause. I failed to become a hero or a main character.\" - [character] to [character], from Ch. 63 Reckoning_\n\nAt first glance, [title] might look like just another flashy isekai. But honestly,...",
+      "score": 87,
+      "upvotes": 14,
+      "url": "https://anilist.co/review/27243"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs",
+    "romaji": "Otomege Sekai wa Mob ni Kibishii Sekai desu",
+    "native": "乙女ゲー世界はモブに厳しい世界です",
+    "url": "https://anilist.co/manga/104503",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx104503-O9OmaU1sVCNW.jpg",
+    "accepted_aliases": [
+     "Trapped in a Dating Sim: The World of Otome Games is Tough for Mobs",
+     "Otomege Sekai wa Mob ni Kibishii Sekai desu",
+     "The World of Otome Games is a Tough for Mobs",
+     "mobuseka",
+     "Trapped in a Dating Sim",
+     "Otome Game Sekai wa Mob ni Kibishii Sekai desu",
+     "Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs"
+    ],
+    "mangadex_id": "28c77530-dfa1-4b05-8ec3-998960ba24d4"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 30026,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 112356,
+    "average_score": 88,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Fantasy"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "1998, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30026-uCvXMudMzmwI.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] might be a country boy, but he has high aspirations. Despite his Aunt Mito's protests, [character] decides to follow in his father's footsteps and become a legendary Hunter. The Hunter hopefuls begin their journey by storm-tossed ship, where [character] meets [character] and [character], the only other applicants who aren't devastated by bouts of seasickness.\n\nHaving survived the terrors of the high seas, [character] and his companions now have to prove their worth in a variety of tests in order to find the elusive Exam Hall. And once they get there, will they ever leave alive...?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Cultivation",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Super Power",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Ensemble Cast",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Travel",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 81,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Male Cast",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Politics",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 74,
+       "spoiler": true
+      },
+      {
+       "name": "Assassins",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Chimera",
+       "rank": 72,
+       "spoiler": true
+      },
+      {
+       "name": "Urban Fantasy",
+       "rank": 72,
+       "spoiler": false
+      },
+      {
+       "name": "Revenge",
+       "rank": 72,
+       "spoiler": false
+      },
+      {
+       "name": "War",
+       "rank": 72,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yoshihiro Togashi",
+       "native": "冨樫義博",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Killua Zoldyck",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b27-Z5O02kQUydpT.jpg"
+      },
+      {
+       "name": "Kurapika",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b28-ivA7UGnfE40a.png"
+      },
+      {
+       "name": "Gon Freecss",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b30-lyFExKyDhefc.jpg"
+      },
+      {
+       "name": "Hisoka Morow",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b31-FZckOuu7L1un.png"
+      },
+      {
+       "name": "Leorio Paradinight",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b29-RgzoSeKmDYzl.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Chrollo Lucilfer",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b58-USOmsz3nursi.jpg"
+      },
+      {
+       "name": "Meruem",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b23277-EYmIxzL64Mji.png"
+      },
+      {
+       "name": "Feitan Portor",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/3195.jpg"
+      },
+      {
+       "name": "Isaac Netero",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b14489-WgGsdlQJka65.jpg"
+      },
+      {
+       "name": "Shizuku Murasaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/5833.jpg"
+      },
+      {
+       "name": "Neferpitou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b12300-kYzopQUTLa9A.png"
+      },
+      {
+       "name": "Illumi Zoldyck",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b57-pTFguojSOQZW.png"
+      },
+      {
+       "name": "Kite",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b20594-QQJBR3LYobbv.jpg"
+      },
+      {
+       "name": "Biscuit Krueger",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b13898-nHq3fRmp9uPD.png"
+      },
+      {
+       "name": "Alluka Zoldyck",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b52425-0doIaKgpDbds.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "A Review of Mid x Mid",
+      "excerpt": "You clicked on this because you thought the title was serious, huh? \n\nPlot (9/10)\nThe basic premise is simple - 12-year-old boy [character] leaves home to become a pro hunter and find the father who abandoned him, Ging [character]. Funnily enough, the story shines brightest when his old man isn't relevant to an arc's plot. Standout arcs have been marked with asterisks, but they're all solid.\n- Hunter...",
+      "score": 91,
+      "upvotes": 586,
+      "url": "https://anilist.co/review/9768"
+     },
+     {
+      "cost": 25,
+      "summary": "Far From Perfect -- A Series of Highs & Lows",
+      "excerpt": "*[title]* ([title]) is widely regarded as one of the *greatest battle shounen manga series of all time*. But, I find this title to be a misnomer. Rather, the more accurate statement would be [title] is among the *most influential battle shounen manga series of all time*. Truthfully, [title] is vastly outclassed by many of its genre contemporaries for a variety of reasons. \n\n...",
+      "score": 70,
+      "upvotes": 104,
+      "url": "https://anilist.co/review/16104"
+     },
+     {
+      "cost": 25,
+      "summary": "I love this series, almost as much as the author himself does.",
+      "excerpt": "Writing a review about something you like THIS much is... Very hard for me.\n\nA lot harder than taking the time to absolutely shit on something you hate for a few paragraphs of text, explaining the many reasons why you hate it. Which is why i've basically never seriously attempted it until now.\n\nConveying to anyone why i love something feels like it can't be done with just the words in my own...",
+      "score": 100,
+      "upvotes": 71,
+      "url": "https://anilist.co/review/22870"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Hunter x Hunter",
+    "romaji": "HUNTER×HUNTER",
+    "native": "HUNTER×HUNTER",
+    "url": "https://anilist.co/manga/30026",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30026-uCvXMudMzmwI.jpg",
+    "accepted_aliases": [
+     "Hunter x Hunter",
+     "HUNTER×HUNTER",
+     "HxH",
+     "Hunter x Hunter: Kurapika's Memories",
+     "HUNTER×HUNTER: Kurapika Tsuioku-hen",
+     "Hunter x Hunter: Kurapika Recollections",
+     "Hunter x Hunter (Official Colored)",
+     "Hunter x Hunter - Digital Colored Comics"
+    ],
+    "mangadex_id": "936f0ba5-ca65-4de4-99b1-528c02a4454d"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 124895,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 11360,
+    "average_score": 74,
+    "genres": [
+     "Drama",
+     "Mystery"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2020 to 2025"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx124895-lOlg8m6ibImK.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "This unusual duo brings the hidden truth into the light! [title], a private investigator with serious issues, and [character], a pure-hearted but dim police detective, team up to solve the most baffling mysteries! A thrilling detective story for a new generation from Akira Amano, creator of \"Reborn!\" and \"Ēldlive\"!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Detective",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "Amnesia",
+       "rank": 82,
+       "spoiler": true
+      },
+      {
+       "name": "Police",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Crime",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Conspiracy",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Male Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 79,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Akira Amano",
+       "native": "天野明",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Ron Kamonohashi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b191539-PVJMQzFigVmN.png"
+      },
+      {
+       "name": "Totomaru Isshiki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b193587-mrp6xN2rADbt.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Mofu Usaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b249191-on5lUnpSuDLr.png"
+      },
+      {
+       "name": "Spitz Fire",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b249193-7JB5Lv1mtyee.png"
+      },
+      {
+       "name": "Amamiya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b249192-qfGTE8UxemI9.png"
+      },
+      {
+       "name": "Omito Kawasemi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b249195-LLwb349gbggG.png"
+      },
+      {
+       "name": "Mylo Moriarty",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b249198-gy1EslStNJcx.png"
+      },
+      {
+       "name": "Winter Moriarty",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b249197-Mie69XE6SxrZ.png"
+      },
+      {
+       "name": "Chikori Monki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b249194-jVQsQaRpVrpO.png"
+      },
+      {
+       "name": "Finn Fennec",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b316428-2jNKTh2nsUwW.png"
+      },
+      {
+       "name": "John Grizzly",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b316429-4qxTkgptKeGE.png"
+      },
+      {
+       "name": "Hirsch",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b316427-nRwPUKVBsAY1.png"
+      },
+      {
+       "name": "Eme Emmerich",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b249196-zKnJowJ4a2Sy.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "A standout blend of episodic mystery and underlying plot, it's no mystery that [title] is an incredible series.",
+      "excerpt": "Disclaimer: I rate manga relative to other manga, so a 50 is average, 60 is a bit above, etc. Don't think that my 74 score means this is a bad manga- it's a great series that's more than worth the read.\n\nDeranged Detective [title] follows Officer [character], a rather lackluster police detective. In the midst of a baffling case, he seeks out a private detective- the titular [title]....",
+      "score": 74,
+      "upvotes": 38,
+      "url": "https://anilist.co/review/18592"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Ron Kamonohashi: Deranged Detective",
+    "romaji": "Kamonohashi Ron no Kindan Suiri",
+    "native": "鴨乃橋ロンの禁断推理",
+    "url": "https://anilist.co/manga/124895",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx124895-lOlg8m6ibImK.png",
+    "accepted_aliases": [
+     "Ron Kamonohashi: Deranged Detective",
+     "Kamonohashi Ron no Kindan Suiri",
+     "El misterio prohibido de Ron Kamonohashi",
+     "Zakazane śledztwa Rona Kamonohashiego",
+     "Meisterdetektiv Ron Kamonohashi",
+     "Ron Kamonohashi"
+    ],
+    "mangadex_id": "a92bd70d-a716-4e48-90c6-137682742137"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 110769,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 13688,
+    "average_score": 64,
+    "genres": [
+     "Comedy",
+     "Ecchi",
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2019, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx110769-78OPSrBh3I1w.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "A shut-in is reborn into another world with the promise of a peaceful life. Although born into royalty, because his magic appeared to be weak, his parents abandoned him without a thought in the forest to be devoured by monsters. However, his magic is actually inhumanly strong. Just what will he have to do to attain the peaceful life he so desires?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Isekai",
+       "rank": 97,
+       "spoiler": false
+      },
+      {
+       "name": "Magic",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Monster Girl",
+       "rank": 71,
+       "spoiler": false
+      },
+      {
+       "name": "Reincarnation",
+       "rank": 68,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Ai Takahashi",
+       "native": "高橋愛 ",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Sai Sumimori",
+       "native": "澄守彩",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Flay",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b303774-PrJva4wG3zJS.jpg"
+      },
+      {
+       "name": "Charlotte Zenfis",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b303773-F8amFENgu0T7.jpg"
+      },
+      {
+       "name": "Haruto Zenfis",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b303772-rSvkP3n9pPQ0.png"
+      }
+     ],
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Am I Actually the Strongest?",
+    "romaji": "Jitsu wa Ore, Saikyou Deshita?",
+    "native": "実は俺、最強でした?",
+    "url": "https://anilist.co/manga/110769",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx110769-78OPSrBh3I1w.png",
+    "accepted_aliases": [
+     "Am I Actually the Strongest?",
+     "Jitsu wa Ore, Saikyou Deshita?",
+     "Jitsu wa Ore, Saikyou deshita?"
+    ],
+    "mangadex_id": "9484b1fd-0271-4c9b-b096-7e313823058e"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 31101,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 22604,
+    "average_score": 77,
+    "genres": [
+     "Action",
+     "Drama",
+     "Psychological",
+     "Thriller"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2002 to 2006"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31101-PM1OISCsgy4S.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] is just an average 3rd year high school student until her parents' company goes bankrupt. In order to pay the bills, she sells herself into prostitution. At her first job, a mysterious masked man crashes the party... and it's someone she knows.\n\n[title] is the story of [character], a vigilante that's out trying to straighten the corrupt Japanese Government through terrorism with his \"One man, One kill\" code of action."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Crime",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Politics",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "Economics",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Anti-Hero",
+       "rank": 91,
+       "spoiler": true
+      },
+      {
+       "name": "Police",
+       "rank": 65,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yoshiaki Tabata",
+       "native": "田畑由秋",
+       "role": "Story"
+      },
+      {
+       "name": "Yuuki Yogo",
+       "native": "余湖裕輝",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Shou Hazama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b10413-3WTZaHvGNQLE.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Keiichi Katsuragi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/45655.jpg"
+      },
+      {
+       "name": "Shina Nagasawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/23584.jpg"
+      },
+      {
+       "name": "Mary Kirishima",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/24914.jpg"
+      },
+      {
+       "name": "Yamada Mamoru",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/24916.jpg"
+      },
+      {
+       "name": "Shintarou Murase",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/24918.jpg"
+      },
+      {
+       "name": "Masami Iwata",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/24912.jpg"
+      },
+      {
+       "name": "Kuronuma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/24913.jpg"
+      },
+      {
+       "name": "Kuraishi Masashi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/24917.jpg"
+      },
+      {
+       "name": "Iwasaki Shouzou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/24919.jpg"
+      },
+      {
+       "name": "Hiroki Nakanoshima",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/24920.jpg"
+      },
+      {
+       "name": "Hideki Horikiri",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/24921.jpg"
+      },
+      {
+       "name": "Osamu Yaguchi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/62211.jpg"
+      },
+      {
+       "name": "Eiji Shiratori",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b331210-kwJJn8xDrvzD.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "one wild ride, that i quite enjoy",
+      "excerpt": "Warning this review may contain spoilers. \n\nFirst impressions, the concept for a series about a terrorist doing shit for reasons seemed interesting enough and I wanted to see what they do with it.\n\nStory, 6/10 \n\nIn Japan where the economy is at an all time low and political corruption has reached it's peek.\n\"One\" man will risk life and limb in order to save Japan and destroy the root of this evil...",
+      "score": 65,
+      "upvotes": 13,
+      "url": "https://anilist.co/review/3025"
+     },
+     {
+      "cost": 25,
+      "summary": "Práxis plasmada en manga.",
+      "excerpt": "[title] es un manga que comienza con una premisa interesante: Esto es Death Note pero en vez de Kira matando a criminales indiscriminadamente mediante ataques al corazón sin sangre tenemos a un tío con humor que ataca a políticos corruptos a través de ataques y maniobras exageradas y explosivas en pos de conseguir crear un mejor estado de bienestar.\n\nSí, es un manga sobre práxis....",
+      "score": 70,
+      "upvotes": 4,
+      "url": "https://anilist.co/review/25227"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Akumetsu",
+    "romaji": "Akumetsu",
+    "native": "アクメツ",
+    "url": "https://anilist.co/manga/31101",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31101-PM1OISCsgy4S.jpg",
+    "accepted_aliases": [
+     "Akumetsu"
+    ],
+    "mangadex_id": "01c60e88-6a8d-449b-a538-f4946070b108"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 111454,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 1158,
+    "average_score": 58,
+    "genres": [
+     "Action",
+     "Fantasy",
+     "Sci-Fi"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2018 to 2020"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx111454-MpRfSzxUXKH5.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Soviet interstellar fleet is heading to a new world for humans to settle. Our protagonist has a goal. He is doing his best to become a part of the ruling class on the yet to be colonised planet while his peers are having fun in the Simulated Reality. But something wrong happens on the way there.\n\nNote: The chapter count includes 2 extra stories."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Space Opera",
+       "rank": 60,
+       "spoiler": false
+      },
+      {
+       "name": "Cult",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Time Skip",
+       "rank": 20,
+       "spoiler": true
+      },
+      {
+       "name": "Military",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Toshikiri Hamamura",
+       "native": "浜村としきり",
+       "role": "Story"
+      },
+      {
+       "name": "Noriyuki Fujisawa",
+       "native": "藤澤紀幸",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "The Sky Prison: Avalon",
+    "romaji": "Tenro no Avalon",
+    "native": "天牢のアヴァロン",
+    "url": "https://anilist.co/manga/111454",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx111454-MpRfSzxUXKH5.jpg",
+    "accepted_aliases": [
+     "Tenro no Avalon",
+     "The Sky Prison: Avalon",
+     "The Sky Prison",
+     "Tenrou no Avalon"
+    ],
+    "mangadex_id": "0ced0402-8dc9-486d-b40c-baefeec726ca"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 87294,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 5312,
+    "average_score": 69,
+    "genres": [
+     "Action",
+     "Drama",
+     "Supernatural"
+    ],
+    "demographic": [],
+    "release": "2016 to 2019"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/57294-ne7pxWNMXLjQ.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "If there’s one thing Hwan Seok can’t stand, it’s witnessing injustice. But this time, getting involved with a pair of men targeting his next-door neighbor, [character], costs him his life. Three days after his murder, Hwan Seok wakes up…. alive! Armed with his newfound ability to be brought back to life after three days, Seok is determined to save [character] but soon realizes he's gotten himself entangled in a plot bigger and more sinister than he originally imagined..."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Full Color",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Yakuza",
+       "rank": 66,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 60,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 60,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yong-Taek Chae",
+       "native": "채용택",
+       "role": "Story"
+      },
+      {
+       "name": "Kim Jae-Han",
+       "native": "김재한",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Seok-Hwan",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b205129-2S2p5xq0A2Mu.png"
+      },
+      {
+       "name": "Ye-Rin Cha",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b205127-dHMNgMFSOIYN.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Young-Ha Jeon",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b205130-eL5buTZFFrYy.jpg"
+      },
+      {
+       "name": "Min-Hyuk Kim",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b227791-bkIYPGBywALk.jpg"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Reawakened Man",
+    "romaji": "Buhwalnam",
+    "native": "부활남",
+    "url": "https://anilist.co/manga/87294",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/57294-ne7pxWNMXLjQ.jpg",
+    "accepted_aliases": [
+     "Reawakened Man",
+     "Buhwalnam",
+     "Revival Man"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 127783,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 13873,
+    "average_score": 75,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Fantasy"
+    ],
+    "demographic": [],
+    "release": "2020, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx127783-w815MAkxXYr6.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "On his deathbed, the supreme dark leader is given an ironic second chance at life. He’s reborn as [character], a young disciple of his rival clan, the righteous Mudang. Determined to make the best of a bad situation, he resolves to plunge the clan into corruption and debauchery by becoming their master disciple. Oblivious to this nefarious scheme, the Mudang begin to fall for [character]'s audacious approach to life and martial arts. Will [character] be the Mudang Clan’s downfall or just the kick in the pants it needs?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Anti-Hero",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 95,
+       "spoiler": false
+      },
+      {
+       "name": "Martial Arts",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Male Cast",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Reincarnation",
+       "rank": 82,
+       "spoiler": true
+      },
+      {
+       "name": "Wuxia",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Cultivation",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Swordplay",
+       "rank": 79,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Eun-Yeol",
+       "native": "은열",
+       "role": "Original Story"
+      },
+      {
+       "name": "Hwa-Ram",
+       "native": "화람",
+       "role": "Art"
+      },
+      {
+       "name": "Pa-Ran Gi",
+       "native": "기파란",
+       "role": "Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Jin-Mu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b258986-fFx7cMzO3hXD.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Cheong-Sang",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b258985-bHndXiGwQJcz.png"
+      },
+      {
+       "name": "Myeong-Jin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b258990-rW3Pb2XsgCru.png"
+      },
+      {
+       "name": "Cheon-U",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b258987-lMu2fBbL4wm8.png"
+      },
+      {
+       "name": "Jin-Heo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b258989-0ij9EvsWIJrW.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "The Grand Mudang Saga",
+    "romaji": "Mudanggihyeop",
+    "native": "무당기협",
+    "url": "https://anilist.co/manga/127783",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx127783-w815MAkxXYr6.jpg",
+    "accepted_aliases": [
+     "The Grand Mudang Saga",
+     "Mudanggihyeop",
+     "Path of the Shaman",
+     "Wandering Warrior of Wudang",
+     "Wudang's Cheater Martial"
+    ],
+    "mangadex_id": "bdf9539e-c5f0-4ac1-b893-d862f1e83a53"
+   },
+   "review_notes": []
+  }
+ ],
+ "choices": [
+  {
+   "i": 105780,
+   "n": "ne0;lation",
+   "p": 1142,
+   "y": 2018,
+   "o": "manga",
+   "r": "neØ;lation",
+   "a": [
+    "neolation",
+    "neo;lation",
+    "Ne0;lation",
+    "Ne∅;lation",
+    "Ne∅lation",
+    "Ne0lation",
+    "Neo;lation",
+    "Neolation"
+   ]
+  },
+  {
+   "i": 111454,
+   "n": "The Sky Prison: Avalon",
+   "p": 1158,
+   "y": 2018,
+   "o": "manga",
+   "r": "Tenro no Avalon",
+   "a": [
+    "The Sky Prison",
+    "Tenrou no Avalon"
+   ]
+  },
+  {
+   "i": 87294,
+   "n": "Reawakened Man",
+   "p": 5312,
+   "y": 2016,
+   "o": "manhwa",
+   "r": "Buhwalnam",
+   "a": [
+    "Revival Man"
+   ]
+  }
+ ]
+}

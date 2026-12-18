@@ -1,0 +1,1507 @@
+{
+ "date": "2026-12-24",
+ "number": 44,
+ "reviewed": false,
+ "rebuilds": 0,
+ "start_points": 1000,
+ "built_at": "2026-12-17",
+ "titles": [
+  {
+   "anilist_id": 66933,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 11831,
+    "average_score": 79,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "demographic": [
+     "Shoujo"
+    ],
+    "release": "2011 to 2024"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx66933-mMQbhh7WTCEs.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] is a GIANT guy with a GIANT heart.\n\nToo bad the girls don’t want him! (They want his good-looking best friend, [character].)\n\nUsed to being on the sidelines, [character] simply stands tall and accepts his fate. But one day when he saves a girl named [character] from a harasser on the train, his (love!) life suddenly takes an incredible turn!\n\n[character] can hardly believe it when he crosses paths with [character] again, and he finds himself falling in love with her… But with handsome [character] around, does [character] even stand a chance?\n\nNote: Shueisha released its 14th volume on April 24th, 2024. This volume contains an extra chapter and the 2 chapter sequel \"[title] Yukiyama Mystery!? no Maki\"."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Male Protagonist",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Unrequited Love",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Food",
+       "rank": 65,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Kazune Kawahara",
+       "native": "河原和音",
+       "role": "Story"
+      },
+      {
+       "name": "Aruko",
+       "native": "アルコ",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Takeo Gouda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/80757-gA4WilhjE97U.png"
+      },
+      {
+       "name": "Rinko Yamato",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b87904-jdgZmYp28Wuk.jpg"
+      },
+      {
+       "name": "Makoto Sunakawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/88882-A11O6VhqgqN9.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Ai Sunakawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/89073-FsZwQiCaq0mP.jpg"
+      },
+      {
+       "name": "Mariya Saijou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/89074-pwBd87pHrNsR.jpg"
+      },
+      {
+       "name": "Yukika Amami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/89071-A4j258BsXyiJ.jpg"
+      },
+      {
+       "name": "Hayato Oda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/89072-q0yxldT4U7Z7.jpg"
+      },
+      {
+       "name": "Yuriko Gouda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b205468-5XlUFPbrjEN6.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "My Love Story!!",
+    "romaji": "Ore Monogatari!!",
+    "native": "俺物語!!",
+    "url": "https://anilist.co/manga/66933",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx66933-mMQbhh7WTCEs.png",
+    "accepted_aliases": [
+     "My Love Story!!",
+     "Ore Monogatari!!",
+     "Ore Monogatari",
+     "Câu chuyện tình tôi",
+     "Mon histoire",
+     "Moja miłosna historia",
+     "It's My Story!!"
+    ],
+    "mangadex_id": "7aee516e-4633-47e9-bf15-49196ce2d195"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 86964,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 78643,
+    "average_score": 83,
+    "genres": [
+     "Drama",
+     "Horror",
+     "Mystery",
+     "Psychological",
+     "Romance",
+     "Thriller"
+    ],
+    "demographic": [],
+    "release": "2014 to 2017"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b86964-vTdn1Esqw3va.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "High school life is hard enough, but it’s even harder for [character] Jin. A sickly disabled boy, Jin might as well be invisible. No one ever pays attention to him, except for the bullies who prey on him for being weak. Jin, however, keeps a very dark secret—there’s a serial killer in his house…and it’s his father!\n\nNote: Includes one extra chapter."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Crime",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 88,
+       "spoiler": true
+      },
+      {
+       "name": "Gore",
+       "rank": 87,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 87,
+       "spoiler": false
+      },
+      {
+       "name": "Bullying",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Anti-Hero",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Disability",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Noir",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 77,
+       "spoiler": false
+      },
+      {
+       "name": "Delinquents",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Philosophy",
+       "rank": 71,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Carnby Kim",
+       "native": "김칸비",
+       "role": "Story"
+      },
+      {
+       "name": "Yeong-Chan Hwang",
+       "native": "황영찬",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "U-Jin Seon",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b126821-WcuV5GMptoO4.jpg"
+      },
+      {
+       "name": "Dong-Su Seon",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127412-oxkS5FPg5Nrf.jpg"
+      },
+      {
+       "name": "Gyeon Yun",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127413-IRhIduOC7Bbr.png"
+      },
+      {
+       "name": "Jae-Hyeok Kim",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127414-042G86A8bkl2.png"
+      }
+     ],
+     "supporting": null
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "[title] is a good reminder on what makes a great thriller.",
+      "excerpt": "[title] is a manwha that has cemented it place among my favorite series for having the excellent qualities a great thriller should have. But what exactly makes [title] great among the rest?\n\nUsually in a good thriller, it should be the key focus to make the reader feel compelling to read through, but also intense so you keep on reading. [title] already achieves that goal with the absolute amazing...",
+      "score": 85,
+      "upvotes": 150,
+      "url": "https://anilist.co/review/8558"
+     },
+     {
+      "cost": 25,
+      "summary": "Oyasumi Punpun & [title]: Two masterpieces that I think you should read.",
+      "excerpt": "[title] is a manga I've recently finished and can gladly say it deserves the second spot on my top 10 manga, right under Oyasumi Punpun. Without getting into too much detail, [title] is about a boy named Jin [character] who's the son of a murderer, Dongsoo [character](Which isn't really a spoiler because it's said in the first chapter of the story). He struggles to fit in at school due to his hard...",
+      "score": 100,
+      "upvotes": 96,
+      "url": "https://anilist.co/review/9928"
+     },
+     {
+      "cost": 25,
+      "summary": "Suspenseful thriller with a great story and character developement.",
+      "excerpt": "Great webtoon that kept me awake last night. [title] is a great example of what a good thriller means. Compelling story and action that keeps you in suspense.\n\nCharacters\n\nI would mainly like to refer to the relationship between Jin [character] and [character] Dongsoo. A father who from an early age literally tortures his son mentally and actually changes his perception of the world, and deprives him of all...",
+      "score": 85,
+      "upvotes": 30,
+      "url": "https://anilist.co/review/10537"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Bastard",
+    "romaji": "Hurejasik",
+    "native": "후레자식",
+    "url": "https://anilist.co/manga/86964",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b86964-vTdn1Esqw3va.jpg",
+    "accepted_aliases": [
+     "Bastard",
+     "Hurejasik",
+     "Bâtard",
+     "Bastardo",
+     "Kopile"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 154835,
+   "source": "fallback",
+   "tier": "random",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 1361,
+    "average_score": 64,
+    "genres": [
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2022 to 2025"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx154835-NssgkBSrBBt7.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "After what seemed like ages of waiting for the story to begin, Ainéis finally meets [character], the main character of the fantasy novel she woke up in eight years ago. The only issue? Due to the novel's description, she thinks that [character] is secretly a woman in disguise! Things get even more complicated as Ainéis' efforts to help move the plot along end up making [character] fall for her. But can Ainéis' feelings about him change after assuming he was a woman all this time?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Full Color",
+       "rank": 50,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 50,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 40,
+       "spoiler": false
+      },
+      {
+       "name": "Isekai",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Pung-Sae Dan",
+       "native": "단풍새",
+       "role": "Story"
+      },
+      {
+       "name": "I-Na",
+       "native": "이나",
+       "role": "Art"
+      },
+      {
+       "name": "Da-Yun Kang",
+       "native": "강다윤",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Ainéis Verum",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b319949-bYgiddp63k89.jpg"
+      },
+      {
+       "name": "Tego Literuon",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b319951-04YZdzZlsDeB.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Dalia Effenberk",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b319950-XsHbLcfBlVjE.jpg"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "The Heroine Is a Man!",
+    "romaji": "Namjangyeojurago Haetjanayo!",
+    "native": "남장여주라고 했잖아요!",
+    "url": "https://anilist.co/manga/154835",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx154835-NssgkBSrBBt7.jpg",
+    "accepted_aliases": [
+     "The Heroine Is a Man!",
+     "Namjangyeojurago Haetjanayo!",
+     "Wasn’t the Male Lead a Female?"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 187912,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 2470,
+    "average_score": 74,
+    "genres": [
+     "Drama",
+     "Thriller"
+    ],
+    "demographic": [],
+    "release": "2025 to 2026"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx187912-3qGJhlUiHhEH.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Elementary school teacher [character] has lost almost everything: her parents when she was a child, her freedom when she had to support her shut-in younger brother, and now her very dignity as the class bully among her students and his mother threaten to turn her life into a living hell. Upon meeting the mild-mannered yet inscrutable lawyer [character], [character] begins to find her life changing, though little does she know that wherever [character] goes, death follows…\n\nNote: Includes three extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Suicide",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Crime",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Bullying",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Teacher",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Yandere",
+       "rank": 70,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Seyun",
+       "native": "세윤",
+       "role": "Story"
+      },
+      {
+       "name": "JINK",
+       "native": "징크",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "In-Seop O",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b371134-mn0UTupCEoxA.png"
+      },
+      {
+       "name": "Gi-Jeong Go",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b371133-SASZMtEgbkT0.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Yong-Jin Sim",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b410556-OgKJeHeG9ERq.png"
+      },
+      {
+       "name": "Mi-Yeon Jeong",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b410557-lMSZMmRaHl65.png"
+      },
+      {
+       "name": "Gi-Seong Go",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b410558-9uY5Zk4Kw4DQ.png"
+      },
+      {
+       "name": "Jin-Yeong Bae",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b410559-NyW1pcT74l5G.png"
+      },
+      {
+       "name": "In-Yeong O",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b410560-UYT64PSGenOF.png"
+      },
+      {
+       "name": "Si-U Lee",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b410561-afSHYDD30ftY.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "For Your Murder",
+    "romaji": "Dangsinui Sarineul Wihayeo",
+    "native": "당신의 살인을 위하여",
+    "url": "https://anilist.co/manga/187912",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx187912-3qGJhlUiHhEH.png",
+    "accepted_aliases": [
+     "For Your Murder",
+     "Dangsinui Sarineul Wihayeo",
+     "À vos meurtres",
+     "Para tu asesinato"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 105791,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 25016,
+    "average_score": 69,
+    "genres": [
+     "Drama",
+     "Romance"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2018 to 2024"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105791-HamYdne051zk.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] is just your average salaryman, drowning his tears in booze. On his way home one night, he finds a runaway high school girl sitting on the street. She offers to sleep with him in exchange for a place to stay―and [character] lets her off the hook and offers her work instead. A rom-com between the most unbalanced couple you'll ever find!\n\nNote: Includes one extra chapter."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Male Protagonist",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Age Gap",
+       "rank": 83,
+       "spoiler": true
+      },
+      {
+       "name": "Love Triangle",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Office Lady",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Urban",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Work",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Female Harem",
+       "rank": 76,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Imaru Adachi",
+       "native": "足立いまる",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Shimesaba",
+       "native": "しめさば",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Sayu Ogiwara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127925-i0JAx5K81uDQ.png"
+      },
+      {
+       "name": "Yoshida",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127924-UcmUep3PZq6G.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Airi Gotou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127927-t90fVl4yUM1k.png"
+      },
+      {
+       "name": "Yuzuha Mishima",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127928-LkYiVsW1I9zF.jpg"
+      },
+      {
+       "name": "Asami Yuuki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b135016-c2HF3BN3RERD.jpg"
+      },
+      {
+       "name": "Ao Kanda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b135017-AMaXMcoTuMTw.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "A Respectful & Moving Exploration of Trauma, Care and Healing",
+      "excerpt": "“_Higehiro: After Being Rejected, I Shaved and Took In a High School Runaway_” tells the story of a fateful encounter between 26-year-old salaryman [character] and 17-year-old runaway high school girl [character], whom he takes in and offers a place to stay. While the title may sound comedic to some, the story is far from humorous.\nAlthough there are some amusing scenes, particularly at the beginning, the...",
+      "score": 90,
+      "upvotes": 16,
+      "url": "https://anilist.co/review/28645"
+     },
+     {
+      "cost": 25,
+      "summary": "A promising start that collapses under poor writing",
+      "excerpt": "Particularly, I started reading this because it had an interesting premise: a salaryman meets a high school girl and takes her home. As I have a habit of reading everything, I decided to give it a shot.\n\nThe result? By the middle of the story, I started desperately screaming, “Please, stop! Finish it already!”\n\nThe problems with this manga consist mainly of two parts:\n\n(I) Things somehow happen...",
+      "score": 40,
+      "upvotes": 8,
+      "url": "https://anilist.co/review/32407"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Higehiro: After Being Rejected, I Shaved and Took In a High School Runaway",
+    "romaji": "Hige wo Soru. Soshite Joshikousei wo Hirou.",
+    "native": "ひげを剃る。そして女子高生を拾う。",
+    "url": "https://anilist.co/manga/105791",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105791-HamYdne051zk.jpg",
+    "accepted_aliases": [
+     "Higehiro: After Being Rejected, I Shaved and Took In a High School Runaway",
+     "Hige wo Soru. Soshite Joshikousei wo Hirou.",
+     "I Shaved. Then I Brought a High School Girl Home.",
+     "Higehiro. Me rechazaron. Me afeité. Una chica más joven se vino a casa conmigo.",
+     "Higehiro: After Getting Rejected, I Shaved and Took in a High School Runaway",
+     "Higehiro",
+     "Hige o Soru. Soshite Joshikousei o Hirou.",
+     "Higehiro: After Being Rejected, I Shaved and Took in a High School Runaway",
+     "Tì xū, ránhòu jiǎn dào nǚ gāozhōng shēng"
+    ],
+    "mangadex_id": "80c4c4bc-be9c-400a-8cc0-57b1d0b8a87f"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 164263,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 12133,
+    "average_score": 79,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "demographic": [
+     "Shoujo"
+    ],
+    "release": "2023, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx164263-p51ceirxyl85.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "All sugar, no spice, and everything nice… that's the impression the beautiful first-year high schooler and \"[character]\" class president [character] gives to those around her. In reality, [character] is brash, assertive, and has no problem calling out a jerk when she sees one—the complete opposite of her soft spoken vice presidential counterpart, the equally beautiful and seemingly perfect [character]. One day, when a group of boys try to hit on her at the train station, [character] doesn't hold back and gives them a piece of her mind—and, to her surprise, [character] enjoys seeing this side of her. Not only that, it turns out the seemingly polite, put-together vice president has a hidden side of his own… and [character] now finds him more attractive than ever! Now \"partners-in-crime,\" [character] and [character] agree to keep their hidden sides a secret from the rest of their classmates—but could this shared, dark secret also bring them closer together…?!\n\nNotes:\n\n- Ranked 18th in the Female Category of Takarajimasha's Kono Manga ga Sugoi! 2024 guidebook.\n\n- Ranked 9th in the 2024 Next Manga Award in the Comics Category.\n\n- Winner of the U-NEXT Award at the 2024 Next Manga Award.\n\n- Ranked 4th in the Nationwide Bookstore Employees' Recommended Comics of 2025.\n\n- Ranked 5th in the Female Category of Takarajimasha's Kono Manga ga Sugoi! 2025 guidebook.\n\n- Winner of the 49th Kodansha Manga Award in the Shoujo Category in 2025.\n\n- Ranked 9th in the 2025 Next Manga Award in the Comics Category.\n\n- Ranked 15th in the Female Category of Takarajimasha's Kono Manga ga Sugoi! 2026 guidebook."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "School",
+       "rank": 66,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 65,
+       "spoiler": false
+      },
+      {
+       "name": "Love Triangle",
+       "rank": 53,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 50,
+       "spoiler": false
+      },
+      {
+       "name": "Ojou-sama",
+       "rank": 40,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Coco Uzuki",
+       "native": "卯月ココ",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Otogi Katsura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b307899-lfC4WnBxklAW.jpg"
+      },
+      {
+       "name": "Toki Ninomae",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b307900-eTstX8vK05lb.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Rai Futagami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b373665-G9EtZCVMT1Nj.jpg"
+      },
+      {
+       "name": "Beni Momoi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b373433-zrSY1GX88qWx.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Fall in Love, You False Angels",
+    "romaji": "Koiseyo Mayakashi Tenshi-domo",
+    "native": "恋せよまやかし天使ども",
+    "url": "https://anilist.co/manga/164263",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx164263-p51ceirxyl85.jpg",
+    "accepted_aliases": [
+     "Fall in Love, You False Angels",
+     "Koiseyo Mayakashi Tenshi-domo",
+     "Koi seyo Mayakashi Tenshi-domo",
+     "Fall in Love False Angels",
+     "Falsche Engel, wahre Liebe?",
+     "Enamoraos, falsos ángeles",
+     "Yêu đi thôi những thiên thần giả dối",
+     "Koidomo"
+    ],
+    "mangadex_id": "f6aebf39-07b8-4959-ba73-fa852b96913b"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 66099,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 16522,
+    "average_score": 74,
+    "genres": [
+     "Action",
+     "Psychological",
+     "Thriller"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2011 to 2013"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx66099-bqd6Hb4D5MBA.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "The end of the civil war signaled the start of the industrial revolution in the United States and immigrants from all over the world traveled to find their American dream. But what awaited the majority of them was poverty, discrimination, and hopelessness. Manhattan, New York was full of immigrants flooding through the ports and the 6th district, Five Points, was considered at the time, the world’s worst slum. The mobsters corrupted the entire area, including the police by paying them off; Five Points was the mob’s territory and they were the law.\n\nBut even in Five Points, where there seemed to be nothing but robbery, prostitution, and murder, showed some signs of hope. [character] was an honest and righteous teenager who realized that the mob was the cause of the harsh lifestyle and that joining the mobsters would not bring him the American dream. But his older brother, [character], had become the assassin to the biggest mob group of Five Points, the Grave Diggers, a secret he kept from [character] for his own protection. [character] was known as the [character] and his reputation preceded him as a ruthless and skilled killer."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Historical",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Guns",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Male Cast",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Mafia",
+       "rank": 87,
+       "spoiler": false
+      },
+      {
+       "name": "Revenge",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Gangs",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Cowboys",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Assassins",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Anti-Hero",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Foreign",
+       "rank": 72,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Masasumi Kakizaki",
+       "native": "柿崎正澄",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Brad Burns",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b63301-n4rCdF6s541v.png"
+      },
+      {
+       "name": "Luke Burns",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b63303-cp0OjPspFj3W.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Edward King",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b63317-Dyv0G6JzlgWt.png"
+      },
+      {
+       "name": "Raymond Fitzgerald",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b63307-tJWBr813xXXm.png"
+      },
+      {
+       "name": "Gene McDowell",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b63313-HlulUc98K7rB.png"
+      },
+      {
+       "name": "Emma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b63305-JMKZXoWcWeRO.png"
+      },
+      {
+       "name": "Kip McDowell",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b63309-3WvX8q0A73cg.png"
+      },
+      {
+       "name": "Jenny Macy",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b335534-YbK4NHbUmorC.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "To what extent can presentation and rule of cool cover for worldbuilding?",
+      "excerpt": "When it comes to historical settings in media (I won’t include in historical fantasy), I tend to divide them into three categories: \n1. Meticulous representation of societies and cultures and/or high historical nuance, the work almost blurs the line between historical fiction and a documentary. Mori Kaoru’s lifework comes to my mind.\n2. Setting as framework, the era’s context is quite relevant to...",
+      "score": 60,
+      "upvotes": 40,
+      "url": "https://anilist.co/review/7072"
+     },
+     {
+      "cost": 25,
+      "summary": "[title] é a estética do senso comum: reproduz estereótipos e narrativas racistas do século 18",
+      "excerpt": "[title] é a estética do senso comum.\n\nO mangá narra a empreitada de vingança dos irmãos [character] pela morte de sua falecida mãe, que foi friamente assassinada pelo marido. Ambientada no pós-guerra civil estadunidense o gibi tenta abarcar questões de ódio levando em consideração raça, e, principalmente a decadência moral a partir da violência sem sentido e... prostituição.\n\nPara já tirar o óbvio...",
+      "score": 30,
+      "upvotes": 6,
+      "url": "https://anilist.co/review/25266"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Green Blood",
+    "romaji": "GREEN BLOOD",
+    "native": "GREEN BLOOD-グリーン・ブラッド",
+    "url": "https://anilist.co/manga/66099",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx66099-bqd6Hb4D5MBA.jpg",
+    "accepted_aliases": [
+     "GREEN BLOOD",
+     "Green Blood - Zelená krev",
+     "Zelena krv",
+     "Green Blood"
+    ],
+    "mangadex_id": "36754a57-473d-44df-bde0-4d3ff29b922e"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 98587,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 49690,
+    "average_score": 81,
+    "genres": [
+     "Drama",
+     "Mystery",
+     "Psychological",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2016 to 2020"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx98587-useiMvZ0nfya.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "One night at Cherryton Academy, an herbivore student is brutally murdered. Among the members of the Drama Club, the herbivores’ suspicions naturally turn to their carnivore classmates… The prime suspect? Gray wolf [character]. But he wouldn’t hurt a fly. Or would he? Will dwarf rabbit [character] bring out the beast in him? Or are his feelings for her…something else?\n\nNote: Winner of the 11th Manga Taisho Award, the 42nd Kodansha Manga Award in the Shounen Category, the New Face Award from the 21st Japan Media Arts Festival Awards and the New Creator Prize of the 22nd Annual Tezuka Osamu Cultural Prize."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Anthropomorphism",
+       "rank": 97,
+       "spoiler": false
+      },
+      {
+       "name": "Animals",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 95,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Cannibalism",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Ensemble Cast",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Philosophy",
+       "rank": 81,
+       "spoiler": false
+      },
+      {
+       "name": "Psychosexual",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Crime",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Urban",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Politics",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Gangs",
+       "rank": 77,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Animal Cast",
+       "rank": 73,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Paru Itagaki",
+       "native": "板垣巴留",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Legoshi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b125168-cOydxRHEbAYb.png"
+      },
+      {
+       "name": "Louis",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b125170-TIHSOgfQbkbU.png"
+      },
+      {
+       "name": "Haru",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b125169-zxyLpg1BOnU5.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Gouhin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b132948-HzBozI7pzdte.png"
+      },
+      {
+       "name": "Jack",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b132982-hy5W6uQCvVYW.png"
+      },
+      {
+       "name": "Juno",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b132946-H4bYx7gFT0Ki.png"
+      },
+      {
+       "name": "Melon",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b157276-VxgLL4DAVWn2.png"
+      },
+      {
+       "name": "Pina",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b132947-RYIRivJeF6vR.png"
+      },
+      {
+       "name": "Gosha",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b132981-RUz1yUyhNcI1.png"
+      },
+      {
+       "name": "Ibuki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b132985-hb60Fj8P43er.png"
+      },
+      {
+       "name": "Yahya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b132984-xuSUecq5nD6v.png"
+      },
+      {
+       "name": "Riz",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b132983-hOgSO3VJ9Bmx.png"
+      },
+      {
+       "name": "Sagwan",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b150499-cLBTKOXCNFmq.png"
+      },
+      {
+       "name": "Bill",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n132945-G5NJQ9JMtF0X.jpg"
+      },
+      {
+       "name": "Collot",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b160347-0W6WASWlsUap.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "[title] starts off as a 10, but by the end, I wanted to shit myself in fury.",
+      "excerpt": "WHAT HAPPENED PARUUUUU?!?!? \n\n[title] is a series I was originally hesitant to get into because it looks like some furry nonsense. I decided to take the plunge into it because the anime opening slapped. To my surprise, it was pretty damn good. Unfortunately for me, I got into it just past the peak of the series, before the fall into garbage. \n\nI apologize in advance if this review is disjointed...",
+      "score": 70,
+      "upvotes": 162,
+      "url": "https://anilist.co/review/8014"
+     },
+     {
+      "cost": 25,
+      "summary": "Starts as a really thought-provoking introspection into society. Devolves into a mess of storylines and action...",
+      "excerpt": "Anthropomorphism has been a part of cultures in various forms since the prehistoric age. When it comes to stories, it's often been used as a tool by writers to disassociate their messages from humanity so they become analogies, instead of direct teachings or statements. In case of [title], the same does ring true too. It allows for a very simple and understandable conflict within the society in...",
+      "score": 80,
+      "upvotes": 56,
+      "url": "https://anilist.co/review/8701"
+     },
+     {
+      "cost": 25,
+      "summary": "An amazing world and story with a final arc that overstayed its welcome [Spoilers Marked]",
+      "excerpt": "I picked up [title] right around when the anime's second season started airing in Japan. I didn't get very far, only to about chapter 10, before ultimately focusing on the anime. Months later I returned to it, only to be completely obsessed with the world and characters that author Itagaki Paru has created. Though my love for this series is strong, it is not without its issues.\n\n---\n\nStory\n\n*For...",
+      "score": 93,
+      "upvotes": 44,
+      "url": "https://anilist.co/review/12401"
+     }
+    ]
+   },
+   "answer": {
+    "title": "BEASTARS",
+    "romaji": "BEASTARS",
+    "native": "BEASTARS",
+    "url": "https://anilist.co/manga/98587",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx98587-useiMvZ0nfya.png",
+    "accepted_aliases": [
+     "BEASTARS"
+    ],
+    "mangadex_id": "f5e3baad-3cd4-427c-a2ec-ad7d776b370d"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 105577,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 27338,
+    "average_score": 77,
+    "genres": [
+     "Comedy",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2018 to 2021"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105577-rPJMdZLpfU7E.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "A first year high school girl likes a second year boy in her drama club. She acts out various character archetypes that you would find in a typical manga harem as their friendship deepens.\n\nNotes:\n\n- Originally a Twitter manga, it was picked up for serialization by Gekkan Sunday on January 12, 2019.\n\n- Chapter count includes 27 extras from the volume release."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Acting",
+       "rank": 98,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 95,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "Slapstick",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Dissociative Identities",
+       "rank": 79,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yuu Saitou",
+       "native": "斉藤ゆう",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Rin Nanakura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b140039-cAGR64s5lOBe.png"
+      },
+      {
+       "name": "Eiji Kitahama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b140040-THXGShpmDQwl.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Tsuguto Iwata",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339579-dqQAG51iiZuS.png"
+      },
+      {
+       "name": "Ayaka Nanakura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b330263-ly8vtku30404.png"
+      },
+      {
+       "name": "Megu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339576-UhIrWeFmCmTn.png"
+      },
+      {
+       "name": "Kiri Shirasawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339577-BFdsk31ioz02.png"
+      },
+      {
+       "name": "Motokuni Nakayama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339578-MbFNNS9MHOam.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "It's fun, it's wholesome, it's great.",
+      "excerpt": "Picture this scenario: you're scrolling AniList and you come across the _Trending Manga_ section you're used to ignoring. For a change, you glance at it and this one manga catches your attention. You start reading it and fall in love with it. Yep, you just pictured my first time reading _Giji Harem_. Let me tell you about it!\n\nDescription:\n\n_Giji Harem_, also known as _Pseudo Harem_, tells the...",
+      "score": 80,
+      "upvotes": 64,
+      "url": "https://anilist.co/review/14406"
+     },
+     {
+      "cost": 25,
+      "summary": "Interesting hook to a played out plot, but it gets pretty cute sometimes",
+      "excerpt": "If you're wondering why I'm taking the time to write a review for a 4 page per chapter slice-of-life romcom that's almost exactly like most of the other slice-of-life romcoms out there, then we both have the same question. I guess you could just say that you can find meaning in all the little, unexpected things you come across right?\n\nGiri Harem ([title]) is a cute story about a girl, [character],...",
+      "score": 75,
+      "upvotes": 56,
+      "url": "https://anilist.co/review/5416"
+     },
+     {
+      "cost": 25,
+      "summary": "Pseudo-harem gave me a lot of fluff and good vibes.",
+      "excerpt": "Hello, readers, and welcome back to another review. I’m Mehcky, and welcome and enjoy if you’re new here. Today, readers, I shall be reviewing [title], which may somehow be the most fluff manga I’ve read so far.\n\n---\n\nNow, we must know about [title], is that it’s quite literally, the opposite of a harem. Like, there’s no love triangle. At all. [title], also known as Pseudo-harem, is...",
+      "score": 82,
+      "upvotes": 26,
+      "url": "https://anilist.co/review/22452"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Pseudo Harem",
+    "romaji": "Giji Harem",
+    "native": "疑似ハーレム",
+    "url": "https://anilist.co/manga/105577",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx105577-rPJMdZLpfU7E.jpg",
+    "accepted_aliases": [
+     "Giji Harem",
+     "Pseudo Harem",
+     "Giji-Harem"
+    ],
+    "mangadex_id": "d8f9afe2-aa44-4bc6-9145-eebb1f282372"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 97400,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 1399,
+    "average_score": 70,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [],
+    "release": "2015 to 2018"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx97400-SD8fQe0j1vgs.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Jihu has a secret kink and has finally met the master he’s been dreaming of. His co-worker, Ji-u, seems to think otherwise. Despite all the misunderstandings between them, will the two succeed in finding a balance between pleasure and pain, kink and love?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Heterosexual",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 70,
+       "spoiler": false
+      },
+      {
+       "name": "Office Lady",
+       "rank": 60,
+       "spoiler": false
+      },
+      {
+       "name": "Femdom",
+       "rank": 50,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Gyeoul",
+       "native": "겨울",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Love and Leashes",
+    "romaji": "Moral Sense",
+    "native": "모럴센스",
+    "url": "https://anilist.co/manga/97400",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx97400-SD8fQe0j1vgs.jpg",
+    "accepted_aliases": [
+     "Love and Leashes",
+     "Moral Sense",
+     "The Sensual M",
+     "Amarrados al amor (Manía secreta)",
+     "L'amour en laisse",
+     "THE SENSUAL M",
+     "S&M"
+    ],
+    "mangadex_id": "096dca64-ab65-4db9-b68f-a3d276378006"
+   },
+   "review_notes": []
+  }
+ ],
+ "choices": [
+  {
+   "i": 154835,
+   "n": "The Heroine Is a Man!",
+   "p": 1361,
+   "y": 2022,
+   "o": "manhwa",
+   "r": "Namjangyeojurago Haetjanayo!",
+   "a": [
+    "Wasn’t the Male Lead a Female?"
+   ]
+  },
+  {
+   "i": 187912,
+   "n": "For Your Murder",
+   "p": 2470,
+   "y": 2025,
+   "o": "manhwa",
+   "r": "Dangsinui Sarineul Wihayeo",
+   "a": [
+    "À vos meurtres",
+    "Para tu asesinato"
+   ]
+  },
+  {
+   "i": 97400,
+   "n": "Love and Leashes",
+   "p": 1399,
+   "y": 2015,
+   "o": "manhwa",
+   "r": "Moral Sense",
+   "a": [
+    "The Sensual M",
+    "Amarrados al amor (Manía secreta)",
+    "L'amour en laisse",
+    "THE SENSUAL M",
+    "S&M"
+   ]
+  }
+ ]
+}

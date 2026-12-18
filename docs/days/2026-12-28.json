@@ -1,0 +1,1441 @@
+{
+ "date": "2026-12-28",
+ "number": 48,
+ "reviewed": false,
+ "rebuilds": 0,
+ "start_points": 1000,
+ "built_at": "2026-12-17",
+ "titles": [
+  {
+   "anilist_id": 124783,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 16224,
+    "average_score": 73,
+    "genres": [
+     "Drama",
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2020 to 2026"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx124783-Q3DuRbP7Rqmo.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "A prophecy foretold that the Grand Duke would only have one water elementalist born from him. Though she lacks her father’s affection, [character] knows she’s destined for those powers. But after years of doing what was right and proper of a noble, she’s executed after the conniving [character] appears, claiming to be the Grand Duke’s real daughter. But then—[character] wakes up with newfound purpose: make changes, allies, and even friends before it’s too late. Will it be enough before [character] hatches her plot?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Revenge",
+       "rank": 100,
+       "spoiler": true
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Time Manipulation",
+       "rank": 77,
+       "spoiler": true
+      },
+      {
+       "name": "Magic",
+       "rank": 76,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Samwol",
+       "native": "삼월",
+       "role": "Story"
+      },
+      {
+       "name": "Yuwoon",
+       "native": "유운",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Keira Parvis",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b221858-u3BHwT00J5K4.png"
+      },
+      {
+       "name": "Ludwig Parvis",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b243749-CbnFAu3xe1P4.png"
+      },
+      {
+       "name": "Cosette Weinberg",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b243748-yyWxKSWjnWHL.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Arez Schaur",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b259907-6esRmxP4oNeT.jpg"
+      },
+      {
+       "name": "Sieghard Parvis",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b243753-nC9c0eAj1LU5.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "I Am the Real One",
+    "romaji": "Sasireun Naega Jinjjayeotda",
+    "native": "사실은 내가 진짜였다",
+    "url": "https://anilist.co/manga/124783",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx124783-Q3DuRbP7Rqmo.jpg",
+    "accepted_aliases": [
+     "I Am the Real One",
+     "Sasireun Naega Jinjjayeotda",
+     "Actually, I Was the Real One",
+     "Sasil-eun Naega Jinjjayeossda"
+    ],
+    "mangadex_id": "48d231af-d0cd-4f1e-a1e2-9d1a7aa91a6a"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 137280,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 53401,
+    "average_score": 77,
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "demographic": [],
+    "release": "2021, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx137280-juUL79K7f9s7.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character], a gaming streamer, and content creator is the only person who has cleared the game, [Tower of Trials]. However, as the game’s popularity declines, it becomes increasingly difficult for him to continue making a living as a content creator. [character] prepares to end his 11-year-long relationship with the game and say goodbye to his humble group of subscribers. But on that very day, the Tower of Trials appears in reality with a message saying that humanity will perish unless all players clear each floor within 90 days. [character], who knows the game better than anyone, decides to use his knowledge to his advantage and dominate the tower. It’s time to show everyone what a hardcore gamer can do!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Full Color",
+       "rank": 97,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Dungeon",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Magic",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Urban Fantasy",
+       "rank": 65,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "WAN.Z",
+       "native": null,
+       "role": "Story"
+      },
+      {
+       "name": "Swing Bat",
+       "native": "스윙뱃",
+       "role": "Art"
+      },
+      {
+       "name": "Maslow",
+       "native": "메슬로우",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Jin-Hyeok Kang",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b279938-Gh0ln66EwKfC.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Alice Von Ataraxia",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b282566-k1qoh9xKrSr9.png"
+      },
+      {
+       "name": "Teresa Du Laurentia",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b282567-r4a7EdSn1XMj.png"
+      },
+      {
+       "name": "Yu-Seong Cheon",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b300328-FP0MiEzzsbxX.png"
+      },
+      {
+       "name": "Ophelia",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b297912-xl44NOdGy2J0.png"
+      },
+      {
+       "name": "Yeon-Hwa Yu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b283394-txRhptes4bZI.png"
+      },
+      {
+       "name": "Andrea",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b297143-clHQHoZiFPoS.png"
+      },
+      {
+       "name": "Melina",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b297144-ofbDtxcLSkuh.png"
+      },
+      {
+       "name": "Tae-Min Lee",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b283393-2d5OdhDHQUMx.png"
+      },
+      {
+       "name": "Ha-Na Park",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b283395-ZXOVmdyvx2ou.png"
+      },
+      {
+       "name": "Yu-Ri Lee",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b300054-8SOUU8vCEe0P.png"
+      },
+      {
+       "name": "Jeon-Gu Min",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b300065-8Uei8RknWzYD.png"
+      },
+      {
+       "name": "Bellus",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b300333-lddIjnEF8I8V.png"
+      },
+      {
+       "name": "Ha-Jin Park",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b300059-B1i7rpWRMMLE.png"
+      },
+      {
+       "name": "Hye-Min Lee",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b300064-7QGmV7XxgMla.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "A review of Solo Max Level newbie and why it isn't the \"Solo Leveling copy\" people claim it to be.",
+      "excerpt": "Updated review as of chapter 133\nAlright here comes my first review I hope you guys are able to either get a good look at this manhwa's potential and see if it's your kind of series or not, now I started reading the manhwa about 7-8 months ago and I'm currently all caught up (as of chapter 133) this will contain some slight spoilers mainly in the character section with a certain character. You...",
+      "score": 80,
+      "upvotes": 56,
+      "url": "https://anilist.co/review/21132"
+     }
+    ]
+   },
+   "answer": {
+    "title": "I’m the Max-Level Newbie",
+    "romaji": "Na Honja Mallep Newbie",
+    "native": "나 혼자 만렙 뉴비",
+    "url": "https://anilist.co/manga/137280",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx137280-juUL79K7f9s7.png",
+    "accepted_aliases": [
+     "I’m the Max-Level Newbie",
+     "Na Honja Mallep Newbie",
+     "Solo Max-Level Newbie",
+     "I Am The Top Ranker Newbie",
+     "Na Honja Manlep Newbie",
+     "I'm the Max-Level Newbie",
+     "I Am the Top Ranker Newbie"
+    ],
+    "mangadex_id": "a253e13a-2b41-4f7d-915e-1e31a3f5d31d"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 96113,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 3818,
+    "average_score": 76,
+    "genres": [
+     "Comedy",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2014, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx96113-1bFR8Vg1z4HH.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Rookie teacher [character] is as cowardly as they come. It's hard enough for him to handle human students without whimpering-and now he's going to be teaching at a school full of monsters?! It's a classroom of horrors for [character], as his mischievous students use every means at their disposal to prank him! Will this poor teacher be able to get his group of ghouls under control, or is this class destined for failure?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Youkai",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Slapstick",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Urban Fantasy",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Episodic",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Ensemble Cast",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 72,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Mai Tanaka",
+       "native": "田中まい",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Haruaki Abe",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b167484-wDAQurQW4ews.png"
+      },
+      {
+       "name": "Mikoto Sano",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b167483-iTe6Z5GFLlBO.png"
+      },
+      {
+       "name": "Mamekichi Maizuka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339923-0ytIofGPbpwZ.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Rintarou Miki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b288393-bfkqlCg2VNdv.png"
+      },
+      {
+       "name": "Akira Takahashi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339951-Tqb4xIVCRDHc.png"
+      },
+      {
+       "name": "Tamao Akisame",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339929-WEXCXDv1Hx2N.png"
+      },
+      {
+       "name": "Touya Fuji",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339940-3OI65wfXNpIM.png"
+      },
+      {
+       "name": "Izuna Hatanaka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339926-ZK6A4Cj8y0tU.png"
+      },
+      {
+       "name": "Gakuenchou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339927-HPFcYsdoF7Mn.png"
+      },
+      {
+       "name": "Koutarou Hijita",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339924-ON7g0RFfavIs.png"
+      },
+      {
+       "name": "Beniko Zashiki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339925-IUP48NTPNdgx.png"
+      },
+      {
+       "name": "Rensuke Nyuudou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339928-0rBDETBKKkxw.png"
+      },
+      {
+       "name": "Kuniko Utagawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339930-t0VfvjURGA04.png"
+      },
+      {
+       "name": "Marshmallow",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b342758-3qvxGact1xls.png"
+      },
+      {
+       "name": "Amaaki Abe",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b339949-Ykvt5HvxjlD4.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "A Terrified Teacher at Ghoul School!",
+    "romaji": "Youkai Gakkou no Sensei Hajimemashita!",
+    "native": "妖怪学校の先生はじめました!",
+    "url": "https://anilist.co/manga/96113",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx96113-1bFR8Vg1z4HH.png",
+    "accepted_aliases": [
+     "A Terrified Teacher at Ghoul School!",
+     "Youkai Gakkou no Sensei Hajimemashita!",
+     "I Started Being a Teacher for a Youkai School!",
+     "Welcome, Demon-School Teacher!",
+     "Welcome, Schoolteacher of Demons!"
+    ],
+    "mangadex_id": "b093bc50-be43-470c-8594-d79ab9fa5b90"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 30660,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 11375,
+    "average_score": 83,
+    "genres": [
+     "Drama",
+     "Romance"
+    ],
+    "demographic": [
+     "Shoujo"
+    ],
+    "release": "1972 to 1973"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30660-Icv6F3I6ZwyA.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] François de Jarjeyes is a young noblewoman raised as a son by her father. As commander of [character]'s palace guard, [character] is brought face-to-face with the luxury of King [character]’s court at Versailles. Joined by her servant André, [character] is privy to the intrigue and deceit of France's last great royal regime.\n\nNote: Volume 10 includes the side story \"[title] (黒衣の伯爵夫人の巻, [title])\" and the one-shot \"Shiroi Egmont (白いエグモント)\"."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Class Struggle",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Foreign",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Historical",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Politics",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 80,
+       "spoiler": true
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 77,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Crossdressing",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Love Triangle",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Gender Bending",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Royal Affairs",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Philosophy",
+       "rank": 73,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Riyoko Ikeda",
+       "native": "池田理代子",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Oscar François de Jarjayes",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1700-VL3pDPCzeMzN.png"
+      },
+      {
+       "name": "André Grandier",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1699-JWjRmQ1GFevw.png"
+      },
+      {
+       "name": "Marie Antoinette",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1701-kDtpupOb1lqL.jpg"
+      },
+      {
+       "name": "Rosalie Lamorliere",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b2924-dM2sPXJcgBbu.jpg"
+      },
+      {
+       "name": "Hans Axel von Fersen",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b2923-qRKcllKL0mq5.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Jeanne de la Motte",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b6424-6DvbMvxMwJel.jpg"
+      },
+      {
+       "name": "Alain de Soisson",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1702-fKPCvZ7S74ng.png"
+      },
+      {
+       "name": "Jeanne Becu du Barry",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b12579-aXOT4miFP7k4.jpg"
+      },
+      {
+       "name": "Victor Clement de Girodelle",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b8144-BVxVakQULU7R.png"
+      },
+      {
+       "name": "Maximilien de Robespierre",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1704-IdkPrvdLJVXw.png"
+      },
+      {
+       "name": "Louis de Saint-Just",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1703-8uvvibNOoRCY.png"
+      },
+      {
+       "name": "Marron Grasset Montblanc",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b12576-LuZbQtK38f4B.png"
+      },
+      {
+       "name": "Louis 16-sei",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b8145-ABM11X8QlLNz.png"
+      },
+      {
+       "name": "Charlotte de Polignac",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b8149-F2BNuHXLh1Tf.png"
+      },
+      {
+       "name": "Noailles Hakufujin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b8156-IZc0YOuY40Xz.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Classic and visionary, using the French Revolution as a canvas to deal with identity and gender.",
+      "excerpt": "Today’s review is for Riyoko Ikeda’s [title] (also known as [title] in Europe), one of the most influential and revolutionary works of the 70s.\n\nAmong the first major manga written and drawn by a woman, and part of a series of projects that promoted shōjo manga as a significant genre, it owes its success to its unique setting, iconic heroine [character] and its radical (for its time)...",
+      "score": 70,
+      "upvotes": 24,
+      "url": "https://anilist.co/review/6999"
+     },
+     {
+      "cost": 25,
+      "summary": "What's there to say about RoV that hasn't been said already? A true classic shoujo masterpiece beyond words.",
+      "excerpt": "In the year 1971, shoujo manga was beginning to get popular, with many new mangaka, many of them being women, changing the comic industry in Japan by writing stories aimed at women. The tides were turning swiftly, but none more so than the debut of Riyoko Ikeda's masterpiece, [title]. With its lush artwork, sweeping storyline spanning several decades, telling the rise and fall of...",
+      "score": 93,
+      "upvotes": 15,
+      "url": "https://anilist.co/review/20857"
+     }
+    ]
+   },
+   "answer": {
+    "title": "The Rose of Versailles",
+    "romaji": "Versailles no Bara",
+    "native": "ベルサイユのばら",
+    "url": "https://anilist.co/manga/30660",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30660-Icv6F3I6ZwyA.jpg",
+    "accepted_aliases": [
+     "The Rose of Versailles",
+     "Versailles no Bara",
+     "Berusaiyu no Bara",
+     "Lady Oscar",
+     "Róża Wersalu",
+     "Rose of Versailles",
+     "La Rose de Versailles",
+     "Kokui no Hakushaku Fujin no Maki",
+     "Lady Oscar - La contessa dall'abito nero",
+     "The Countess in Black",
+     "Berubara"
+    ],
+    "mangadex_id": "fd9577a0-43a3-4610-835f-1cbf903b7e3f"
+   },
+   "review_notes": [
+    "de"
+   ]
+  },
+  {
+   "anilist_id": 120051,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 5142,
+    "average_score": 62,
+    "genres": [
+     "Comedy",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [],
+    "release": "2020 to 2023"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx120051-fbeDvt9QLtVw.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Matsutomo is a salariman at a black company who's being overworked to death by a chief who's a pro at dumping all his work on him. What's more, no one seems to remember his name and they all call him Matsumoto. One night, coming home late once more, he runs into his beautiful yet distant neighbor, Saotome-san. It seems that she had left her phone, wallet, and the apartment key in her bag at a supplier's place 3 hours away. And in the apartment she can no longer get into, she has some important documents that she must have for tomorrow's meeting! Ever a gentleman, Matsutomo helps her out, saving her from the predicament, and moved, she makes him an offer he never gets a chance to refuse."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Work",
+       "rank": 46,
+       "spoiler": false
+      },
+      {
+       "name": "Age Regression",
+       "rank": 40,
+       "spoiler": true
+      },
+      {
+       "name": "Bullying",
+       "rank": 40,
+       "spoiler": true
+      },
+      {
+       "name": "Fake Relationship",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Takanichi Noji",
+       "native": "野地貴日",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Shouri Kiwadoi",
+       "native": "黄波戸井ショウリ",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "It's Fun Having a 300,000 Yen a Month Job Welcoming Home an Onee-san Who Doesn't Find Meaning in a Job That Pays Her 500,000 Yen a Month",
+    "romaji": "Tsuki 50-man moratte mo Ikigai no nai Tonari no Onee-san ni 30-man de Yatowarete \"Okaeri\" tte Iu Oshigoto ga Tanoshii",
+    "native": "月50万もらっても生き甲斐のない隣のお姉さんに30万で雇われて「おかえり」って言うお仕事が楽しい",
+    "url": "https://anilist.co/manga/120051",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx120051-fbeDvt9QLtVw.jpg",
+    "accepted_aliases": [
+     "Tsuki 50-man moratte mo Ikigai no nai Tonari no Onee-san ni 30-man de Yatowarete \"Okaeri\" tte Iu Oshigoto ga Tanoshii",
+     "It's Fun Having a 300,000 Yen a Month Job Welcoming Home an Onee-San Who Doesn't Find Meaning in a Job That Pays Her 500,000 Yen a Month",
+     "Tsuki 50-man Moratte mo Ikigai no nai Tonari no Onee-san ni 30-man de Yatowarete \"Okaeri\" tte Iu Oshigoto ga Tanoshii",
+     "It's Fun Having a 300,000 Yen a Month Job Welcoming Home an Onee-san Who Doesn't Find Meaning in a Job That Pays Her 500,000 Yen a Month",
+     "Tsuki 50 Man Moratte mo Ikigai no Nai Tonari no Onēsan ni 30 Man de Yatowa Rete 'Okaeri, Kyō mo Ganbatta ne' tte Iu Oshigoto ga Totemo Tanoshī",
+     "I’m Being Paid ¥ 300,000 a Month to Say ‘Okaeri, Kyo MO Ganbatta NE’ to a Hardworking Neighbor Oneesan Who Earns ¥500,000 a Month but Doesn’t Have a Use for the Money, Which Is Really Fun",
+     "With a Pay of 300,000 Yen Per Month, I Was Hired to Do the Fun Job of Saying, \"Welcome Back,\" to the Onee-san Next Door Who Has No Use for a Monthly Salary of 500,000 Yen"
+    ],
+    "mangadex_id": "3204ed26-30e0-46c7-a8bf-1600f17b2ab8"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 110989,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 18828,
+    "average_score": 66,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Ecchi",
+     "Fantasy"
+    ],
+    "demographic": [],
+    "release": "2019, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx110989-DKLKwQ5ojqXD.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] and his classmates are abruptly catapulted into a fantasy world, summoned by the resident goddess to serve as heroes. The good news? Most of the students display amazing skills upon arrival! The bad? [character] is the worst of the lot, bottoming out at a measly E-rank. Incensed, [character] tosses him into a dungeon to die–but it turns out that [character]’s skills aren’t so much worthless as they are abnormal. Abnormally powerful, perhaps!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Revenge",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Isekai",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Elf",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Magic",
+       "rank": 76,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Shou Uyoshi",
+       "native": "鵜吉しょう",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Kaoru Shinozaki",
+       "native": "篠崎芳",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Seras Ashrain",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b246647-B39KOSBscGHW.png"
+      },
+      {
+       "name": "Touka Mimori",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b246652-Lw1l03jY21nT.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Ayaka Sogou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b246650-7gh2tCVxARdB.png"
+      },
+      {
+       "name": "Vicius",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b246651-6ZElcg4tvNEn.png"
+      },
+      {
+       "name": "Eve Speed",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b246648-HMF9esYjFWWC.png"
+      },
+      {
+       "name": "Nyaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b246649-vOGmf9YQg5Vm.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Failure Frame: I Became the Strongest and Annihilated Everything With Low-Level Spells",
+    "romaji": "Hazure Waku no [Joutai Ijou Skill] de Saikyou ni Natta Ore ga Subete wo Juurin Suru made",
+    "native": "ハズレ枠の【状態異常スキル】で最強になった俺がすべてを蹂躙するまで",
+    "url": "https://anilist.co/manga/110989",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx110989-DKLKwQ5ojqXD.jpg",
+    "accepted_aliases": [
+     "Failure Frame: I Became the Strongest and Annihilated Everything With Low-Level Spells",
+     "Hazure Waku no [Joutai Ijou Skill] de Saikyou ni Natta Ore ga Subete wo Juurin Suru made",
+     "I Became the Strongest With The Failure Frame",
+     "I became the strongest with the failure frame \"Abnormal State Skill\" as I devastated everything",
+     "Failure frame: Devenu plus puissant, je les défonce tous avec mes sorts de noob",
+     "Failure Frame",
+     "Hazure Waku no [Joutai Ijou Skill] de Saikyou ni Natta Ore ga Subete o Juurin Suru made",
+     "How I Became The Strongest And Trampled Everything With Dud-Tier [Status Abnormality Skills]",
+     "HazureWaku",
+     "DudTier"
+    ],
+    "mangadex_id": "0b171f64-89a5-4c37-b5f9-75cca57e8787"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 74307,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 14368,
+    "average_score": 83,
+    "genres": [
+     "Drama",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Josei"
+    ],
+    "release": "2011 to 2015"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx74307-femphzZGNGYA.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "High schooler [character] has big plans to become a popular mangaka before she even graduates, but she needs to get much better at drawing if she ever wants to reach her goal. Looking for an easy fix, she signs up for an art class, thinking all her problems will soon be solved. She’s in for a surprise: her new instructor is a sword-wielding taskmaster who doesn’t care about manga one bit. But maybe this unconventional art teacher is just what she needs to realize her dreams!\n\nNotes:\n\n- [title] is an autobiography detailing the life of author [character] Higashimura.\n\n- The manga won the Grand Prize at the 8th Manga Taisho Award in 2015."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Drawing",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 98,
+       "spoiler": false
+      },
+      {
+       "name": "Otaku Culture",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Autobiographical",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Teacher",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 83,
+       "spoiler": true
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 81,
+       "spoiler": false
+      },
+      {
+       "name": "Non-fiction",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "College",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Time Skip",
+       "rank": 73,
+       "spoiler": true
+      },
+      {
+       "name": "Meta",
+       "rank": 71,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Akiko Higashimura",
+       "native": "東村アキコ",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Kenzou Hidaka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b120798-syYeP3pyYEcI.png"
+      },
+      {
+       "name": "Akiko Hayashi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b120797-qCPYM0kV9Zxs.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Futami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b327259-NMdZ5bpUvCol.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "This is a story of trials, dedication, and regrets. A look-back on youth.",
+      "excerpt": "════ ⋆★⋆ ════\n That is literally the first time that i do a review. That's how important this work is IMO.\n════ ⋆★⋆ ════\n\nI started reading [title] as a challenge. I didn't do too much of a search; I just found the plot interesting and went right into it. I expected something at least enjoyable, as it was an award-winning manga. I didn't expect something SO good.\n\n════ ⋆★⋆ ════\n The...",
+      "score": 99,
+      "upvotes": 30,
+      "url": "https://anilist.co/review/16232"
+     },
+     {
+      "cost": 25,
+      "summary": "I cried too much ngl",
+      "excerpt": "I don't read synopses or reviews or take recommendations (often). This manga I decided to read because it was a josei and looked artistic (idk, just my type ig. Don't worry I'm also current on One Piece lol). Not sure if this is an unusual thing to do, but it's what I tend to do. (Is it hypocritical that I'm writing a review then? Maybe...)\n\nAs I was reading it, I didn't realize it was an...",
+      "score": 100,
+      "upvotes": 23,
+      "url": "https://anilist.co/review/18073"
+     },
+     {
+      "cost": 25,
+      "summary": "An eye-opening, butt-moving piece of art striking enough to leave something to ponder on for a lifetime.",
+      "excerpt": "(Contains spoilers)\n\nBlind and with low expectations, this manga basically blew me away. It opened my eyes, enlightened me on the significant do's & don'ts of living youth. An honest-to-God touching series which, I believe, could connect to most people in many ways.\n\nAt first, realizing it's an autobiographical manga, I started contemplating on what blurs the line between fiction and reality....",
+      "score": 95,
+      "upvotes": 13,
+      "url": "https://anilist.co/review/18954"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Blank Canvas: My So-Called Artist's Journey",
+    "romaji": "Kakukaku Shikajika",
+    "native": "かくかくしかじか",
+    "url": "https://anilist.co/manga/74307",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx74307-femphzZGNGYA.png",
+    "accepted_aliases": [
+     "Blank Canvas: My So-Called Artist's Journey",
+     "Kakukaku Shikajika",
+     "Trait pour trait, dessine et tais-toi !",
+     "DISEGNA!",
+     "Vẽ vời vẩn vơ",
+     "Lienzo en Blanco",
+     "Blank Canvas",
+     "So-and-so, Such-and-such"
+    ],
+    "mangadex_id": "04b6cb84-d641-490a-8141-5426b15cecb9"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 193835,
+   "source": "fallback",
+   "tier": "random",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 64,
+    "average_score": null,
+    "genres": [
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2025, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx193835-nRNPn51ehvgE.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": null
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Royal Affairs",
+       "rank": 79,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Kei Miyoshiro",
+       "native": "みよしろ圭",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Rin Sakurada",
+       "native": "櫻田りん",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Ane no Koto ga Sukina Hittou Majutsushi-sama ni Migawari de Totsuidara, Naze ka Watashi ga Dekiai saremashita?!",
+    "romaji": "Ane no Koto ga Sukina Hittou Majutsushi-sama ni Migawari de Totsuidara, Naze ka Watashi ga Dekiai saremashita!?: Munou Reijou wa Kuni Ichiban no Kekkai Majutsushi ni Kaika suru",
+    "native": "姉のことが好きな筆頭魔術師様に身代わりで嫁いだら、なぜか私が溺愛されました！？～無能令嬢は国一番の結界魔術師に開花する～",
+    "url": "https://anilist.co/manga/193835",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx193835-nRNPn51ehvgE.png",
+    "accepted_aliases": [
+     "Ane no Koto ga Sukina Hittou Majutsushi-sama ni Migawari de Totsuidara, Naze ka Watashi ga Dekiai saremashita!?: Munou Reijou wa Kuni Ichiban no Kekkai Majutsushi ni Kaika suru",
+     "Ane no Koto ga Sukina Hittou Majutsushi-sama ni Migawari de Totsuidara, Naze ka Watashi ga Dekiai saremashita!?",
+     "Ane no Koto ga Sukina Hittou Majutsushi-sama ni Migawari de Totsuidara, Naze ka Watashi ga Dekiai saremashita?!",
+     "Ane no Koto ga Sukina Hittou Majutsushi-sama ni Migawari de Totsuidara, Naze ka Watashi ga Dekiai saremashita?!: Munou Reijou wa Kuni Ichiban no Kekkai Majutsushi ni Kaika suru",
+     "I Married the Chief Magician Who Loved My Sister in Her Place… but for Some Reason, He's Madly in Love with Me?!",
+     "I Married the Chief Magician Who Loved My Sister in Her Place… but for Some Reason, He's Madly in Love with Me?!: The Incompetent Noble Lady Blooms into the Nation's Top Barrier Magician"
+    ],
+    "mangadex_id": "1a64674c-cdad-45c7-9612-9e2015acf19b"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 172623,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 12673,
+    "average_score": 73,
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "demographic": [],
+    "release": "2023, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx172623-4D3HwWTk9okk.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "The Primordial Core’s an unconquerable dungeon, the lair of the most powerful monster ever to exist, the Original Monster, the incarnation of evil—Swallow... who happens to be a lazy boss monster who just wants to sleep. Taking care of this lazy bum is Renee, a homunculus maid whose obsession with Swallow knows no bounds. At this point, the only one keeping the dungeon running is Patrick, the last brain cell of the bunch—and he’s a skeleton! Will Mr. Swallow get any rest amid all this chaos?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Dungeon",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Magic",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Demons",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Anti-Hero",
+       "rank": 60,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Wookjakga",
+       "native": "욱작가",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Relteuri",
+       "native": "렐트리",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Act Like a Boss Monster, Mr. Swallow!",
+    "romaji": "Boss Mopdapge Haengdonghaseyo, Swallow Ssi!",
+    "native": "보스 몹답게 행동하세요, 스왈로우 씨!",
+    "url": "https://anilist.co/manga/172623",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx172623-4D3HwWTk9okk.png",
+    "accepted_aliases": [
+     "Act Like a Boss Monster, Mr. Swallow!",
+     "Boss Mopdapge Haengdonghaseyo, Swallow Ssi!",
+     "Mr Devourer, Please Act Like a Final Boss",
+     "Act Like a Boss, Mr. Swallow",
+     "The Unbeatable Dungeon's Lazy Boss Monster",
+     "Boss Mopdapge Haengdonghaseyo, Swallow-ssi!",
+     "Please act like a boss monster, Mr. Swallow!"
+    ],
+    "mangadex_id": "357575d3-7575-45bf-9651-58acdc6a978a"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 85138,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 10859,
+    "average_score": 71,
+    "genres": [
+     "Drama",
+     "Fantasy",
+     "Psychological",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2013 to 2015"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85138-74SNsMS77eTC.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character], an outcast, a loner, a yankee has had enough of this world. He wants nothing to do with it and silently wished for the world to end. Yet during Christmas Eve, a chance encounter with an unknown creature and a girl named [character] may change him and his fate.\n\nNote: Includes one extra chapter."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Urban Fantasy",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 84,
+       "spoiler": true
+      },
+      {
+       "name": "Super Power",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Anti-Hero",
+       "rank": 75,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Aka Akasaka",
+       "native": "赤坂アカ",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Yume Furusuna",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b143305-01rfYwkDzIGi.png"
+      },
+      {
+       "name": "Sera Himeura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b143301-9T2yIHiDxc4t.jpg"
+      },
+      {
+       "name": "Kokage Fujinami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b143304-kEhBqacbUWKp.jpg"
+      },
+      {
+       "name": "Kuro Fukase",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b143298-NHWjY7nJGsK9.jpg"
+      },
+      {
+       "name": "Ryouta Moroki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b143299-ZgOmEwH0jc0x.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Toiro Ayakura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b143300-Pnb3xtQHf87p.jpg"
+      },
+      {
+       "name": "Sanada",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b185335-INCPiSGR60hE.png"
+      },
+      {
+       "name": "Iroha Ayakura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b143302-zVYYCBdigJdq.jpg"
+      },
+      {
+       "name": "Suimu Nanatsuji",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b185336-Fc6vsjr2UjcP.png"
+      },
+      {
+       "name": "Sakakibara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b185337-rMVEBdIuJogp.png"
+      },
+      {
+       "name": "Aiji Karigane",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b185338-oT27OnrlIoS8.png"
+      },
+      {
+       "name": "Ninomiya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b185339-hCyDcuuzWWpx.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "An honest but mawkish and angst ridden work that strives for a meaningful exploration of its characters.",
+      "excerpt": "[title] is interesting to read if only for it's flaws. Brought to you by Aka Akasaka who penned Kaguya-sama, ib has the feeling of an author who understands his characters but never reaches the heights of his aforementioned work.\n\nFrom the get-go, the characters are a little bit too, if you'll excuse me for saying this of a fantasy, extraordinary and the attempts to ground them come...",
+      "score": 60,
+      "upvotes": 21,
+      "url": "https://anilist.co/review/3647"
+     }
+    ]
+   },
+   "answer": {
+    "title": "ib - instant bullet",
+    "romaji": "ib: Instant Bullet",
+    "native": "ib -インスタントバレット-",
+    "url": "https://anilist.co/manga/85138",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85138-74SNsMS77eTC.jpg",
+    "accepted_aliases": [
+     "ib: Instant Bullet",
+     "ib",
+     "Instant Bullet",
+     "ib - Instant Bullet",
+     "ib - instant bullet"
+    ],
+    "mangadex_id": "0015dc62-5b46-469a-8138-e32a043e60f9"
+   },
+   "review_notes": [
+    "ib"
+   ]
+  }
+ ],
+ "choices": [
+  {
+   "i": 96113,
+   "n": "A Terrified Teacher at Ghoul School!",
+   "p": 3818,
+   "y": 2014,
+   "o": "manga",
+   "r": "Youkai Gakkou no Sensei Hajimemashita!",
+   "a": [
+    "I Started Being a Teacher for a Youkai School!",
+    "Welcome, Demon-School Teacher!",
+    "Welcome, Schoolteacher of Demons!"
+   ]
+  },
+  {
+   "i": 120051,
+   "n": "It's Fun Having a 300,000 Yen a Month Job Welcoming Home an Onee-san Who Doesn't Find Meaning in a Job That Pays Her 500,000 Yen a Month",
+   "p": 5142,
+   "y": 2020,
+   "o": "manga",
+   "r": "Tsuki 50-man moratte mo Ikigai no nai Tonari no Onee-san ni 30-man de Yatowarete \"Okaeri\" tte Iu Oshigoto ga Tanoshii",
+   "a": [
+    "It's Fun Having a 300,000 Yen a Month Job Welcoming Home an Onee-San Who Doesn't Find Meaning in a Job That Pays Her 500,000 Yen a Month",
+    "Tsuki 50-man Moratte mo Ikigai no nai Tonari no Onee-san ni 30-man de Yatowarete \"Okaeri\" tte Iu Oshigoto ga Tanoshii",
+    "Tsuki 50 Man Moratte mo Ikigai no Nai Tonari no Onēsan ni 30 Man de Yatowa Rete 'Okaeri, Kyō mo Ganbatta ne' tte Iu Oshigoto ga Totemo Tanoshī",
+    "I’m Being Paid ¥ 300,000 a Month to Say ‘Okaeri, Kyo MO Ganbatta NE’ to a Hardworking Neighbor Oneesan Who Earns ¥500,000 a Month but Doesn’t Have a Use for the Money, Which Is Really Fun",
+    "With a Pay of 300,000 Yen Per Month, I Was Hired to Do the Fun Job of Saying, \"Welcome Back,\" to the Onee-san Next Door Who Has No Use for a Monthly Salary of 500,000 Yen"
+   ]
+  },
+  {
+   "i": 193835,
+   "n": "Ane no Koto ga Sukina Hittou Majutsushi-sama ni Migawari de Totsuidara, Naze ka Watashi ga Dekiai saremashita?!",
+   "p": 64,
+   "y": 2025,
+   "o": "manga",
+   "r": "Ane no Koto ga Sukina Hittou Majutsushi-sama ni Migawari de Totsuidara, Naze ka Watashi ga Dekiai saremashita!?: Munou Reijou wa Kuni Ichiban no Kekkai Majutsushi ni Kaika suru",
+   "a": [
+    "Ane no Koto ga Sukina Hittou Majutsushi-sama ni Migawari de Totsuidara, Naze ka Watashi ga Dekiai saremashita!?",
+    "Ane no Koto ga Sukina Hittou Majutsushi-sama ni Migawari de Totsuidara, Naze ka Watashi ga Dekiai saremashita?!: Munou Reijou wa Kuni Ichiban no Kekkai Majutsushi ni Kaika suru",
+    "I Married the Chief Magician Who Loved My Sister in Her Place… but for Some Reason, He's Madly in Love with Me?!",
+    "I Married the Chief Magician Who Loved My Sister in Her Place… but for Some Reason, He's Madly in Love with Me?!: The Incompetent Noble Lady Blooms into the Nation's Top Barrier Magician"
+   ]
+  }
+ ]
+}

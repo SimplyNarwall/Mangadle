@@ -1,0 +1,1497 @@
+{
+ "date": "2026-12-30",
+ "number": 50,
+ "reviewed": false,
+ "rebuilds": 0,
+ "start_points": 1000,
+ "built_at": "2026-12-17",
+ "titles": [
+  {
+   "anilist_id": 75143,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 25612,
+    "average_score": 88,
+    "genres": [
+     "Drama",
+     "Music",
+     "Romance"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2012 to 2026"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx75143-qPFON51fyZpt.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Since the graduation of the senior members of the club, [character] ends up being the sole member of the \"Koto\" (traditional Japanese string instrument) club. Now that the new school year has begun, [character] will have to seek out new members into the club, or the club will become terminated. Out of nowhere, a new member barges into the near-abandoned club room, demanding to join the club. How will [character] be able to keep his club alive and deal with this rascal of a new member?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "School Club",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Band",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Ensemble Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Found Family",
+       "rank": 74,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 72,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Amyuu Sakura",
+       "native": "桜アミュー",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Chika Kudou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b126137-RREqkVfgDvzQ.jpg"
+      },
+      {
+       "name": "Satowa Houzuki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127430-ks7iXQbVEeWf.jpg"
+      },
+      {
+       "name": "Hiro Kurusu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b134560-7hzSBnaq2YCt.png"
+      },
+      {
+       "name": "Takezou Kurata",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b134561-xeSNQb0y3IUN.png"
+      },
+      {
+       "name": "Suzuka Takinami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b134562-9AQlr3yV2Ew9.jpg"
+      },
+      {
+       "name": "Natsu Momoya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b134574-6pBfb06CgbxW.jpg"
+      },
+      {
+       "name": "Kouta Mizuhara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b134566-ZCvisMSWiM6a.jpg"
+      },
+      {
+       "name": "Saneyasu Adachi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b134565-xbAi4ZUkcct3.png"
+      },
+      {
+       "name": "Michitaka Sakai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b134567-CBYjOVg0Lta3.png"
+      },
+      {
+       "name": "Atsumu Yoshinaga",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b182667-jKanIshbjZWK.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Tetsuki Takaoka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b134572-W45tYb291Do4.jpg"
+      },
+      {
+       "name": "Akira Doujima",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b134569-4BDbClN4iRNt.png"
+      },
+      {
+       "name": "Isaki Kudou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b134563-MoIa2SjbCQlU.png"
+      },
+      {
+       "name": "Mio Kanzaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b134564-Hg1cMcPJH2SY.png"
+      },
+      {
+       "name": "Kiriyuu Ousuke",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b134573-sClDDagQf8v5.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "An emotional and relatable music romcom with the hype and intensity to rival sports mangas.",
+      "excerpt": "Disclaimer: I am writing this after having read up to chapter 111.\n\n To preface this review, I’d like to first write a short summary and recommendation for those who haven’t read the manga, but may be interested.\n\n\\_\n[title] takes place in Tokise High School’s Koto (a traditional Japanese stringed instrument) club. [character], the only member left after the start of the new year, is...",
+      "score": 95,
+      "upvotes": 62,
+      "url": "https://anilist.co/review/15790"
+     },
+     {
+      "cost": 25,
+      "summary": "[title] The [title]….",
+      "excerpt": "Hello Everyone\n\nWe are so back, I haven't wrote a review in almost a year, my first ever review on this site was about Yotsuba&!, although my skills as a reviewer isn't as good as I would have liked, I still have that feeling of writing on my favourite manga of all time.\n\nAs of me typing this, there are currently 156 chapters and the series would end in 2 chapters from now, when the time comes I...",
+      "score": 100,
+      "upvotes": 20,
+      "url": "https://anilist.co/review/33201"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Stop at This Sound!",
+    "romaji": "Kono Oto Tomare!",
+    "native": "この音とまれ！",
+    "url": "https://anilist.co/manga/75143",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx75143-qPFON51fyZpt.png",
+    "accepted_aliases": [
+     "Kono Oto Tomare!",
+     "Stop this sound!",
+     "Sounds of Life",
+     "Stop at This Sound!",
+     "Kono Oto Tomare! Sounds of Life"
+    ],
+    "mangadex_id": "df9be021-ff37-419e-ba6e-dda3e28eb763"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 30044,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 32470,
+    "average_score": 86,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Sci-Fi"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2003 to 2019"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30044-vPmoz3vTPvZs.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "The samurai didn't stand a chance. First, the aliens invaded Japan. Next, they took all the jobs. And then they confiscated everyone's swords. So what does a hotheaded former samurai like [character] \"[character]\" [character] do to make ends meet? Take any odd job that comes his way, even if it means losing his dignity.\n\nIncluded Bonus Chapters:\n\nVolume 1: [title] (One-shot).\n\nVolume 2: Shirokuro (One-shot).\n\nVolume 24: 13 (One-shot).\n\nVolume 38: Bankara-san Ga Tooru (One-shot).\n\nVolume 41: Special Lesson."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Found Family",
+       "rank": 98,
+       "spoiler": false
+      },
+      {
+       "name": "Samurai",
+       "rank": 97,
+       "spoiler": false
+      },
+      {
+       "name": "Parody",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Meta",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "Swordplay",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Aliens",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Philosophy",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Episodic",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Ensemble Cast",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 80,
+       "spoiler": true
+      },
+      {
+       "name": "Space",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Historical",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Anachronism",
+       "rank": 78,
+       "spoiler": false
+      },
+      {
+       "name": "Police",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Time Skip",
+       "rank": 73,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Hideaki Sorachi",
+       "native": "空知英秋",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Gintoki Sakata",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b672-cP5VPriN67xJ.png"
+      },
+      {
+       "name": "Kagura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b674-w8wCh0A5Qa8R.png"
+      },
+      {
+       "name": "Shinpachi Shimura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b673-nScArSMt85kd.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Kotarou Katsura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b1533-tSqUrj2DOK5p.png"
+      },
+      {
+       "name": "Toushirou Hijikata",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b2650-zgkj5l8mIOnn.png"
+      },
+      {
+       "name": "Sougo Okita",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b2282-X0uYqwmwxiPo.png"
+      },
+      {
+       "name": "Shinsuke Takasugi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b2948-Er1xnL05k1oU.png"
+      },
+      {
+       "name": "Tsukuyo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b18823-EHKT9u7r91s0.png"
+      },
+      {
+       "name": "Taizou Hasegawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b3760-bxdyoPARX4Sx.png"
+      },
+      {
+       "name": "Kamui",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b12946-wqrTLWsy7dW5.jpg"
+      },
+      {
+       "name": "Isao Kondou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b2943-QVEHBh0T6hPC.jpg"
+      },
+      {
+       "name": "Nobume Imai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b55577-gWBgsXbGn7b4.png"
+      },
+      {
+       "name": "Elizabeth",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b2946-Wr6RcgisCsbi.jpg"
+      },
+      {
+       "name": "Tatsuma Sakamoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b2945-HS6t9u16Tdce.jpg"
+      },
+      {
+       "name": "Sadaharu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n2651-e8BTqVZl8lK2.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "My Heart and Soul: A Review on [title]",
+      "excerpt": "A Review on [title]: My Heart and Soul\n\n[title] means a lot to me since it has changed me as a person. If I’m being honest with you when I first heard of [title] years ago I really didn’t want to check it out since it was not as appealing to me, the first time I tried it was 2 or 3 years back and I really disliked it. The whole story was just a mess from the 5 episodes or so that I saw. Like...",
+      "score": 100,
+      "upvotes": 120,
+      "url": "https://anilist.co/review/10673"
+     },
+     {
+      "cost": 25,
+      "summary": "It really is truly special",
+      "excerpt": "This is not really a review, but my overall thoughts on the series, not only the manga.\nWhile I do not like the beginning , this series is special.\nIts a comedy show that is genuinely funny, at some points i was crying laughing watching it and even rewatching it with friends and it has serious arcs that really hit.\n\nFirst of all, the thing that cannot be ignored in [title], the comedy.\nAt first,...",
+      "score": 90,
+      "upvotes": 92,
+      "url": "https://anilist.co/review/10635"
+     },
+     {
+      "cost": 25,
+      "summary": "The series that, once it grabs a hold on you, won't let go.",
+      "excerpt": "\"I started chasing after that weirdo samurai's back, and without even knowing why, I kept chasing after it and never stopped.\"\n\n - [character], Lesson 601\n\nSo, where to start with _Gintama_? \n\nWhen I first started reading this series, I was completely blindsided. I went in knowing that it was a comedy... and that was about it. I had no idea what was coming and I am so grateful for that. \n\nEasily...",
+      "score": 100,
+      "upvotes": 85,
+      "url": "https://anilist.co/review/12247"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Gin Tama",
+    "romaji": "Gintama",
+    "native": "銀魂",
+    "url": "https://anilist.co/manga/30044",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx30044-vPmoz3vTPvZs.jpg",
+    "accepted_aliases": [
+     "Gin Tama",
+     "Gintama",
+     "Dandelion",
+     "Shiro Kuro",
+     "Black and White",
+     "Silver Soul",
+     "eunhon",
+     "Yínhún"
+    ],
+    "mangadex_id": "f65444dc-3694-4e31-a166-8afb2938ed55"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 136109,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 13513,
+    "average_score": 86,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2021, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx136109-h4mux2toQJkD.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "One day, while rushing to a piano lesson, a girl named [character] collides with someone on the street. As [character] collects herself, the stranger picks up the sheet music [character] dropped, hands it to [character] together with a band-aid, and continues on her way—all without saying a word. [character] is left wondering about the identity of the tall, lovely stranger, only to discover the next day that she is one of her classmates at her new high school. The girl’s name is [character], and though she is hearing impaired, she refuses any kind of support or “special treatment” from her teachers or classmates. Over the course of the year, [character] slowly grows closer to [character] and begins to chip away at her cold exterior."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yuri",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 95,
+       "spoiler": false
+      },
+      {
+       "name": "Disability",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "LGBTQ+ Themes",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Female Cast",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 81,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 76,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Kuzushiro",
+       "native": "くずしろ ",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Kanon Oikawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b309179-bzONCthGwKoh.png"
+      },
+      {
+       "name": "Saki Kindaichi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b309180-qXN1uoRHbqJB.png"
+      }
+     ],
+     "supporting": null
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Much more than a high school romance, it delves into the importance of fairness, communication and empathy",
+      "excerpt": ">Equality is about treating everyone in the same way. Fairness on the other hand means adjusting each person’s situation based on their needs.\n\nWhat may seem like an ordinary high school Yuri is actually a profound story on the importance of honesty, understanding and communication in relationships; as well as awareness on disability through characters willing to learn and listen despite their...",
+      "score": 91,
+      "upvotes": 66,
+      "url": "https://anilist.co/review/24659"
+     }
+    ]
+   },
+   "answer": {
+    "title": "The Moon on a Rainy Night",
+    "romaji": "Amayo no Tsuki",
+    "native": "雨夜の月",
+    "url": "https://anilist.co/manga/136109",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx136109-h4mux2toQJkD.jpg",
+    "accepted_aliases": [
+     "The Moon on a Rainy Night",
+     "Amayo no Tsuki",
+     "La luna en una noche de lluvia",
+     "Der Mond in einer Regennacht",
+     "Vầng trăng đêm"
+    ],
+    "mangadex_id": "c8a0426d-539b-4f6a-9537-fbccf4962529"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 169904,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 16350,
+    "average_score": 78,
+    "genres": [
+     "Comedy",
+     "Romance",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2023, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx169904-6gvkXMNpq66N.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] is constantly worried about what other people think of him. Hoping to turn over a new leaf, he changes high schools, but there’s something strange afoot: vampires, ogres, and all manner of supernatural beings walk the halls! [character] is particularly drawn to [character], a confident and popular werewolf. Will [character] be the one to help [character] overcome his insecurities?\n\nNote:\n\n- Placed third in the Tsugimanga 2024 Award in the Print Manga Category."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Werewolf",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Monster Girl",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 65,
+       "spoiler": false
+      },
+      {
+       "name": "Anthropomorphism",
+       "rank": 60,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Miyu Morishita",
+       "native": "森下みゆ",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Tsumiki Ogami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b319311-fEhbIMLaRQTu.png"
+      },
+      {
+       "name": "Yutaka Shinsou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b319312-AtgFx8C6umhX.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Mirei Hebizono",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b323681-ustlk7O3pqdL.jpg"
+      },
+      {
+       "name": "Moritaka Senga",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b334754-NmCa4wuBtf00.jpg"
+      },
+      {
+       "name": "Ako Yumenaka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b413263-NMloulySgAzY.jpg"
+      },
+      {
+       "name": "Kiba Kimani",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b334755-Q5SUoyekWVlX.jpg"
+      },
+      {
+       "name": "Roman Umami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b334756-xvp51GawjFQ8.jpg"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Tsumiki Ogami's Not-So-Ordinary Life",
+    "romaji": "Ogami Tsumiki to Kinichijou.",
+    "native": "尾守つみきと奇日常。",
+    "url": "https://anilist.co/manga/169904",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx169904-6gvkXMNpq66N.jpg",
+    "accepted_aliases": [
+     "Tsumiki Ogami's Not-So-Ordinary Life",
+     "Ogami Tsumiki to Kinichijou.",
+     "Tsumiki Ogami & the Strange Everyday Life."
+    ],
+    "mangadex_id": "df361a38-eef6-4674-bec6-86d08aa1d1aa"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 108866,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 2749,
+    "average_score": 61,
+    "genres": [
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [
+     "Shoujo"
+    ],
+    "release": "2018 to 2020"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx108866-J9g05JxsrDr4.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Leticia, a daughter of a duke, has her reasons for trying to get her engagement to a prince ended. She successfully achieves her goal, and the prince declares their engagement over. She believes all is good, until one day, the memories of her past life as a nurse suddenly come back! Because in her past life she had such a grueling job, in her new life, she wants to take it easy enjoying her favorite alcoholic beverages. She starts living in the countryside, hoping for an easy life, but she gets mixed up in one problem after another. A fantasy about a young lady who just wants a simple life, but is forced to run around trying to get the laid-back life she dreams about!\n\nNote: Includes four extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Medicine",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 50,
+       "spoiler": false
+      },
+      {
+       "name": "Isekai",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Reincarnation",
+       "rank": 20,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Ichino Tomizuki",
+       "native": "冨月一乃",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Mitsubi Uzuki",
+       "native": "卯月みつび",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "The Villainess with Special Circumstances",
+    "romaji": "Wakeari Akuyaku Reijou wa, Konyaku Hakigo no Jinsei wo Jiyuu ni Ikiru",
+    "native": "訳あり悪役令嬢は、婚約破棄後の人生を自由に生きる",
+    "url": "https://anilist.co/manga/108866",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx108866-J9g05JxsrDr4.jpg",
+    "accepted_aliases": [
+     "The Villainess with Special Circumstances",
+     "Wakeari Akuyaku Reijou wa, Konyaku Hakigo no Jinsei wo Jiyuu ni Ikiru",
+     "Rebirth of the Villainess: The Life of Letizia after the Engagement Annulment",
+     "Wakeari Akuyaku Reijou wa, Kon'yaku Hakigo no Jinsei o Jiyuu ni Ikiru",
+     "For Certain Reasons, The Villainess Noble Lady Will Live Her Post-Engagement Annulment Life Freely",
+     "Rebirth of the Villainess",
+     "Wakeari akuyaku reijō wa, kon'yaku haki-go no jinsei o jiyū ni ikiru",
+     "For Certain Reasons, the Villainess Noble Lady Will Live Her Post-Engagement Annulment Life Freely"
+    ],
+    "mangadex_id": "2643be00-cd89-447a-93ea-faf98de16390"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 114960,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 61308,
+    "average_score": 75,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Fantasy"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2020 to 2023"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx114960-pivAwNQDdiBa.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "This is a world of magic where magic is used for everything. But deep in the forest exists a young man who spends his time training and bulking up. He can't use magic, but he enjoys a peaceful life with his father. But one day, his life is put in danger! Will his muscular body protect him from the magic users who are out to get him? Powerfully trained muscles crush magic as this abnormal magical fantasy begins!\n\nNote: \n\n- Eleventh place of Tsugimanga 2020 Award in the Manga Category."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Magic",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Fitness",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Surreal Comedy",
+       "rank": 89,
+       "spoiler": false
+      },
+      {
+       "name": "Parody",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 78,
+       "spoiler": false
+      },
+      {
+       "name": "Slapstick",
+       "rank": 77,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Hajime Koumoto",
+       "native": "甲本一",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Mash Burnedead",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b158734-k8FAVIyXKdW1.jpg"
+      },
+      {
+       "name": "Lance Crown",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b172075-aOsZuM7D0bcW.jpg"
+      },
+      {
+       "name": "Dot Barrett",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b174369-VjKvYJbXLO5I.jpg"
+      },
+      {
+       "name": "Finn Ames",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b174368-tYxOTsrCDEk9.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Rain Ames",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b202422-DNcyHSn8ICHp.jpg"
+      },
+      {
+       "name": "Lemon  Irvine",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b167819-2pddKcJiApjD.jpg"
+      },
+      {
+       "name": "Abyss Razor",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b262134-tF0VrJEteYcW.png"
+      },
+      {
+       "name": "Abel Walker",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b207410-BXfkA9UGsM34.png"
+      },
+      {
+       "name": "Orter Mádl",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b264316-KBzNLTjnhkEe.jpg"
+      },
+      {
+       "name": "Wahlberg Baigan",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b202423-qQKbIoKxqWTI.jpg"
+      },
+      {
+       "name": "Love Cute",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b262142-NBHIZfNw94oM.jpg"
+      },
+      {
+       "name": "Kaldo Gehenna",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b216157-BV5gcRKCoJ3k.jpg"
+      },
+      {
+       "name": "Margarette Macaron",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b215258-A0t3nigiFfsF.png"
+      },
+      {
+       "name": "Regro Burnedead",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b202421-LCfDWRhioGnY.jpg"
+      },
+      {
+       "name": "Ryoh Grantz",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b301344-VtiVh42Go1LX.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Was [title] anything more than OPM X Harry Potter?",
+      "excerpt": "(SKIPPABLE DISCLAIMER: This is the script of a video review I did on this manga, if you want to check out this review in video format please click here. Otherwise feel free to read the review below.)\n\nWith 162 chapters, [title] has just become one of the shortest Battle Shonens in Weekly Shonen Jump to reach a natural, conclusive ending. \nAnd I’ve been convinced to talk about it. Now that it has...",
+      "score": 65,
+      "upvotes": 67,
+      "url": "https://anilist.co/review/21611"
+     },
+     {
+      "cost": 25,
+      "summary": "A typical shounen yet a really enjoyable, funny and exciting manga, definitely worth the time.",
+      "excerpt": "Well, I'll be honest, I didn't have much expectations initially for a manga named Mashe which I came across randomly while browsing through Anilist. I was like \"[title]? Huh that's a weird name, oh well, I'm reading trashy manhuas without giving any concern for it's name or my mental health, why not try it out\". Thus began my journey [character] Burndead and his legendary creampuffs (which is pretty...",
+      "score": 80,
+      "upvotes": 27,
+      "url": "https://anilist.co/review/21543"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Mashle: Magic and Muscles",
+    "romaji": "MASHLE",
+    "native": "マッシュル-MASHLE-",
+    "url": "https://anilist.co/manga/114960",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx114960-pivAwNQDdiBa.jpg",
+    "accepted_aliases": [
+     "Mashle: Magic and Muscles",
+     "MASHLE",
+     "Mashle: Magia e Músculos",
+     "Hakaishin Shivazaki-kun",
+     "Mashle"
+    ],
+    "mangadex_id": "558c2122-7342-4649-85e9-a866727bb2e8"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 113501,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 34846,
+    "average_score": 71,
+    "genres": [
+     "Comedy",
+     "Ecchi",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2019, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx113501-rVSt4fVTEAy2.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Timid [character] keeps to himself at school, and he certainly never gets involved with [character], a delinquent as buxom as she is notorious. But when she turns up at his apartment out of the blue, what’s he supposed to do, kick her out? She’s gorgeous! And scary! But things get complicated when [character] asks to stay the night, then starts turning up over and over again after school–reading [character]’s manga, sprawling out on his bed, and digging up his smut stash. Why exactly is she claiming his life as her hangout?! She makes it clear there’s no way she could possibly like him, but the teasing threatens to boil over into something more in this sexy yet adorable slice-of-life rom-com!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Iyashikei",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Tsundere",
+       "rank": 87,
+       "spoiler": true
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Gyaru",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Delinquents",
+       "rank": 81,
+       "spoiler": false
+      },
+      {
+       "name": "Episodic",
+       "rank": 80,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Taichi Nagaoka",
+       "native": "長岡太一",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Riko Akutsu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b193838-Weu4PViDnJlr.jpg"
+      },
+      {
+       "name": "Kouta Ooyama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b193837-EdsF0gwVFc5Z.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Aoi Ooya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b245296-LepTlva1T7UL.png"
+      },
+      {
+       "name": "Reiko Akutsu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b286557-APr3hYI6CvF8.jpg"
+      },
+      {
+       "name": "Youko Suzuki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b286555-XdyhPMXl9n5L.png"
+      },
+      {
+       "name": "Misaki Tanaka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b286556-nkg6lcjLkiR1.png"
+      },
+      {
+       "name": "Riko",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b245294-rIfTtCuuUhyo.png"
+      },
+      {
+       "name": "Haha Ooyama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b286558-rPepO3pKmcCU.png"
+      },
+      {
+       "name": "Hibiki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b286554-uoc3TUP622NU.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Please Go Home, Miss Akutsu!",
+    "romaji": "Kaette Kudasai! Akutsu-san",
+    "native": "帰ってください! 阿久津さん",
+    "url": "https://anilist.co/manga/113501",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx113501-rVSt4fVTEAy2.jpg",
+    "accepted_aliases": [
+     "Please Go Home, Miss Akutsu!",
+     "Kaette Kudasai! Akutsu-san",
+     "Please Go Home, Akutsu-san!",
+     "Yankee Musume",
+     "Bitte geh heim, Akutsu-san!"
+    ],
+    "mangadex_id": "737a846b-2e67-4d63-9f7e-f54b3beebac4"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 110396,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 13549,
+    "average_score": 72,
+    "genres": [
+     "Psychological",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2019 to 2022"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx110396-KH7TAkzfFpuF.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] and [character]. In the class, they are in a different group and caste with no interaction, but they have a secret that cannot be said to the others. The girls' secret is that of love, selfishness and fetishes...\n\nNote: Includes five extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yuri",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 94,
+       "spoiler": true
+      },
+      {
+       "name": "Psychosexual",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "Bullying",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Female Cast",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Torture",
+       "rank": 83,
+       "spoiler": true
+      },
+      {
+       "name": "Denpa",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Yandere",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Hikikomori",
+       "rank": 76,
+       "spoiler": true
+      },
+      {
+       "name": "Suicide",
+       "rank": 75,
+       "spoiler": true
+      },
+      {
+       "name": "Ero Guro",
+       "rank": 71,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Manio Hanasaki",
+       "native": "花咲まにお",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Hinako Hanamura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b177079-dgid8nQTlpzL.png"
+      },
+      {
+       "name": "Airi Sezaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b177078-wMDr67898kbH.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Ichika Miyazono",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b234961-1mwVyfiEzIxi.png"
+      },
+      {
+       "name": "Aoi Nanakura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b301494-SCcD8yjSZMOy.png"
+      },
+      {
+       "name": "Yoshimi Matsushita",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b301495-ZnrPSY0wB6s3.png"
+      },
+      {
+       "name": "Sana Machiya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b301496-x67BGOMdQILD.png"
+      },
+      {
+       "name": "Yuuko Hyoudou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b301497-cQp88ZCmHpSB.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "A Yuri Tragedy that Will Make You Never Want to Fall In Love Again",
+      "excerpt": "Preface\nThis review contains minor spoilers for [title] ([title]). If you're just looking for a recommendation, I would say it's a must read for yuri fans that can handle it. The guro is only there for one chapter but it is a bit hard to read (I just skimmed it personally). Of course, it also contains sexual assault so be warned. However, after all that, this is honestly a...",
+      "score": 75,
+      "upvotes": 72,
+      "url": "https://anilist.co/review/17260"
+     },
+     {
+      "cost": 25,
+      "summary": "a study in interpersonal implosion and self-destruction",
+      "excerpt": "okay... first of all, spoilers ahead.\n\nsecond of all, the romance tag needs to be removed from this. romance does not involve psychological torture, no matter how cute the girls torturing each other are. \n\nnow that that's out of the way... i... don't know how to score this. first of all, the story isn't complete (not that that's stopped me from reviewing before lol) but i also can't read this...",
+      "score": 50,
+      "upvotes": 40,
+      "url": "https://anilist.co/review/9884"
+     },
+     {
+      "cost": 25,
+      "summary": "The authors poorly disguised fetishes trying to pretend it's deep",
+      "excerpt": "Hoo boy where do I start? First off I have nothing wrong with darker nor disgusting themes in media. Let alone Yuri or 'romance' manga. I could easily say I've read quite a few of them. However this manga just is poorly disguised fetishes with a lackluster plot. \n\nYou can argue how \"deep\" it is and if you felt that way fine. But I felt it was a poorly rushed story mixed with half baked plotlines....",
+      "score": 6,
+      "upvotes": 32,
+      "url": "https://anilist.co/review/25593"
+     }
+    ]
+   },
+   "answer": {
+    "title": "The Filthy You is the Cutest",
+    "romaji": "Kitanai Kimi ga Ichiban Kawaii",
+    "native": "きたない君がいちばんかわいい",
+    "url": "https://anilist.co/manga/110396",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx110396-KH7TAkzfFpuF.jpg",
+    "accepted_aliases": [
+     "Kitanai Kimi ga Ichiban Kawaii",
+     "The Filthy You Is The Cutest",
+     "You Are The Most Cutest",
+     "I Love Your Cruddy...",
+     "KitaKawa",
+     "Du bist am niedlichsten, wenn du schmutzig bist",
+     "The Filthy You is the Cutest",
+     "You are the Most Cutest"
+    ],
+    "mangadex_id": "25632c2e-90d3-4a9f-9cfd-3132d52ca5ee"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 145724,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manhua",
+    "format": "series",
+    "popularity": 2305,
+    "average_score": 61,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy"
+    ],
+    "demographic": [],
+    "release": "2021 to 2025"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx145724-ajA7IppI0Imf.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Struggling with his sister's illness and unjustly framed by his boss, Mo Chu's life suddenly turns when he's unexpectedly chosen as a savior in the \"Secret Realm.\" With the looming threat of the Beast Lord's invasion, Mo is the only non-cultivator among powerful cultivators. Luckily, fate grants the Check-In System, bestowing him unparalleled power. Yet challenges linger in the real world with vengeful cultivators and a ferret beast set on his demise. Is this power a disguised blessing or...?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Full Color",
+       "rank": 60,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 60,
+       "spoiler": false
+      },
+      {
+       "name": "Super Power",
+       "rank": 60,
+       "spoiler": false
+      },
+      {
+       "name": "Cultivation",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Shechu Benren",
+       "native": "社畜本人",
+       "role": "Story"
+      },
+      {
+       "name": "FF",
+       "native": null,
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Log In with Max Level",
+    "romaji": "Qiandao 30 Tian Yi Quan Bao Xing",
+    "native": "签到30天一拳爆星",
+    "url": "https://anilist.co/manga/145724",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx145724-ajA7IppI0Imf.jpg",
+    "accepted_aliases": [
+     "Log In with Max Level",
+     "Qiandao 30 Tian Yi Quan Bao Xing",
+     "After Signing in for 30 Days, I Can Annihilate Stars",
+     "OP After 30 Days of Sign-in",
+     "Signed 30 Days and I Can Destroy a Star With One Punch",
+     "The Savior's 30-Day Unstoppable Streak",
+     "Qiāndào 30 Tiān Yī Quán Bào Xīng",
+     "Log in With Max Level"
+    ],
+    "mangadex_id": "5b6853e2-8173-43ad-afe5-f091da2e6089"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 100913,
+   "source": "fallback",
+   "tier": "random",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 348,
+    "average_score": 60,
+    "genres": [
+     "Comedy",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2016 to 2017"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx100913-10oDjdOfdhkF.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Meet Meme, the good-for-nothing daughter of the Demon World's mighty Summoners Clan leader. Her dad has kicked her out into the human realm to learn some responsibility, and she needs to find a home! Enter Sentarou Narigane, wealthy landlord of Kuroyuri Apartments. Suffering from the worst case of malaise, Sentarou offers Meme a free apartment on one condition: She has to be his entertainment!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Urban Fantasy",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Nudity",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Gao Yuzuki",
+       "native": "柚木ガオ",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "The Strange Creature at Kuroyuri Apartments",
+    "romaji": "Kuroyuri-sou no Henna Ikimono.",
+    "native": "黒ゆり荘の変なゐきもの。",
+    "url": "https://anilist.co/manga/100913",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx100913-10oDjdOfdhkF.jpg",
+    "accepted_aliases": [
+     "The Strange Creature at Kuroyuri Apartments",
+     "Kuroyuri-sou no Henna Ikimono.",
+     "Kuroyuri-sou no Henna Wikimono.",
+     "Kuroyurisou no Henna Ikimono."
+    ],
+    "mangadex_id": "7d69319b-36ed-4e38-b1ad-f2e208c750d5"
+   },
+   "review_notes": []
+  }
+ ],
+ "choices": [
+  {
+   "i": 108866,
+   "n": "The Villainess with Special Circumstances",
+   "p": 2749,
+   "y": 2018,
+   "o": "manga",
+   "r": "Wakeari Akuyaku Reijou wa, Konyaku Hakigo no Jinsei wo Jiyuu ni Ikiru",
+   "a": [
+    "Rebirth of the Villainess: The Life of Letizia after the Engagement Annulment",
+    "Wakeari Akuyaku Reijou wa, Kon'yaku Hakigo no Jinsei o Jiyuu ni Ikiru",
+    "For Certain Reasons, The Villainess Noble Lady Will Live Her Post-Engagement Annulment Life Freely",
+    "Rebirth of the Villainess",
+    "Wakeari akuyaku reijō wa, kon'yaku haki-go no jinsei o jiyū ni ikiru",
+    "For Certain Reasons, the Villainess Noble Lady Will Live Her Post-Engagement Annulment Life Freely"
+   ]
+  },
+  {
+   "i": 145724,
+   "n": "Log In with Max Level",
+   "p": 2305,
+   "y": 2021,
+   "o": "manhua",
+   "r": "Qiandao 30 Tian Yi Quan Bao Xing",
+   "a": [
+    "After Signing in for 30 Days, I Can Annihilate Stars",
+    "OP After 30 Days of Sign-in",
+    "Signed 30 Days and I Can Destroy a Star With One Punch",
+    "The Savior's 30-Day Unstoppable Streak",
+    "Qiāndào 30 Tiān Yī Quán Bào Xīng",
+    "Log in With Max Level"
+   ]
+  },
+  {
+   "i": 100913,
+   "n": "The Strange Creature at Kuroyuri Apartments",
+   "p": 348,
+   "y": 2016,
+   "o": "manga",
+   "r": "Kuroyuri-sou no Henna Ikimono.",
+   "a": [
+    "Kuroyuri-sou no Henna Wikimono.",
+    "Kuroyurisou no Henna Ikimono."
+   ]
+  }
+ ]
+}
