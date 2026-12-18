@@ -1,0 +1,1590 @@
+{
+ "date": "2026-12-23",
+ "number": 43,
+ "reviewed": false,
+ "rebuilds": 0,
+ "start_points": 1000,
+ "built_at": "2026-12-17",
+ "titles": [
+  {
+   "anilist_id": 87234,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 19455,
+    "average_score": 71,
+    "genres": [
+     "Ecchi",
+     "Horror",
+     "Romance",
+     "Slice of Life",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2016, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx87234-kTciZELlNeV0.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] has had a rough life. After losing his parents in a car accident when he was five, he found himself bounced back and forth among relatives, with no place to truly call home. Plagued by a constant feeling of loneliness, all he wants is a little companionship, and he's about to get way more than he bargained for! Her name is [character], and she'll grant [character] one wish. The only problem: She's a demon of unimaginable power!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Demons",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Cosmic Horror",
+       "rank": 87,
+       "spoiler": false
+      },
+      {
+       "name": "Family Life",
+       "rank": 74,
+       "spoiler": false
+      },
+      {
+       "name": "Age Gap",
+       "rank": 73,
+       "spoiler": true
+      },
+      {
+       "name": "Monster Girl",
+       "rank": 72,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Pochi. Iida",
+       "native": "飯田ぽち。",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Chiyo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b124091-0bWGmYly8EV6.png"
+      },
+      {
+       "name": "Yuu Hasunuma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b141880-sR2cqI2b7xhP.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Haru",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b193212-rJgioO05xSDw.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "[title]",
+      "excerpt": "_ANE NARU MONO (Ou [title]*)_\n\n_\nType : Manga\nStatut : Publication\nPremière publication : 30 Mars 2016 \nGenres : Ecchi, Horreur, Romance, Surnaturel\nAuteurs : Lida, Pochi. (Histoire & Art)\nSérie : Dengeki G's Comic\n_\nSynopsis :\nDepuis la mort de ses parents, le jeune [character] n’a cessé de voyager au sein de sa famille. Mais en arrivant chez son oncle, le mépris de ses précédents...",
+      "score": 90,
+      "upvotes": 19,
+      "url": "https://anilist.co/review/13109"
+     }
+    ]
+   },
+   "answer": {
+    "title": "The Elder Sister-Like One",
+    "romaji": "Ane Naru Mono",
+    "native": "姉なるもの",
+    "url": "https://anilist.co/manga/87234",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx87234-kTciZELlNeV0.jpg",
+    "accepted_aliases": [
+     "The Elder Sister-Like One",
+     "Ane Naru Mono",
+     "The Sister of the Woods with a Thousand Young",
+     "An Elder Sister",
+     "My Ancient Sister",
+     "L'Innominabile Sorella",
+     "The Demon Who Became My Sister",
+     "Ane Naru Mono: The Elder-Sister Like One",
+     "The Elder Sister-like One"
+    ],
+    "mangadex_id": "4052eaa7-966e-43c8-9b28-d7a79052ca1b"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 107521,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 41693,
+    "average_score": 83,
+    "genres": [
+     "Comedy",
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2017 to 2025"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx107521-M4x3AUb7UGIM.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "The story of [character], forsaken princess of the Obelian Empire, ends with her execution at the hands of her own father—or does it? Her tragic tale is the plot of the novel The Lovely Princess. But now, a modern woman who read the book has just woken up as baby [character] herself, filled with her own memories and knowledge of the story she’s stuck in! Determined to survive her doomed fate, infant [character] embarks on this new life with a plan: avoid attention and hoard valuables to fund her escape. When her plan goes awry, she suddenly needs to charm her way into the good graces of her father, the beautiful tyrant emperor, so he doesn’t kill her again!\n\nNote: Includes 10 extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Female Protagonist",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Reincarnation",
+       "rank": 87,
+       "spoiler": true
+      },
+      {
+       "name": "Isekai",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Family Life",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Magic",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Tsundere",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Parenthood",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Kingdom Management",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Coming of Age",
+       "rank": 77,
+       "spoiler": false
+      },
+      {
+       "name": "Amnesia",
+       "rank": 73,
+       "spoiler": true
+      },
+      {
+       "name": "Revenge",
+       "rank": 72,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Plutus",
+       "native": "플루토스",
+       "role": "Story"
+      },
+      {
+       "name": "Spoon",
+       "native": "스푼",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Athanasia de Alger Obelia",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b143632-3JXSQ2OelHv4.png"
+      },
+      {
+       "name": "Lucas",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b136777-8ZGIYEBxjjkX.png"
+      },
+      {
+       "name": "Claude de Alger Obelia",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b136776-36ItTDd9ZSlL.png"
+      },
+      {
+       "name": "Ijekiel Alpheus",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b143629-kbBpiT5e9GFz.png"
+      },
+      {
+       "name": "Jennette Margarita",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b143630-sXMrM0Z0nxxv.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Felix Robane",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b143631-q4scGCgW1eLm.png"
+      },
+      {
+       "name": "Lilian York",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b143636-Ek0UtjAqnnNw.jpg"
+      },
+      {
+       "name": "Anastacius de Alger Obelia",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b143635-UUjDKp4IkT6B.png"
+      },
+      {
+       "name": "Roger Alpheus",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b143633-SMg6Evluc1aU.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Stoats in Awe of the Hypnotic Eyes of Little Girl",
+      "excerpt": "“[title]” is a present day, shoujo magnum opus. Having just completed my 3rd complete read of available chapters I was really paying attention to why this work always left such a good impression on me. A standard that others within this sub-genre should aim toward. The quality of the aesthetics of “Who Made…” are self-evident, whether that be attractive characters, gorgeous...",
+      "score": 90,
+      "upvotes": 46,
+      "url": "https://anilist.co/review/13617"
+     },
+     {
+      "cost": 25,
+      "summary": "A reincarnated princess and her tyrant father",
+      "excerpt": "[Contains spoilers].\n\nA woman finds herself as a princess in a book who is doomed to die at the hands of her father. She tries to earn his love to change her terrible fate.\n\nThis story was okay. Not bad but not very good either. The plot was average, but of course, the art was most definitely amazing. Kudos to Spoon, the artist, for their amazing artwork.\n\nOne thing I adored was the relationship...",
+      "score": 60,
+      "upvotes": 15,
+      "url": "https://anilist.co/review/20224"
+     },
+     {
+      "cost": 25,
+      "summary": "Best daddy's girl ever",
+      "excerpt": "In \"[title],\" just like in many isekai titles, the female lead has the \"advantage\" of being reborn in a world where she already knows the \"story of her life.\" In this case, she becomes Princess [character] from the book \"Lovely Princess\". Despite her not beeing exactly the villain of the story, she is definitely not the \"lovely princess\" that the title refers to. In fact, she is the...",
+      "score": 90,
+      "upvotes": 13,
+      "url": "https://anilist.co/review/21205"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Who Made Me a Princess",
+    "romaji": "Eoneu Nal Gongjuga Doeeobeoryeotda",
+    "native": "어느 날 공주가 되어버렸다",
+    "url": "https://anilist.co/manga/107521",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx107521-M4x3AUb7UGIM.png",
+    "accepted_aliases": [
+     "Who Made Me a Princess",
+     "Eoneu Nal Gongjuga Doeeobeoryeotda",
+     "Suddenly Became A Princess One Day",
+     "Dites-Moi, Princesse!",
+     "One Day, I Became a Princess",
+     "Suddenly, I Became a Princess",
+     "WMMAP",
+     "Plötzlich Prinzessin",
+     "Un día me convertí en princesa",
+     "De repente me convertí en una princesa",
+     "Dzień, w którym zostałam księżniczką"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 52986,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 12976,
+    "average_score": 75,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Fantasy",
+     "Romance",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "2008 to 2015"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx52986-xWy27RsyqkXW.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] can't wait to grow up and become a sorceress like her mother, so with the help of a magical pair of sneakers, she transforms into an adult and sets off! Her father and older brother [character] try to keep her home safe, but [character] is determined to advance her powers and have adventures of her own!\n\nNote: Includes six extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Coming of Age",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Shapeshifting",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Witch",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Urban Fantasy",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Magic",
+       "rank": 78,
+       "spoiler": false
+      },
+      {
+       "name": "Age Gap",
+       "rank": 77,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Aki Irie",
+       "native": "入江亜季",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Ran Uruma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/39617.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Jin Uruma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/41318.jpg"
+      },
+      {
+       "name": "Outarou Mikado",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/62801.jpg"
+      },
+      {
+       "name": "Tamao Tachibana",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/79459.jpg"
+      },
+      {
+       "name": "Shizuka Uruma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b41427-2eo219YGBk9w.png"
+      },
+      {
+       "name": "Makoto Hibi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n79859-v9aHYpjniXQd.png"
+      },
+      {
+       "name": "Sango Sumeragi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/43226.jpg"
+      },
+      {
+       "name": "Ryouko Tennouji",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/79861.jpg"
+      },
+      {
+       "name": "Zen Uruma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b324903-P2flhJ6Aryr6.png"
+      },
+      {
+       "name": "Nio Gekkoin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "A Magical Story that is Both Enchanting and Deeply Flawed.",
+      "excerpt": "Beautiful art (that is simply magical to gaze upon), unique, enchanting, cosy, which all would be potential home runs, being potential favourite, yet there is one major reason why that is simply not the case. Before going into it, I will highlight the positives. \n\nI really liked these shorter and more focused narratives. Where it doesn’t go needlessly long but has a specific theme and story...",
+      "score": 70,
+      "upvotes": 9,
+      "url": "https://anilist.co/review/26171"
+     },
+     {
+      "cost": 25,
+      "summary": "Una breve invitación a un fantástico mundo (reseña en ESP y ENG)",
+      "excerpt": "La siguiente reseña está en Español e Inglés (traducida con el apoyo de DeepL)\n\nLa versión leída es la traducción al español por Fayesh perteneciente a “Solitario no Fansub”\n\nEste trabajo de la autora Aki Irie, tanto en historia como en arte, es una invitación a un mundo mágico repleto de detalles, imaginación y creatividad. No quiero mencionar los específicos del particular para instar a la...",
+      "score": 70,
+      "upvotes": 4,
+      "url": "https://anilist.co/review/25894"
+     },
+     {
+      "cost": 25,
+      "summary": "Wasted potential, but enjoyable nonetheless. (spoilers)",
+      "excerpt": "-[title] review.-\n\n[title] is one of the biggest cases of wasted potential that I have read, with a final stretch that left a bad taste in my mouth. And that sucks because this is a pretty short manga.\n\nThe manga´s beginning is where it is at its best, because the series thrives as a slice-of-life fantasy story, with a soft magic system whose purpose is to infuse a...",
+      "score": 63,
+      "upvotes": 1,
+      "url": "https://anilist.co/review/33365"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Ran and the Gray World",
+    "romaji": "Ran to Haiiro no Sekai",
+    "native": "乱と灰色の世界",
+    "url": "https://anilist.co/manga/52986",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx52986-xWy27RsyqkXW.jpg",
+    "accepted_aliases": [
+     "Ran and the Gray World",
+     "Ran to Haiiro no Sekai",
+     "Gray And Wonder Around Her",
+     "Ran and the Grey World",
+     "Ran and the Ash-Coloured World",
+     "Ran and the Ash Colored World",
+     "Magical Doctor Becchin-sensei",
+     "Kurobane-tai no Kyou no Oshigoto",
+     "Shizuka no Ano Koro Sasurai Douchuuki",
+     "Minna no Hibi-kun Kokoro Koko ni Arazu",
+     "Kyou mo Yarimasu Ume Momo Sakura",
+     "Shoujo-tachi no Mizutama Ofuro Time",
+     "Magiczny świat Ran",
+     "Ran y el Mundo Gris",
+     "Ran và thế giới tro tàn",
+     "Le monde de Ran",
+     "Ran und die graue Welt",
+     "Ran and the World of Gray"
+    ],
+    "mangadex_id": "9c4a5873-a804-41cc-a027-3f3f1b245ff4"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 30658,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 33227,
+    "average_score": 83,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "1993 to 2012"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b30658-4KzCEiCDN7Yq.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Hiroaki Samura's [title] will keep you on edge! [character], a ronin warrior of feudal Japan, has been cursed with immortality. To rid himself of this curse and end his life of misery, he must slay one thousand evil men! His quest begins when a young girl seeks his help in taking revenge on her parents' killers . . . and his quest won't end until the blood of a thousand has spilled!\n\nNotes:\n\n- The magazine release contains 219 chapters, which includes a prologue.\n\n- The tankoubon release re-arranges the manga into 207 total chapters across 30 volumes.\n\n- The Dark Horse release re-arranges the manga into 208 total chapters across 31 volumes."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Tragedy",
+       "rank": 97,
+       "spoiler": true
+      },
+      {
+       "name": "Martial Arts",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Revenge",
+       "rank": 94,
+       "spoiler": false
+      },
+      {
+       "name": "Samurai",
+       "rank": 93,
+       "spoiler": false
+      },
+      {
+       "name": "Swordplay",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Anti-Hero",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Historical",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Gore",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Demons",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Philosophy",
+       "rank": 75,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Hiroaki Samura",
+       "native": "沙村広明",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Manji",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b4907-0QU5nZC8K0kc.png"
+      },
+      {
+       "name": "Kagehisa Anotsu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b5175-zPuE6NZZMD7Y.png"
+      },
+      {
+       "name": "Makie Otono-Tachibana",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b10485-4pzfODEssOxj.png"
+      },
+      {
+       "name": "Rin Asano",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b4937-ZdWu0O1GhDCp.png"
+      },
+      {
+       "name": "Hyakurin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b10486-V1eAzgqI55RX.png"
+      },
+      {
+       "name": "Taito Magatsu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b10360-f0AswyV1vaAt.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Shira",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b15566-J8aXKnpFxf6y.jpg"
+      },
+      {
+       "name": "Giichi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b12886-4LSc0IrRWefg.png"
+      },
+      {
+       "name": "Kagimura Habaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b14215-bZ8bhUcj2k5j.jpg"
+      },
+      {
+       "name": "Doa Yoshino",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b12887-PNDCGUIoXfxU.png"
+      },
+      {
+       "name": "Isaku Yasonokami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b12888-WGPdsUTo0IGt.png"
+      },
+      {
+       "name": "Meguro",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b146930-5H8efYeuZoFL.jpg"
+      },
+      {
+       "name": "Araya Kawakami",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n19391-kwRHVCWEoTYd.png"
+      },
+      {
+       "name": "Eiku Shizuma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n26792-QeCgVMbbnsXB.png"
+      },
+      {
+       "name": "Ryou Soma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/n37667-VorQ6w0q2Otp.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "An unconventional manga about swordsmen of an era that is trying to leave them behind.",
+      "excerpt": "[title] \n\nI'm sure if you were to seek reviews that solely aim to sell you on the series, you could find plenty elsewhere. What I am trying to accomplish is to express my experience with this wonderful series.\n\nThis expression hopefully conveys all of my thoughts on it. Both positive and negative.\n\n[title] is in many ways a different take on the samurais. One that...",
+      "score": 94,
+      "upvotes": 45,
+      "url": "https://anilist.co/review/11793"
+     },
+     {
+      "cost": 25,
+      "summary": "A cursed man killer of 100, [character], and the one he swears to protect, [character], go on a journey to find her family's killer..",
+      "excerpt": "[title] ([title]) is a story of revenge.\nFirst off, I discovered this series in 2018 with the live action movie by Takashi Miike, and I swear it wasn't bad since it motivated me to read the manga (funny, grotesque, but oh boy the MC samurai was cool asfk, it was enough to attract me).\n\nIt takes place in 1782, during the Tenmei Era, since the Tokugawa shogunate is ruling,...",
+      "score": 95,
+      "upvotes": 39,
+      "url": "https://anilist.co/review/9774"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Blade of the Immortal",
+    "romaji": "Mugen no Juunin",
+    "native": "無限の住人",
+    "url": "https://anilist.co/manga/30658",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b30658-4KzCEiCDN7Yq.jpg",
+    "accepted_aliases": [
+     "Blade of the Immortal",
+     "Mugen no Juunin",
+     "La Espada del Inmortal",
+     "Blade den udødelige",
+     "Blade - A Lâmina do Imortal",
+     "Miecz nieśmiertelnego",
+     "Oštrica besmrtnika",
+     "L'Immortale",
+     "L'Habitant de l'infini",
+     "Blade of the Immortal: Legend of the Sword Demon",
+     "Shousetsu Mugen no Juunin: Bajuu Ibun",
+     "Blade",
+     "Shousetsu Mugen no Juunin"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 122180,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 6458,
+    "average_score": 65,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy",
+     "Drama",
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2020 to 2025"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx122180-fxfIiOb1Gc4Q.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "In a fantasy world where \"jobs\" are god-given from birth, heroes are born, not made... and Ein's job of \"Appraiser\" has put him about as far from the \"hero\" pedestal as possible. Used, abused, and eventually abandoned by his fellow adventurers, Ein decides it just isn't worth going on... Lucky for Ein, though, the end may just be the beginning... and a new lease on life. Turns out, his \"worthless\" job may just be the key to becoming a hero after all..."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Magic",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Female Harem",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Dungeon",
+       "rank": 60,
+       "spoiler": false
+      },
+      {
+       "name": "Elf",
+       "rank": 60,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Morohoshi Fuji",
+       "native": "藤モロホシ",
+       "role": "Story & Art"
+      },
+      {
+       "name": "Ibarakino",
+       "native": "茨木野",
+       "role": "Original Creator"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Even Given the Worthless \"Appraiser\" Class, I'm Actually the Strongest",
+    "romaji": "Fuguushoku [Kanteishi] ga Jitsuwa Saikyou datta: Naraku de Kitaeta Saikyou no [Shingan] de Musou Suru",
+    "native": "不遇職【鑑定士】が実は最強だった～奈落で鍛えた最強の【神眼】で無双する～",
+    "url": "https://anilist.co/manga/122180",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx122180-fxfIiOb1Gc4Q.jpg",
+    "accepted_aliases": [
+     "Even Given the Worthless \"Appraiser\" Class, I'm Actually the Strongest",
+     "Fuguushoku [Kanteishi] ga Jitsuwa Saikyou datta: Naraku de Kitaeta Saikyou no [Shingan] de Musou Suru",
+     "FuguKan",
+     "The Unfavorable Job [Appraiser] Is Actually the Strongest",
+     "The Unfavorable Job [Appraiser] Was Actually the Strongest",
+     "Fuguushoku [Kanteishi] ga Jitsuwa Saikyou datta",
+     "Fuguushoku [Kanteishi] ga Jitsu wa Saikyou datta: Naraku de Kitaeta Saikyou no [Shingan] de Musou Suru",
+     "Even Given the Worthless “Appraiser” Class, I’m Actually the Strongest: Unsurpassed with the Strongest “Divine Eye” Trained in the Abyss"
+    ],
+    "mangadex_id": "2cbc0407-439d-469a-974e-f9135164f6fa"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 31155,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 10214,
+    "average_score": 74,
+    "genres": [
+     "Drama",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Seinen"
+    ],
+    "release": "1997 to 2015"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31155-iFr1mgYvhFpj.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Half stuck in the past, but still facing forward...\n\nAfter graduating from university, [character] spends his days working at a dead-end convenience store job. But one day, a strange girl with a crow, [character], appears in front of him. Awkward yet sincere, their hearts flutter and sway like the falling petals of a cherry blossom..."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Coming of Age",
+       "rank": 100,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Love Triangle",
+       "rank": 86,
+       "spoiler": true
+      },
+      {
+       "name": "Unrequited Love",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Urban",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Philosophy",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 72,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Kei Toume",
+       "native": "冬目景",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Shinako Morinome",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b68127-MGZctMPhZACw.png"
+      },
+      {
+       "name": "Haru Nonaka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b11766-YFAt3ITbtWse.png"
+      },
+      {
+       "name": "Rikuo Uozumi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b69339-OlIJAIbrQOxU.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Rou Hayakawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127393-Jfor4vu1ttDJ.png"
+      },
+      {
+       "name": "Chika Yuzuhara",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127391-zqmmwpYG3ts1.png"
+      },
+      {
+       "name": "Kansuke ",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b180177-xf3sWvgFWrip.png"
+      },
+      {
+       "name": "Kyouko Sayama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127397-egvgrfsvNFBl.png"
+      },
+      {
+       "name": "Youichi Minato",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b127394-oq1JgbJ0zBWB.png"
+      },
+      {
+       "name": "Kinoshita",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b155104-ynr8412ZFp82.png"
+      },
+      {
+       "name": "Takanori  Fukuda ",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b180178-mAy9mh6ZaakV.jpg"
+      },
+      {
+       "name": "Rio",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/127392-YvY5i9OEGgSg.jpg"
+      },
+      {
+       "name": "Morita ",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b180175-vOzNhs9buvKG.png"
+      },
+      {
+       "name": "Azusa  Fukuda ",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b180176-ipuCxvgasdOh.png"
+      },
+      {
+       "name": "Katsumi  Takishita ",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b180174-Y7AEt2R68Bii.jpg"
+      },
+      {
+       "name": "Takako Kinoshita",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/127395-SS08z5Ou2478.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "We are birds of a feather",
+      "excerpt": "This review does not contain spoilers\n\n The beginning of [title] is not actually the beginning. No, but really! It isn't! It may be the beginning for the reader who now starts to follow along the characters' lives, sure, but for those characters themselves, their stories have already been going on for a much longer time! If they actually existed, that is. Though it feels like they do,...",
+      "score": 100,
+      "upvotes": 15,
+      "url": "https://anilist.co/review/26899"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Sing “Yesterday” For Me",
+    "romaji": "Yesterday wo Utatte",
+    "native": "イエスタデイをうたって",
+    "url": "https://anilist.co/manga/31155",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx31155-iFr1mgYvhFpj.png",
+    "accepted_aliases": [
+     "Sing “Yesterday” For Me",
+     "Yesterday wo Utatte",
+     "Sing Yesterday for Me",
+     "Sing \"Yesterday\" for me"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 94095,
+   "source": "fallback",
+   "tier": "random",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 2922,
+    "average_score": 65,
+    "genres": [
+     "Comedy",
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [
+     "Josei"
+    ],
+    "release": "2013 to 2015"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx94095-MpPvneUYXi7O.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "After quitting her job, [character] became a NEET and got addicted to an online game. In that game, even a wilting woman in her thirties like her can become a young, handsome guy and [character]'s new adventure as [character] began.\n\nNote: On June 30, 2018, it was announced that Comico has ended the manga due to Rin Kokuyou's failing health. Prior to this, the series had been on a hiatus since 2015."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Video Games",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Gender Bending",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Hikikomori",
+       "rank": 60,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 50,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Rin Kokuyou",
+       "native": "黒曜燐",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Moriko Morioka",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123085-F7o4EIvchCSr.png"
+      },
+      {
+       "name": "Yuuta Sakurai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123092-OKcxhfJnsOpo.png"
+      },
+      {
+       "name": "Lily",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123096-9bxPPd3RcNE5.png"
+      },
+      {
+       "name": "Hayashi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123095-BwbLReUSE6V0.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Homare Koiwai",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123093-9hICKstOCloK.png"
+      },
+      {
+       "name": "Kazuomi Fujimoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123094-wnHXg53nJqLD.png"
+      },
+      {
+       "name": "Kanbe",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123097-daEuUvbilufg.png"
+      },
+      {
+       "name": "Lilac",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123098-mltGNA5w4Ylu.png"
+      },
+      {
+       "name": "Himeralda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123099-XUefacFeh7CG.png"
+      },
+      {
+       "name": "Pokotarou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123100-OfHKh7eGYBUr.png"
+      },
+      {
+       "name": "Yuki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b340456-KLIKBdzrEyTV.png"
+      },
+      {
+       "name": "Nico",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b340453-eHopQHwGL6mN.png"
+      },
+      {
+       "name": "Harth",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b340457-oZLTcuZ9ARrL.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Netojuu no Susume",
+    "romaji": "Net-juu no Susume",
+    "native": "ネト充のススメ",
+    "url": "https://anilist.co/manga/94095",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx94095-MpPvneUYXi7O.jpg",
+    "accepted_aliases": [
+     "Net-juu no Susume",
+     "Neto-juu no Susume",
+     "Netojuu no Susume",
+     "Recommendation of the Wonderful Virtual Life",
+     "Recommendation of The Internet Enhancement",
+     "Netoju",
+     "Recovery of an MMO Junkie",
+     "Neto-Jū no Susume",
+     "Netojū no Susume",
+     "To a Fulfilling Life Online",
+     "Wǎng lù shènglì zǔ"
+    ],
+    "mangadex_id": "4ad24956-53ed-417b-970d-be4d60e3cf02"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 98686,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 18473,
+    "average_score": 74,
+    "genres": [
+     "Comedy",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2017 to 2023"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx98686-2WuFxpMS10RZ.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Super quiet [character] isn’t great with personal space—she’s either inches from your face or too far to hear, leaving people totally baffled. But when [character], the friendly guy seated next to her, helps retrieve a dropped eraser, [character] suddenly wants to get closer to him. From that moment on, she’s constantly by his side. And surprisingly…he’s cool with it.\n\nThis offbeat, sweet-natured rom-com proves that friendship—and maybe even something more—can bloom from the most awkward encounters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "School",
+       "rank": 85,
+       "spoiler": false
+      },
+      {
+       "name": "Iyashikei",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 78,
+       "spoiler": false
+      },
+      {
+       "name": "Episodic",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Kuudere",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Parody",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Meta",
+       "rank": 71,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Asato Mizu",
+       "native": "水あさと",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Reina Aharen",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b121703-tLV7ExwkmRi4.png"
+      },
+      {
+       "name": "Shouta Raidou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b121704-l2wuxOmhRv0o.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Mitsuki Ooshiro",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b152498-S3nW7Jgyj9nq.png"
+      },
+      {
+       "name": "Toubaru-sensei",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b258436-mXYL9wAaGzUo.png"
+      },
+      {
+       "name": "Hanako Satou",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b255820-9P3N8xh5h0cl.jpg"
+      },
+      {
+       "name": "Riku Tamanaha",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b255821-CUolb0cLqTNJ.png"
+      },
+      {
+       "name": "Ren Aharen",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b256826-d7swd59U8yA6.png"
+      },
+      {
+       "name": "Eru Aharen",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b277332-54lD6keUf35H.png"
+      },
+      {
+       "name": "Ishikawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b255819-DVfZHzEykcPf.png"
+      },
+      {
+       "name": "Futaba",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b255822-IJhZ5EoOuvfT.png"
+      },
+      {
+       "name": "Miyahira-sensei",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b262083-GEXjZNvDwBgg.png"
+      },
+      {
+       "name": "Raidou Imouto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b271792-J9UPPFqFi3NR.png"
+      },
+      {
+       "name": "Ai Aharen",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b365383-sn0J2VP1q2pW.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Turning \"Boring People\" into \"Fun People\"",
+      "excerpt": "I have read 109 chapters of '[title]'. I enjoyed my time reading it and I have stopped reading for reasons I will specify later. I know that I have not caught upto the manga so my review may be incomplete/wrong but I am not gonna force myself to read it, just for this review because my review would still stand for at least 109 chapters of the manga which is a good chunk of it. If...",
+      "score": 80,
+      "upvotes": 31,
+      "url": "https://anilist.co/review/18428"
+     },
+     {
+      "cost": 25,
+      "summary": "An almost perfect mix of wholesome and hilarious SoL romance with a weirdo couple",
+      "excerpt": "(For anyone coming from the anime and want to start with the manga-only content, you can start with chapter 68.)\n\n[title] is a mix of comedy, wholesomeness, and a little romance that may not appeal to everyone but very much appeals to me.\n\nThe premise of [title] is simple. Both [character] Matsuboshi and [character] are two characters who both start off having trouble...",
+      "score": 96,
+      "upvotes": 13,
+      "url": "https://anilist.co/review/23970"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Aharen-san is Indecipherable",
+    "romaji": "Aharen-san wa Hakarenai",
+    "native": "阿波連さんははかれない",
+    "url": "https://anilist.co/manga/98686",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx98686-2WuFxpMS10RZ.png",
+    "accepted_aliases": [
+     "Aharen-san is Indecipherable",
+     "Aharen-san wa Hakarenai",
+     "Aharen-san is unfathomable",
+     "Aharen-san is indicipherable",
+     "Aharensan wa Hakarenai",
+     "Aharen Is Unfathomable",
+     "Aharen Is Indecipherable"
+    ],
+    "mangadex_id": "9f39246a-8b05-4b19-b822-727e748723dc"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 57019,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 1177,
+    "average_score": 64,
+    "genres": [
+     "Action",
+     "Mystery",
+     "Romance",
+     "Supernatural"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2011 to 2012"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx57019-rFveAusCacMF.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Their city is filled with criminals and three incredible high schoolers. [character], [character] and Tusk are determined to clean up the city with whatever means necessary, even if that means using violence. During a typical night of wiping out gangs, Tusk comes across a beautiful girl held prisoner. She helps him survive what would have been a mortal wound by allowing him to see the future. Tusk takes her home where he finds that her name is Noah, she doesn’t speak at all, and has no memory. Even more fascinating to Tusk, she bears the same tattoo as the person he has been searching for years."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yandere",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Amnesia",
+       "rank": 60,
+       "spoiler": true
+      },
+      {
+       "name": "Incest",
+       "rank": 20,
+       "spoiler": true
+      },
+      {
+       "name": "Time Manipulation",
+       "rank": 20,
+       "spoiler": true
+      },
+      {
+       "name": "Tragedy",
+       "rank": 20,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Taishi Tsutsui",
+       "native": "筒井大志",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Riri Asuma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/59163.jpg"
+      },
+      {
+       "name": "Tasuku Kanae",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/59155.jpg"
+      },
+      {
+       "name": "Noa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/59157.jpg"
+      },
+      {
+       "name": "Misaki Himeji",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/59161.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Yuugo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/59159.jpg"
+      },
+      {
+       "name": "Rikiya Kurogane",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/83957.jpg"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Fukashigi Philia",
+    "romaji": "Fukashigi Philia",
+    "native": "フカシギフィリア",
+    "url": "https://anilist.co/manga/57019",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx57019-rFveAusCacMF.png",
+    "accepted_aliases": [
+     "Fukashigi Philia"
+    ],
+    "mangadex_id": "e200480f-70b7-4eb8-91b0-265972123630"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 123089,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 11315,
+    "average_score": 61,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Drama",
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2020, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b123089-3CxogCCueb79.png"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Tohru Minasuki, a normal office worker, is reborn in another world after falling through a dimensional rift. A god grants him an ability called Skill Board upon his reincarnation. Taking advantage of this, he acquires essential skills—and an overpowered skill called Magic Blade. Despite his status as a stray—those known as inferiors for being seemingly incapable of leveling up—he pressed forward on the path to becoming the strongest!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Isekai",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Reincarnation",
+       "rank": 76,
+       "spoiler": true
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Swordplay",
+       "rank": 75,
+       "spoiler": false
+      },
+      {
+       "name": "Magic",
+       "rank": 70,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Aki Hagiu",
+       "native": "萩鵜アキ",
+       "role": "Original Creator"
+      },
+      {
+       "name": "Kanou Hiroto",
+       "native": "かのう寛人",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "The Inferior Magic Swordsman",
+    "romaji": "Rettou Hito no Maken Tsukai Sukiruboudo o Kushi Shite Saikyou ni Itaru",
+    "native": "劣等人の魔剣使い スキルボードを駆使して最強に至る",
+    "url": "https://anilist.co/manga/123089",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/b123089-3CxogCCueb79.png",
+    "accepted_aliases": [
+     "The Inferior Magic Swordsman",
+     "Rettou Hito no Maken Tsukai Sukiruboudo o Kushi Shite Saikyou ni Itaru",
+     "The Reincarnated Inferior Magic Swordsman",
+     "Using the Skill Board as an Inferior Magic Swordsman to Become the Strongest",
+     "Rettou Hito no Maken Tsukai ~Sukiruboudo wo Kushi Shite Saikyou ni Itaru~",
+     "Rettou Hito no Maken Tsukai ~Sukiruboudo o Kushi Shite Saikyou ni Itaru~",
+     "Inferior Magic Swordsman"
+    ],
+    "mangadex_id": "e0a9e33b-6def-431b-87db-ae2b26a501a0"
+   },
+   "review_notes": []
+  }
+ ],
+ "choices": [
+  {
+   "i": 122180,
+   "n": "Even Given the Worthless \"Appraiser\" Class, I'm Actually the Strongest",
+   "p": 6458,
+   "y": 2020,
+   "o": "manga",
+   "r": "Fuguushoku [Kanteishi] ga Jitsuwa Saikyou datta: Naraku de Kitaeta Saikyou no [Shingan] de Musou Suru",
+   "a": [
+    "FuguKan",
+    "The Unfavorable Job [Appraiser] Is Actually the Strongest",
+    "The Unfavorable Job [Appraiser] Was Actually the Strongest",
+    "Fuguushoku [Kanteishi] ga Jitsuwa Saikyou datta",
+    "Fuguushoku [Kanteishi] ga Jitsu wa Saikyou datta: Naraku de Kitaeta Saikyou no [Shingan] de Musou Suru",
+    "Even Given the Worthless “Appraiser” Class, I’m Actually the Strongest: Unsurpassed with the Strongest “Divine Eye” Trained in the Abyss"
+   ]
+  },
+  {
+   "i": 94095,
+   "n": "Netojuu no Susume",
+   "p": 2922,
+   "y": 2013,
+   "o": "manga",
+   "r": "Net-juu no Susume",
+   "a": [
+    "Neto-juu no Susume",
+    "Recommendation of the Wonderful Virtual Life",
+    "Recommendation of The Internet Enhancement",
+    "Netoju",
+    "Recovery of an MMO Junkie",
+    "Neto-Jū no Susume",
+    "Netojū no Susume",
+    "To a Fulfilling Life Online",
+    "Wǎng lù shènglì zǔ"
+   ]
+  },
+  {
+   "i": 57019,
+   "n": "Fukashigi Philia",
+   "p": 1177,
+   "y": 2011,
+   "o": "manga"
+  }
+ ]
+}

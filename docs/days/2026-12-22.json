@@ -1,0 +1,1538 @@
+{
+ "date": "2026-12-22",
+ "number": 42,
+ "reviewed": false,
+ "rebuilds": 0,
+ "start_points": 1000,
+ "built_at": "2026-12-17",
+ "titles": [
+  {
+   "anilist_id": 178203,
+   "source": "fallback",
+   "tier": "random",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 657,
+    "average_score": 58,
+    "genres": [
+     "Action",
+     "Fantasy"
+    ],
+    "demographic": [],
+    "release": "2023 to 2026"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx178203-GAORLs1x2poz.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] dreams of living the ordinary life of a high school student, but his dream will never come true as he possesses special powers that others don’t have. One day, after being chased by an evil spirit, he is taken to the School of the Tiger and learns that he has a dragon orb in his body. Will [character] be able to protect himself and the dragon orb from evil spirits?\n\nNote: Includes one extra chapter."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Long Strip",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Gods",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Full Color",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Mu-Je Hong",
+       "native": "홍무제",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "U-Ju Hyeon",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b405565-WYV5Yhplu20i.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Eun-Seong Yu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b405566-R8BlCOsQ5wWC.png"
+      },
+      {
+       "name": "Gyojang",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b405569-uYbwBBclS9hr.png"
+      },
+      {
+       "name": "Yeol Seonu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b405570-wjPy5qqTiaon.png"
+      },
+      {
+       "name": "Tae-Ung Heo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/default.jpg"
+      },
+      {
+       "name": "Ye-Eun Sin",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b405572-9jjcJBYj4EOx.png"
+      },
+      {
+       "name": "Tae-Min Go",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b405633-BgNDfNIYNDVL.png"
+      },
+      {
+       "name": "Chae-Yeon Kang",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b405634-G4Af2LhXE8PF.png"
+      },
+      {
+       "name": "Ga-Eun Lee",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b405635-TJVmtxSSuYDd.png"
+      },
+      {
+       "name": "Hyeon-Seo Choi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b405636-A7xMWDOzqXb8.png"
+      },
+      {
+       "name": "Gyogam",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b405638-D9x4mbf7fkN8.png"
+      },
+      {
+       "name": "Mi-Yeon Ju",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b405639-QjLv8b2n1PG3.png"
+      },
+      {
+       "name": "Kwon-Jun Kim",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b405640-yMuhA2BOnOIX.png"
+      },
+      {
+       "name": "Ju-Hwan Hong",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b405641-43iqYDtDseAn.png"
+      },
+      {
+       "name": "Su-A Jeong",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b405642-nZr2KyDwknTZ.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Return of the Gods",
+    "romaji": "Sinui Jaerae",
+    "native": "신의 재래",
+    "url": "https://anilist.co/manga/178203",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx178203-GAORLs1x2poz.jpg",
+    "accepted_aliases": [
+     "Return of the Gods",
+     "Sinui Jaerae"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 67705,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 10959,
+    "average_score": 76,
+    "genres": [
+     "Comedy",
+     "Mystery",
+     "Romance",
+     "Slice of Life"
+    ],
+    "demographic": [],
+    "release": "2010 to 2011"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx67705-9JFvdIsQweHJ.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] is a hard-working student, who has returned to college after a long break. Jung Yu is a senior at the college known as Mr. Perfect. [character] feels like her life took a turn for the worse since she got involved with [character]. Is [character] intentionally turning [character]'s life?\n\nNote: Includes one extra chapter."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Female Protagonist",
+       "rank": 97,
+       "spoiler": false
+      },
+      {
+       "name": "College",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Bullying",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 76,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "sunkki",
+       "native": "순끼",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Seol Hong",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b64691-wAI5EsNdo4lG.jpg"
+      },
+      {
+       "name": "Jeong Yu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b63669-h4FOnZMwDotl.jpg"
+      },
+      {
+       "name": "In-Ho Baek",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b63685-D9suCgghlAuc.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Eun-Taek Gwon",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/63675.jpg"
+      },
+      {
+       "name": "In Ha Baek",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b63681-RC5OzBor7qtA.jpg"
+      },
+      {
+       "name": "Bo-Ra Jang",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/63671.jpg"
+      },
+      {
+       "name": "A-Yeong Kang",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/63677.jpg"
+      },
+      {
+       "name": "Yun Seop Heo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/63687.jpg"
+      },
+      {
+       "name": "Gyeong Hwan Kim",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/63693.jpg"
+      },
+      {
+       "name": "Ju Yeon Nam",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/63689.jpg"
+      },
+      {
+       "name": "Ju Yong Gong",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/63691.jpg"
+      },
+      {
+       "name": "Mo Na Lee",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/63695.jpg"
+      },
+      {
+       "name": "Sang Cheol Kim",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/63697.jpg"
+      },
+      {
+       "name": "Yeong Gon O",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/63699.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Cheese in the Trap: General Series Review (aka READ CITT)",
+      "excerpt": "Cheese in the Trap is one of the longest running and longest romance Webtoon from Naver Webtoon. Heck, I think it’s even one of the longest completed webtoons in general. All of this is quite a feat since romance based fiction in general usually don’t get long runs in the manhwa world at first. \n\nTHE STORY 10/10\nIt’s a college romance story! And right off the bat the main character, Sul/[character]/설,...",
+      "score": 100,
+      "upvotes": 36,
+      "url": "https://anilist.co/review/8158"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Cheese in the Trap Season 1",
+    "romaji": "Cheese in the Trap Season 1",
+    "native": "치즈인더트랩 시즌1",
+    "url": "https://anilist.co/manga/67705",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx67705-9JFvdIsQweHJ.jpg",
+    "accepted_aliases": [
+     "Cheese in the Trap Season 1"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": [
+    "In",
+    "Yu"
+   ]
+  },
+  {
+   "anilist_id": 86770,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 47530,
+    "average_score": 82,
+    "genres": [
+     "Drama",
+     "Fantasy",
+     "Mystery"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2015 to 2021"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86770-vjBM79Z1GVbs.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "In a world split between the Inside and the Outside, those living in both realms are told never to cross over to the other side, lest they be cursed. A young girl named [character] lives on the other side, in a vacant village with a demonic guardian known only as “[character].” Although the two are forbidden to touch, they seem to share a bond that transcends their disparate appearances. But when [character] leaves [character]’s care to seek out her grandmother, the secret behind her mysterious living arrangement comes to light."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Fairy Tale",
+       "rank": 96,
+       "spoiler": false
+      },
+      {
+       "name": "Rural",
+       "rank": 95,
+       "spoiler": false
+      },
+      {
+       "name": "Anthropomorphism",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Amnesia",
+       "rank": 82,
+       "spoiler": true
+      },
+      {
+       "name": "Demons",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "Family Life",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Pandemic",
+       "rank": 79,
+       "spoiler": true
+      },
+      {
+       "name": "Philosophy",
+       "rank": 78,
+       "spoiler": false
+      },
+      {
+       "name": "Found Family",
+       "rank": 77,
+       "spoiler": false
+      },
+      {
+       "name": "Adoption",
+       "rank": 77,
+       "spoiler": false
+      },
+      {
+       "name": "Body Horror",
+       "rank": 75,
+       "spoiler": true
+      },
+      {
+       "name": "Curses",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Cosmic Horror",
+       "rank": 72,
+       "spoiler": true
+      },
+      {
+       "name": "Teacher",
+       "rank": 72,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Nagabe",
+       "native": "ながべ",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Sensei",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123987-a6OmZkVSWfs2.jpg"
+      },
+      {
+       "name": "Shiva",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b123988-OftE5hJJHfyL.jpg"
+      }
+     ],
+     "supporting": null
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Not quite the \"Mahoutsukai clone\" you're expecting...",
+      "excerpt": "Cross-posted from my MAL review, which was written as a response to a handful of folks assuming, solely by the cover, that this was a ripoff of The Ancient Magus' Bride*\n\n_\n\nCopycats are a dime a dozen within the realm of anime and manga. With the advent of a successful series, oftentimes a publisher will seek content of a similar formula with hopes of capitalizing on the trend set by its...",
+      "score": 90,
+      "upvotes": 104,
+      "url": "https://anilist.co/review/5607"
+     },
+     {
+      "cost": 25,
+      "summary": "A Modern Fairy Tale That Blends Japan with Irish Tradition",
+      "excerpt": "Introduction\n\nI am not sure how I got introduced to this manga in the first place. I think I randomly saw the cover for volume 1, the art style immediately gripped me, so I just got it and the rest is history. I started around 2017 or 2018 but have been following its volume release, for years at this point. So, volume 11 arrived, and I said to myself, \" I need to reread the series before volume...",
+      "score": 100,
+      "upvotes": 55,
+      "url": "https://anilist.co/review/14883"
+     },
+     {
+      "cost": 25,
+      "summary": "How a human and a monster find love and happiness against the tides of fate.",
+      "excerpt": "\"[title]\" revolves around a human and a beast that form an unlikely relationship with each other, forbidden to ever make direct physical contact. Much like \"Light of the Firefly Forest\", the manga asks us as readers to reflect on the importance of touch and physicality in our relationships, and how we often take physical intimacy with our friends and family for granted....",
+      "score": 100,
+      "upvotes": 33,
+      "url": "https://anilist.co/review/15538"
+     }
+    ]
+   },
+   "answer": {
+    "title": "The Girl From the Other Side: Siúil, a Rún",
+    "romaji": "Totsukuni no Shoujo",
+    "native": "とつくにの少女",
+    "url": "https://anilist.co/manga/86770",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx86770-vjBM79Z1GVbs.jpg",
+    "accepted_aliases": [
+     "The Girl From the Other Side: Siúil, a Rún",
+     "Totsukuni no Shoujo",
+     "Foreign Girl",
+     "Siúil, a Rún",
+     "Dziewczynka w Krainie Przeklętych",
+     "A Menina do Outro Lado",
+     "L'enfant et le maudit",
+     "La Pequeña Forastera: Siúil, a Rún",
+     "Cô gái nơi Xứ ngoài",
+     "A Menina Que Veio do Outro Lado",
+     "Dívka ze země Venku",
+     "Siúil, a Rún – Das fremde Mädchen",
+     "La Chica del Exterior",
+     "Devojčica s One Strane",
+     "Fata de dincolo",
+     "The Girl From the Other Side",
+     "La Pequeña Forastera",
+     "Totsukuni no Shoujo - Siúil, a Rún",
+     "Totsukuni no Shoujo: Siúil a Rún",
+     "Walk, My Love"
+    ],
+    "mangadex_id": "a8aabcc9-0531-4f32-b202-1589fbc5fde3"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 114383,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 24585,
+    "average_score": 64,
+    "genres": [
+     "Comedy",
+     "Ecchi",
+     "Romance"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2020, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx114383-U60YIrmC2J4m.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "16-year-old super-studier [character], second-year student at the Meguro River Academy high school, was switched at birth. On his way to a dinner to meet his birth parents, he accidentally meets the brash, outspoken, [character], who is determined to make [character] her fake boyfriend as she never wants to actually marry. But once [character] makes it to dinner, he finds his parents have decided to resolve the hospital switch by conveniently having him marry the daughter his birth parents raised...who turns out to be none other than [character] herself!\n\nNote: Fourteenth place of Tsugimanga 2020 Award in the Manga Category"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Female Harem",
+       "rank": 93,
+       "spoiler": true
+      },
+      {
+       "name": "Love Triangle",
+       "rank": 91,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 77,
+       "spoiler": false
+      },
+      {
+       "name": "Inseki",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Tsundere",
+       "rank": 73,
+       "spoiler": true
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Miki Yoshikawa",
+       "native": "吉河美希",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Erika Amano",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b165814-29KUn9AOmkzs.png"
+      },
+      {
+       "name": "Hiro Segawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b165811-rfc5Aldk0ymB.jpg"
+      },
+      {
+       "name": "Sachi Umino",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b165812-pUgEwV8dsfnu.png"
+      },
+      {
+       "name": "Nagi Umino",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b166730-nqX1Da2DCwxM.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Ai Mochizuki",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b231904-mJ8aeQobSgnY.png"
+      },
+      {
+       "name": "Namie Umino",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b261638-3HLHT1NeP4CH.jpg"
+      },
+      {
+       "name": "Youhei Umino",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b261639-GnJbmjh8YVoe.png"
+      },
+      {
+       "name": "Ritsuko Amano",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b261635-9dhxPWuDoAfm.jpg"
+      },
+      {
+       "name": "Shion Asuma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b276516-MDoGnglKj96g.jpg"
+      },
+      {
+       "name": "Souichirou Amano",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b261636-iHEgo30bwObD.jpg"
+      },
+      {
+       "name": "Sousuke Amano",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b297985-Ar1vb66jhBIb.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "An amusing disappointment to read.",
+      "excerpt": "Common teenage school harem.\nˏˋ°•*⁀➷\n.\n.\nIn this manga we will follow [character], an outstanding young man in school who, one day by chance, discovers the secret of his life: he was switched at birth. He and another girl, [character] (of the same age and school) were switched at the hospital, so they grew up with the wrong families. After the meeting with the families, they decide that, to keep the families...",
+      "score": 58,
+      "upvotes": 55,
+      "url": "https://anilist.co/review/17475"
+     },
+     {
+      "cost": 25,
+      "summary": "Amazing potential with terrible writing and delivery",
+      "excerpt": "[title] started out well. The initial chapters created good characters and credible relationships, and the plot had a clear direction where it suggested authentic development. The integration of romance and comedy was appealing, and the novel possessed an individual charm that kept readers curious to know more. The characters were established, and their circumstances sounded...",
+      "score": 10,
+      "upvotes": 15,
+      "url": "https://anilist.co/review/29557"
+     }
+    ]
+   },
+   "answer": {
+    "title": "A Couple of Cuckoos",
+    "romaji": "Kakkou no Iinazuke",
+    "native": "カッコウの許嫁",
+    "url": "https://anilist.co/manga/114383",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx114383-U60YIrmC2J4m.jpg",
+    "accepted_aliases": [
+     "A Couple of Cuckoos",
+     "Kakkou no Iinazuke",
+     "The Cuckoo’s Fiancee",
+     "Una pareja de cucos",
+     "Cucko no Iinazuke"
+    ],
+    "mangadex_id": "4e7a4a0f-8391-4069-839b-de2352297dab"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 97836,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 13303,
+    "average_score": 72,
+    "genres": [
+     "Comedy",
+     "Romance"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2016 to 2020"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx97836-QDkI2xKD3q05.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character]-san is a high school girl who can look into people's minds. Because of that, she finds out that the mind of the popular [character]-kun is full of wild fantasies about her!\n\nIncluded chapters: 102.5, 209.5, 277.5, 311.5, 416.5, 512.5, 612.5, 717.5, 717.6, 717.7"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "4-koma",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 88,
+       "spoiler": false
+      },
+      {
+       "name": "Super Power",
+       "rank": 87,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 81,
+       "spoiler": false
+      },
+      {
+       "name": "Nudity",
+       "rank": 75,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "NOBEL",
+       "native": null,
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Manami Azuma",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/126465-zm4bILGmpsTK.jpg"
+      },
+      {
+       "name": "Ayako Nakano",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/126460-dia1diPz6EEM.jpg"
+      },
+      {
+       "name": "Hayato Toda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/126464-MSE7zMuQ60fO.jpg"
+      },
+      {
+       "name": "Akira Yashima",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/126463-2dTy0ZgDnMrV.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Kiyoshi Shimizu",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/126461-W4wMNfPl9zjK.jpg"
+      },
+      {
+       "name": "Momiji Toda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/126462-FPXUton2hTni.png"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Delusion Telepathy",
+    "romaji": "Mousou Telepathy",
+    "native": "妄想テレパシー",
+    "url": "https://anilist.co/manga/97836",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/nx97836-QDkI2xKD3q05.jpg",
+    "accepted_aliases": [
+     "Mousou Telepathy",
+     "Moutele",
+     "Delusion Telepathy"
+    ],
+    "mangadex_id": "3d25d7da-893f-400e-9aeb-6163773c671a"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 85624,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 12971,
+    "average_score": 75,
+    "genres": [
+     "Romance",
+     "Sports"
+    ],
+    "demographic": [
+     "Shoujo"
+    ],
+    "release": "2014 to 2020"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85624-gQBqx3zbxeD7.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Mizuki is a shy girl who’s about to enter high school, and vows to open herself up to new friendships. Of course, the four stars of the boys’ basketball team weren’t exactly the friends she had in mind! Yet, when they drop by the café where she works, the five quickly hit it off. Soon she’s been accidentally thrust into the spotlight, targeted by jealous girls. And will she expand her mission to include … love?"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "School",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Teen Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Male Cast",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Basketball",
+       "rank": 74,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 74,
+       "spoiler": false
+      },
+      {
+       "name": "Love Triangle",
+       "rank": 73,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Anashin",
+       "native": "あなしん",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Towa Asakura",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b145886-prT97rcCEwh2.jpg"
+      },
+      {
+       "name": "Aya Kamiyama",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b145890-6HwqAaSopFbN.jpg"
+      },
+      {
+       "name": "Mitsuki Haruno",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b145889-z7OmuiVmQnbF.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Ryuuji Tada",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b145887-b1GcQFPv84Sm.jpg"
+      },
+      {
+       "name": "Kyousuke Wakamiya",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b145888-m6Fg6tYH6DSx.jpg"
+      },
+      {
+       "name": "Rui Miyamoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b145885-8H9Rsf1F3rJb.jpg"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "Love the characters, humor and themes. Hate the love triangle.",
+      "excerpt": "*[title]* is a fun read. [character], the shy, quiet girl, finds herself surrounded by a group of popular guys who each bring something unique to the table. I like the *popular guy x shy loner* trope, so ate this up, and the side characters are also amazing.\n\n[character] is my favorite here. Quiet and emotionally oblivious, he had to grow up quickly after the death of his parents and...",
+      "score": 85,
+      "upvotes": 10,
+      "url": "https://anilist.co/review/26538"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Waiting for Spring",
+    "romaji": "Haru Matsu Bokura",
+    "native": "春待つ僕ら",
+    "url": "https://anilist.co/manga/85624",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx85624-gQBqx3zbxeD7.jpg",
+    "accepted_aliases": [
+     "Waiting for Spring",
+     "Haru Matsu Bokura",
+     "We Are Waiting for Spring",
+     "Harumatsu Bokura",
+     "We Hope for Blooming"
+    ],
+    "mangadex_id": "639e1bd7-a9a4-46ff-9713-63268497ce43"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 117540,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 28104,
+    "average_score": 77,
+    "genres": [
+     "Comedy",
+     "Drama",
+     "Fantasy",
+     "Romance"
+    ],
+    "demographic": [],
+    "release": "2020 to 2026"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117540-RRDXqQJbhWTv.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "Sit back and take in this romantic tale of an angelic heroine and her devoted suitors as they vie for the depths of her love... or not. This story’s about to go through some edits! After an accident, a modern-day college student awakens as the story’s villainess, [character] Foddebrat. She’s far from anyone’s favorite, but she IS the daughter of the [character]. Determined to live it up, this new [character] is doing things her way — antiquated society, be damned! All idiots, prepare to step aside or perish!\n\nNote: Includes 52 extra chapters."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Villainess",
+       "rank": 98,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 98,
+       "spoiler": false
+      },
+      {
+       "name": "Reincarnation",
+       "rank": 93,
+       "spoiler": true
+      },
+      {
+       "name": "Full Color",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Isekai",
+       "rank": 83,
+       "spoiler": false
+      },
+      {
+       "name": "Meta",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Mixed Gender Harem",
+       "rank": 76,
+       "spoiler": false
+      },
+      {
+       "name": "Long Strip",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Werewolf",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Kemonomimi",
+       "rank": 73,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 72,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yeolmae",
+       "native": "열매",
+       "role": "Story"
+      },
+      {
+       "name": "Blue Canna",
+       "native": "푸른칸나",
+       "role": "Art"
+      },
+      {
+       "name": "Ppongttamatseukeuryuba",
+       "native": "뽕따맛스크류바",
+       "role": "Original Story"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Melissa Podebrat",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b171525-D2h99klPR4Yt.png"
+      },
+      {
+       "name": "Nine Forton",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b174524-FbrKa1cBY29G.png"
+      },
+      {
+       "name": "Yuri Elizabeth",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b174523-WO4S4HxvgAVq.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Yona Whitefall",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b175940-P2bDbNNIsaWa.png"
+      },
+      {
+       "name": "Jake Podebrat",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b278711-xCtoLJDbFsOB.png"
+      },
+      {
+       "name": "Jack Forton",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b278715-J81ZjK2i9bFN.png"
+      },
+      {
+       "name": "Kartena Voxy",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b326396-AoJRHGGBmhQ3.png"
+      },
+      {
+       "name": "Ian Basilios",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b278713-2Qn1fU4miqZD.png"
+      },
+      {
+       "name": "Duke Podebrat",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b278712-KsRUwZgzGJJV.png"
+      },
+      {
+       "name": "Peacock Melody",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b278714-RXXo9CCaV5Ds.png"
+      }
+     ]
+    },
+    "reviews": [
+     {
+      "cost": 25,
+      "summary": "9.5/10 story with great plot and characters. Comedy 10/10. Some slight romance and shuojo ai too. Enjoy!",
+      "excerpt": "Beware the villainess - Bakarina but about 100x better\nAs every review goes, I will be breaking this review down into a couple parts.\n- Plot\n- Characters\n- Execution\n- Conclusion\n\nThis is my first review so don't mind if the language sounds more casual that it should.\n\nPlot:\n\n9/10\nThis one is a pretty cliché plot. It's partly tried and tested. You might be wondering “if the plot is cliché, why...",
+      "score": 95,
+      "upvotes": 73,
+      "url": "https://anilist.co/review/7777"
+     },
+     {
+      "cost": 25,
+      "summary": "The story and most of the characters are largely pretty good. Biggest complaint is the protagonist herself.",
+      "excerpt": "Warning: Review contains spoilers so do not continue reading if you don't want to be spoiled \n\nAlright, so I'll start off right away with the positives on what I liked about the story.\n\n[character]. That's it. She carries the story. \n\nI like that the story delves into and breaks down the standard male lead archetypes that are shown in plently of other romance series \n\nThe idea of the original female...",
+      "score": 65,
+      "upvotes": 16,
+      "url": "https://anilist.co/review/22722"
+     },
+     {
+      "cost": 25,
+      "summary": "A fun story marred by strong cliches and awkward pacing. Still a decent 6/10 read despite slight disappointment.",
+      "excerpt": "Beware the Disappointment\n\nThis will be my first ever review for a series, and not for good reason. I don't consider myself proficient in writing reviews, but I feel compelled to write a review after having been disappointed by how Beware the Villainess turned out. I will review each component that led to my disappointment of the series separately and try to compartmentalize my thoughts on this...",
+      "score": 60,
+      "upvotes": 9,
+      "url": "https://anilist.co/review/24029"
+     }
+    ]
+   },
+   "answer": {
+    "title": "Beware the Villainess!",
+    "romaji": "Geu Angnyeoreul Josimhaseyo!",
+    "native": "그 악녀를 조심하세요!",
+    "url": "https://anilist.co/manga/117540",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx117540-RRDXqQJbhWTv.jpg",
+    "accepted_aliases": [
+     "Beware the Villainess!",
+     "Geu Angnyeoreul Josimhaseyo!",
+     "Gare à la vilaine!"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 114986,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 1729,
+    "average_score": 63,
+    "genres": [
+     "Adventure",
+     "Fantasy",
+     "Romance",
+     "Sci-Fi"
+    ],
+    "demographic": [],
+    "release": "2019 to 2021"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx114986-pFSR2YBltPBm.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "“Is this how I’m gonna die?” At the height of battle, a space sergeant meets her unfortunate end and enters the body of the cursed Miola de Langtree! Now this soldier-turned-princess’s only mission is to locate her spaceship and escape this fantasy world of frilly dresses and haughty manners. But the shuttle is nowhere to be found, a suspicious masked man is hounding her, and her own sister wants her dead?! Time for this sergeant to fight for survival the only way she knows how… by joining the prestigious Knights Order! Will she make it back to the stars she came from? Based on the hit novel."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Full Color",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Isekai",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 20,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 20,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yeong Yeong",
+       "native": "영영",
+       "role": "Story"
+      },
+      {
+       "name": "Romio Tango",
+       "native": "ROMIO_TANGO",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": null,
+     "supporting": null
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "The Princess's Spaceship",
+    "romaji": "Gongnyeonimui Ujuseon",
+    "native": "공녀님의 우주선",
+    "url": "https://anilist.co/manga/114986",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx114986-pFSR2YBltPBm.jpg",
+    "accepted_aliases": [
+     "The Princess's Spaceship",
+     "Gongnyeonimui Ujuseon",
+     "The Lady's Spaceship",
+     "Gongnyeonimui Ujuseon: Ropaneseo Saengjonhagi",
+     "Putri Luar Angkasa"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 154349,
+   "source": "fallback",
+   "tier": "possible",
+   "revealed": {
+    "origin": "manga",
+    "format": "series",
+    "popularity": 17616,
+    "average_score": 76,
+    "genres": [
+     "Action",
+     "Comedy",
+     "Drama",
+     "Romance"
+    ],
+    "demographic": [
+     "Shounen"
+    ],
+    "release": "2022, ongoing"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx154349-MHP25nYWDGzR.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] is Convict 999, a former legendary assassin who now works at a kindergarten for the children of world leaders. Her job is to protect the schoolchildren from the clutches of would-be assassins sent after them! But even with her overwhelming strength, [character] has a weakness—she’s head-over-heels for good-looking men! \n\nNote: Third place at the 9th Next Manga Award in the Web Manga Category in 2023."
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Assassins",
+       "rank": 92,
+       "spoiler": false
+      },
+      {
+       "name": "Female Protagonist",
+       "rank": 90,
+       "spoiler": false
+      },
+      {
+       "name": "Surreal Comedy",
+       "rank": 86,
+       "spoiler": false
+      },
+      {
+       "name": "Crime",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Teacher",
+       "rank": 84,
+       "spoiler": false
+      },
+      {
+       "name": "Primarily Adult Cast",
+       "rank": 82,
+       "spoiler": false
+      },
+      {
+       "name": "School",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Heterosexual",
+       "rank": 78,
+       "spoiler": false
+      },
+      {
+       "name": "Tragedy",
+       "rank": 77,
+       "spoiler": true
+      },
+      {
+       "name": "Anti-Hero",
+       "rank": 71,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Yuu Chiba",
+       "native": "千葉侑生",
+       "role": "Story & Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Rita",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b289105-XlABZdV3FdQt.png"
+      },
+      {
+       "name": "Doug",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b289106-HZySkLbmkZ1S.jpg"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Luke Smith",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b310037-tUgbkXtNyjMp.jpg"
+      },
+      {
+       "name": "Hana Bradley",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b293694-2VQMyEmZhaJe.jpg"
+      },
+      {
+       "name": "Natsuki Inomoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b321072-bwVVkAajt2It.jpg"
+      },
+      {
+       "name": "Silvia Scott",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b310039-6jNpKSqnyAoJ.jpg"
+      },
+      {
+       "name": "Yoshiteru Ikeda",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b334879-Dmna7kyn6BZs.png"
+      },
+      {
+       "name": "Erina Winkler",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b293693-KEAKRsQj4trz.png"
+      },
+      {
+       "name": "Natasha",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b310042-WVjcxQBJgdl6.jpg"
+      },
+      {
+       "name": "Una Mauri",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b321071-ukIDrPBd4Tx1.png"
+      },
+      {
+       "name": "Mack Freeman",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b330828-W8IajoRPVFdr.png"
+      },
+      {
+       "name": "Aoba Niwa",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b334878-1ePaUdxvsguE.png"
+      },
+      {
+       "name": "Leo",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b310034-9Eo1m5uXOC8F.jpg"
+      },
+      {
+       "name": "Lyla",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b310038-2BTWynDaAaaJ.png"
+      },
+      {
+       "name": "Gordon Z. Sky",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b310043-ulJbBP8C2YFu.jpg"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Kindergarten Wars",
+    "romaji": "Youchien WARS",
+    "native": "幼稚園WARS",
+    "url": "https://anilist.co/manga/154349",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/large/bx154349-MHP25nYWDGzR.jpg",
+    "accepted_aliases": [
+     "Kindergarten Wars",
+     "Youchien WARS",
+     "Youchien Wars",
+     "Kindergarten WARS"
+    ],
+    "mangadex_id": "f8f3f045-01b5-4216-8f41-d947d8b448b0"
+   },
+   "review_notes": []
+  },
+  {
+   "anilist_id": 40685,
+   "source": "fallback",
+   "tier": "not_possible",
+   "revealed": {
+    "origin": "manhwa",
+    "format": "series",
+    "popularity": 3836,
+    "average_score": 75,
+    "genres": [
+     "Action",
+     "Adventure",
+     "Comedy"
+    ],
+    "demographic": [],
+    "release": "1998 to 2002"
+   },
+   "hints": {
+    "cover": {
+     "cost": 150,
+     "url": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/10685.jpg"
+    },
+    "summary": {
+     "cost": 100,
+     "text": "[character] is a bounty hunter without fear or reproach. Especially without fear, actually. Despite his greed and his penchant for drinking (fortunately shared by his faithful horse) and women, [character] is still a charming young man. And when a boy carrying a medallion, source of much envy, finds himself under the protection of the adventurer, those who cross their path must prepare for the worst!"
+    },
+    "tags": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Martial Arts",
+       "rank": 80,
+       "spoiler": false
+      },
+      {
+       "name": "Male Protagonist",
+       "rank": 79,
+       "spoiler": false
+      },
+      {
+       "name": "Gore",
+       "rank": 70,
+       "spoiler": false
+      },
+      {
+       "name": "Historical",
+       "rank": 46,
+       "spoiler": false
+      },
+      {
+       "name": "Animals",
+       "rank": 40,
+       "spoiler": false
+      }
+     ]
+    },
+    "creators": {
+     "cost": 50,
+     "items": [
+      {
+       "name": "Gi-Un Ryu",
+       "native": "류기운",
+       "role": "Story"
+      },
+      {
+       "name": "Jeong-Hu Mun",
+       "native": "문정후",
+       "role": "Art"
+      }
+     ]
+    },
+    "characters": {
+     "cost": 75,
+     "main": [
+      {
+       "name": "Yong-Bi",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b247968-3JB3SE8Sstak.png"
+      },
+      {
+       "name": "Ye-Mong Hong",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b215495-QWgWRZ4gUOxE.png"
+      }
+     ],
+     "supporting": [
+      {
+       "name": "Bi-Ryong",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b247969-MLKtDlcTXtgp.png"
+      },
+      {
+       "name": "Jeok-Seong",
+       "image": "https://s4.anilist.co/file/anilistcdn/character/medium/b341585-fk8bEqgHRJSr.jpg"
+      }
+     ]
+    },
+    "reviews": []
+   },
+   "answer": {
+    "title": "Yongbi the Invincible",
+    "romaji": "Yong-Bi Bulpae",
+    "native": "용비불패",
+    "url": "https://anilist.co/manga/40685",
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/manga/cover/medium/10685.jpg",
+    "accepted_aliases": [
+     "Yongbi the Invincible",
+     "Yong-Bi Bulpae",
+     "Yongbi Bulpae"
+    ],
+    "mangadex_id": null
+   },
+   "review_notes": []
+  }
+ ],
+ "choices": [
+  {
+   "i": 178203,
+   "n": "Return of the Gods",
+   "p": 657,
+   "y": 2023,
+   "o": "manhwa",
+   "r": "Sinui Jaerae"
+  },
+  {
+   "i": 114986,
+   "n": "The Princess's Spaceship",
+   "p": 1729,
+   "y": 2019,
+   "o": "manhwa",
+   "r": "Gongnyeonimui Ujuseon",
+   "a": [
+    "The Lady's Spaceship",
+    "Gongnyeonimui Ujuseon: Ropaneseo Saengjonhagi",
+    "Putri Luar Angkasa"
+   ]
+  },
+  {
+   "i": 40685,
+   "n": "Yongbi the Invincible",
+   "p": 3836,
+   "y": 1998,
+   "o": "manhwa",
+   "r": "Yong-Bi Bulpae",
+   "a": [
+    "Yongbi Bulpae"
+   ]
+  }
+ ]
+}
